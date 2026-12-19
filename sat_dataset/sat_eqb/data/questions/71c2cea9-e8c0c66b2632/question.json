@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "71c2cea9",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "16ca6ab3-ba71-4fb2-9328-9ed126cc3e52",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=71c2cea9&external_id=16ca6ab3-ba71-4fb2-9328-9ed126cc3e52&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Belonging to neither the minimalist nor the abstract art movements but heavily influencing both, Constantin Brâncuşi spent his sculpting career returning to the same few themes—a kiss, a sleeping head, and a bird in flight—each rendered in pristine, simple, almost abstract forms. Perhaps the most famous example is <em>Bird in Space</em> (1923), a tall, slender bronze sculpture that arcs upward in a manner suggestive of flight but that otherwise lacks any identifiable characteristics of a bird. Despite the seeming simplicity of his works, the exacting standards to which Brâncuşi held his work meant that he produced relatively few pieces over his career. There is thus something of a disparity between <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>the nature of much of Brâncuşi’s work and the abstraction of <em>Bird in Space</em>.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Brâncuşi’s relatively limited productivity and the diversity of his sculptures.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>the themes Brâncuşi explored and the themes favored by artists he inspired.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Brâncuşi’s importance to the history of art and his total artistic output.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it most logically completes the text’s discussion of the sculptor Constantin Brâncuşi. The text establishes Brâncuşi’s significance by noting that although he belonged to neither the minimalist nor the abstract art movements, he heavily influenced both—a detail that signals his importance to the history of art. At the same time, the text notes that the exacting standards to which Brâncuşi held his work meant that he produced relatively few pieces over his career. Because the text presents both Brâncuşi’s major artistic influence and his limited output, it is reasonable to infer that the disparity the text identifies is between his importance to the history of art and his total artistic output.</p><p>Choice A is incorrect because the text explicitly identifies Brâncuşi’s <em>Bird in Space</em> as “a famous example” of how the artist conveyed his preferred themes—in this case, a bird in flight—through simplicity bordering on abstraction. Thus, this particular sculpture is consistent with the nature of much of Brâncuşi’s work instead of showing a disparity, or marked difference, with it. Choice B is incorrect because the text indicates that Brâncuşi returned to the same few themes, suggesting limited thematic diversity. Since his productivity and his thematic diversity were both limited, these two aspects of Brâncuşi’s work are consistent with each other instead of showing a disparity, or a marked difference. Choice C is incorrect because although the text mentions that Brâncuşi heavily influenced both the minimalist and abstract art movements, it doesn’t discuss the specific themes favored by artists in those movements. There is therefore no basis for identifying a disparity between Brâncuşi’s themes and those of artists he inspired.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#INI",
+    "questionId": "71c2cea9",
+    "skill_cd": "INF",
+    "child_name": "OSP-123-INF-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Inferences",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "16ca6ab3-ba71-4fb2-9328-9ed126cc3e52",
+    "primary_class_cd": "INI",
+    "uId": "9d3dacb0-3a5c-4217-a0a1-3b9c00fbfac9",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Belonging to neither the minimalist nor the abstract art movements but heavily influencing both, Constantin Br&acirc;ncuşi spent his sculpting career returning to the same few themes&mdash;a kiss, a sleeping head, and a bird in flight&mdash;each rendered in pristine, simple, almost abstract forms. Perhaps the most famous example is <em>Bird in Space</em> (1923), a tall, slender bronze sculpture that arcs upward in a manner suggestive of flight but that otherwise lacks any identifiable characteristics of a bird. Despite the seeming simplicity of his works, the exacting standards to which Br&acirc;ncuşi held his work meant that he produced relatively few pieces over his career. There is thus something of a disparity between <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "a0fe8488-0fa8-408c-a7fa-03eaafe679ee"
+    ],
+    "answerOptions": [
+      {
+        "id": "37ea769e-5b1b-4f1f-9bb1-efff61c1d33c",
+        "content": "<p>the nature of much of Br&acirc;ncuşi&rsquo;s work and the abstraction of <em>Bird in Space</em>.</p>"
+      },
+      {
+        "id": "620ce5d3-5422-4096-8c2f-d36d1e1df33d",
+        "content": "<p>Br&acirc;ncuşi&rsquo;s relatively limited productivity and the diversity of his sculptures.</p>"
+      },
+      {
+        "id": "426552f0-0ca9-4d76-85b8-4ea12e899e2b",
+        "content": "<p>the themes Br&acirc;ncuşi explored and the themes favored by artists he inspired.</p>"
+      },
+      {
+        "id": "a0fe8488-0fa8-408c-a7fa-03eaafe679ee",
+        "content": "<p>Br&acirc;ncuşi&rsquo;s importance to the history of art and his total artistic output.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the sculptor Constantin Br&acirc;ncuşi. The text establishes Br&acirc;ncuşi&rsquo;s significance by noting that although he belonged to neither the minimalist nor the abstract art movements, he heavily influenced both&mdash;a detail that signals his importance to the history of art. At the same time, the text notes that the exacting standards to which Br&acirc;ncuşi held his work meant that he produced relatively few pieces over his career. Because the text presents both Br&acirc;ncuşi&rsquo;s major artistic influence and his limited output, it is reasonable to infer that the disparity the text identifies is between his importance to the history of art and his total artistic output.</p><p>Choice A is incorrect because the text explicitly identifies Br&acirc;ncuşi&rsquo;s <em>Bird in Space</em> as &ldquo;a famous example&rdquo; of how the artist conveyed his preferred themes&mdash;in this case, a bird in flight&mdash;through simplicity bordering on abstraction. Thus, this particular sculpture is consistent with the nature of much of Br&acirc;ncuşi&rsquo;s work instead of showing a disparity, or marked difference, with it. Choice B is incorrect because the text indicates that Br&acirc;ncuşi returned to the same few themes, suggesting limited thematic diversity. Since his productivity and his thematic diversity were both limited, these two aspects of Br&acirc;ncuşi&rsquo;s work are consistent with each other instead of showing a disparity, or a marked difference. Choice C is incorrect because although the text mentions that Br&acirc;ncuşi heavily influenced both the minimalist and abstract art movements, it doesn&rsquo;t discuss the specific themes favored by artists in those movements. There is therefore no basis for identifying a disparity between Br&acirc;ncuşi&rsquo;s themes and those of artists he inspired.</p>",
+    "externalid": "16ca6ab3-ba71-4fb2-9328-9ed126cc3e52",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Belonging to neither the minimalist nor the abstract art movements but heavily influencing both, Constantin Br&acirc;ncuşi spent his sculpting career returning to the same few themes&mdash;a kiss, a sleeping head, and a bird in flight&mdash;each rendered in pristine, simple, almost abstract forms. Perhaps the most famous example is <em>Bird in Space</em> (1923), a tall, slender bronze sculpture that arcs upward in a manner suggestive of flight but that otherwise lacks any identifiable characteristics of a bird. Despite the seeming simplicity of his works, the exacting standards to which Br&acirc;ncuşi held his work meant that he produced relatively few pieces over his career. There is thus something of a disparity between <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "a0fe8488-0fa8-408c-a7fa-03eaafe679ee"
+    ],
+    "answerOptions": [
+      {
+        "id": "37ea769e-5b1b-4f1f-9bb1-efff61c1d33c",
+        "content": "<p>the nature of much of Br&acirc;ncuşi&rsquo;s work and the abstraction of <em>Bird in Space</em>.</p>"
+      },
+      {
+        "id": "620ce5d3-5422-4096-8c2f-d36d1e1df33d",
+        "content": "<p>Br&acirc;ncuşi&rsquo;s relatively limited productivity and the diversity of his sculptures.</p>"
+      },
+      {
+        "id": "426552f0-0ca9-4d76-85b8-4ea12e899e2b",
+        "content": "<p>the themes Br&acirc;ncuşi explored and the themes favored by artists he inspired.</p>"
+      },
+      {
+        "id": "a0fe8488-0fa8-408c-a7fa-03eaafe679ee",
+        "content": "<p>Br&acirc;ncuşi&rsquo;s importance to the history of art and his total artistic output.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the sculptor Constantin Br&acirc;ncuşi. The text establishes Br&acirc;ncuşi&rsquo;s significance by noting that although he belonged to neither the minimalist nor the abstract art movements, he heavily influenced both&mdash;a detail that signals his importance to the history of art. At the same time, the text notes that the exacting standards to which Br&acirc;ncuşi held his work meant that he produced relatively few pieces over his career. Because the text presents both Br&acirc;ncuşi&rsquo;s major artistic influence and his limited output, it is reasonable to infer that the disparity the text identifies is between his importance to the history of art and his total artistic output.</p><p>Choice A is incorrect because the text explicitly identifies Br&acirc;ncuşi&rsquo;s <em>Bird in Space</em> as &ldquo;a famous example&rdquo; of how the artist conveyed his preferred themes&mdash;in this case, a bird in flight&mdash;through simplicity bordering on abstraction. Thus, this particular sculpture is consistent with the nature of much of Br&acirc;ncuşi&rsquo;s work instead of showing a disparity, or marked difference, with it. Choice B is incorrect because the text indicates that Br&acirc;ncuşi returned to the same few themes, suggesting limited thematic diversity. Since his productivity and his thematic diversity were both limited, these two aspects of Br&acirc;ncuşi&rsquo;s work are consistent with each other instead of showing a disparity, or a marked difference. Choice C is incorrect because although the text mentions that Br&acirc;ncuşi heavily influenced both the minimalist and abstract art movements, it doesn&rsquo;t discuss the specific themes favored by artists in those movements. There is therefore no basis for identifying a disparity between Br&acirc;ncuşi&rsquo;s themes and those of artists he inspired.</p>",
+    "externalid": "16ca6ab3-ba71-4fb2-9328-9ed126cc3e52",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.320786+00:00",
+    "modified_time": "2026-09-13T17:10:05.320786+00:00"
+  }
+}

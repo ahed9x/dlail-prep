@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "question_id": "73e1b793",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Geometry and Trigonometry",
+    "domain_code": "S",
+    "skill": "Area and volume",
+    "skill_code": "S.A.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "9a0d902b-5ffd-4b9f-99b5-e223fb690c35",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603431,
+    "update_date": 1785434603431,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=73e1b793&external_id=9a0d902b-5ffd-4b9f-99b5-e223fb690c35&domain=Geometry+and+Trigonometry&domain_code=S&skill_code=S.A.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">Right rectangular prism P is similar to right rectangular prism Q. The volume of prism P is <math alttext=\"972 cubic centimeters left parenthesis c m cubed right parenthesis\"><mn>972</mn><mo> </mo><mtext>cubic centimeters</mtext><mo> </mo><mrow><mo>(</mo><msup><mi>cm</mi><mn>3</mn></msup><mo>)</mo></mrow></math>, and the volume of prism Q is <math alttext=\"36 c m cubed\"><mn>36</mn>\n<mo> </mo><msup><mi>cm</mi><mn>3</mn></msup></math>. One edge of prism P has a length of <math alttext=\"12 c m\"><mn>12</mn>\n<mi> </mi><mi>cm</mi></math>. What is the length, in <math alttext=\"c m\"><mi>cm</mi></math>, of the corresponding edge of prism Q?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"4\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>4</mn></math>. It’s given that right rectangular prism P is similar to right rectangular prism Q. Therefore, there is a positive constant <math alttext=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>k</mi></math> such that the length of each edge of prism P is <math alttext=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>k</mi></math> times the length of the corresponding edge of prism Q and the volume of prism P is <math alttext=\"k cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>k</mi><mn>3</mn></msup></math> times the volume of prism Q. It’s given that the volume of prism P is <math alttext=\"972 c m cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>972</mn><mo> </mo><msup><mi>cm</mi><mn>3</mn></msup></math> and the volume of prism Q is <math alttext=\"36 c m cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>36</mn><mo> </mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It follows that <math alttext=\"972 equals 36 k cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>972</mn><mo>=</mo><mn>36</mn><msup><mi>k</mi><mn>3</mn></msup></math>. Dividing both sides of this equation by <math alttext=\"36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>36</mn></math> yields <math alttext=\"StartFraction 972 Over 36 EndFraction equals k cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>972</mn><mn>36</mn></mfrac><mo>=</mo><msup><mi>k</mi><mn>3</mn></msup></math>, or <math alttext=\"k cubed equals 27\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>k</mi><mn>3</mn></msup><mo>=</mo><mn>27</mn></math>. Taking the cube root of both sides of this equation yields <math alttext=\"k equals 3\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>k</mi><mo>=</mo><mn>3</mn></math>. It follows that the length of each edge of prism P is <math alttext=\"3\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. It’s given that one edge of prism P has a length of <math alttext=\"12 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mo> </mo><mi>cm</mi></math>. It follows that <math alttext=\"12 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mo> </mo><mi>cm</mi></math> is <math alttext=\"3\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. Thus, the length, in <math alttext=\"c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>cm</mi></math>, of the edge of prism Q corresponding to the edge of prism P with a length of <math alttext=\"12 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mo> </mo><mi>cm</mi></math> is <math alttext=\"StartFraction 12 Over 3 EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>12</mn><mn>3</mn></mfrac></math>, or <math alttext=\"4\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>4</mn></math>.</p>",
+    "correct_answers": [
+      "4"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603431,
+    "pPcc": "SAT#S",
+    "questionId": "73e1b793",
+    "skill_cd": "S.A.",
+    "child_name": "S.A.2XP051CH002",
+    "score_band_range_cd": 7,
+    "skill_desc": "Area and volume",
+    "createDate": 1785434603431,
+    "program": "SAT",
+    "primary_class_cd_desc": "Geometry and Trigonometry",
+    "ibn": "",
+    "external_id": "9a0d902b-5ffd-4b9f-99b5-e223fb690c35",
+    "primary_class_cd": "S",
+    "uId": "a3980af8-8728-4536-948b-039d1237f15c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">Right rectangular prism P is similar to right rectangular prism Q. The volume of prism P is <math alttext=\"972 cubic centimeters left parenthesis c m cubed right parenthesis\"><mn>972</mn><mo>&#160;</mo><mtext>cubic&#160;centimeters</mtext><mo>&#160;</mo><mfenced><msup><mi>cm</mi><mn>3</mn></msup></mfenced></math>, and the volume of prism Q is <math alttext=\"36 c m cubed\"><mn>36</mn>\n<mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. One edge of prism P has a length of <math alttext=\"12 c m\"><mn>12</mn>\n<mi>&#8202;</mi><mi>cm</mi></math>. What is the length, in <math alttext=\"c m\"><mi>cm</mi></math>, of the corresponding edge of prism Q?</p>",
+    "keys": [
+      "4"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4\"><mn>4</mn></math>. It&rsquo;s given that right rectangular prism P is similar to right rectangular prism Q. Therefore, there is a positive constant <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> such that the length of each edge of prism P&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> times the length of the corresponding edge of prism Q and the volume of prism P&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k cubed\"><msup><mi>k</mi><mn>3</mn></msup></math> times the volume of prism Q. It&rsquo;s given that the volume of prism P is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"972 c m cubed\"><mn>972</mn><mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math> and the volume of prism Q is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"36 c m cubed\"><mn>36</mn><mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"972 equals 36 k cubed\"><mn>972</mn><mo>=</mo><mn>36</mn><msup><mi>k</mi><mn>3</mn></msup></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"36\"><mn>36</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 972 Over 36 EndFraction equals k cubed\"><mfrac><mn>972</mn><mn>36</mn></mfrac><mo>=</mo><msup><mi>k</mi><mn>3</mn></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k cubed equals 27\"><msup><mi>k</mi><mn>3</mn></msup><mo>=</mo><mn>27</mn></math>. Taking the cube root of both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k equals 3\"><mi>k</mi><mo>=</mo><mn>3</mn></math>. It follows that the length of each edge of prism P is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. It&rsquo;s given that one edge of prism P has a length of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. Thus, the length, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c m\"><mi>cm</mi></math>, of the edge of prism Q corresponding to the edge of prism P with a length of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 12 Over 3 EndFraction\"><mfrac><mn>12</mn><mn>3</mn></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4\"><mn>4</mn></math>.</p>",
+    "externalid": "9a0d902b-5ffd-4b9f-99b5-e223fb690c35",
+    "correct_answer": [
+      "4"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">Right rectangular prism P is similar to right rectangular prism Q. The volume of prism P is <math alttext=\"972 cubic centimeters left parenthesis c m cubed right parenthesis\"><mn>972</mn><mo>&#160;</mo><mtext>cubic&#160;centimeters</mtext><mo>&#160;</mo><mfenced><msup><mi>cm</mi><mn>3</mn></msup></mfenced></math>, and the volume of prism Q is <math alttext=\"36 c m cubed\"><mn>36</mn>\n<mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. One edge of prism P has a length of <math alttext=\"12 c m\"><mn>12</mn>\n<mi>&#8202;</mi><mi>cm</mi></math>. What is the length, in <math alttext=\"c m\"><mi>cm</mi></math>, of the corresponding edge of prism Q?</p>",
+    "keys": [
+      "4"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4\"><mn>4</mn></math>. It&rsquo;s given that right rectangular prism P is similar to right rectangular prism Q. Therefore, there is a positive constant <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> such that the length of each edge of prism P&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> times the length of the corresponding edge of prism Q and the volume of prism P&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k cubed\"><msup><mi>k</mi><mn>3</mn></msup></math> times the volume of prism Q. It&rsquo;s given that the volume of prism P is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"972 c m cubed\"><mn>972</mn><mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math> and the volume of prism Q is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"36 c m cubed\"><mn>36</mn><mo>&#8202;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"972 equals 36 k cubed\"><mn>972</mn><mo>=</mo><mn>36</mn><msup><mi>k</mi><mn>3</mn></msup></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"36\"><mn>36</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 972 Over 36 EndFraction equals k cubed\"><mfrac><mn>972</mn><mn>36</mn></mfrac><mo>=</mo><msup><mi>k</mi><mn>3</mn></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k cubed equals 27\"><msup><mi>k</mi><mn>3</mn></msup><mo>=</mo><mn>27</mn></math>. Taking the cube root of both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k equals 3\"><mi>k</mi><mo>=</mo><mn>3</mn></math>. It follows that the length of each edge of prism P is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. It&rsquo;s given that one edge of prism P has a length of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"3\"><mn>3</mn></math> times the length of the corresponding edge of prism Q. Thus, the length, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c m\"><mi>cm</mi></math>, of the edge of prism Q corresponding to the edge of prism P with a length of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 c m\"><mn>12</mn><mo>&#8202;</mo><mi>cm</mi></math>&nbsp;is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 12 Over 3 EndFraction\"><mfrac><mn>12</mn><mn>3</mn></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4\"><mn>4</mn></math>.</p>",
+    "externalid": "9a0d902b-5ffd-4b9f-99b5-e223fb690c35",
+    "correct_answer": [
+      "4"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:50.417106+00:00",
+    "modified_time": "2026-09-13T17:09:50.417106+00:00"
+  }
+}

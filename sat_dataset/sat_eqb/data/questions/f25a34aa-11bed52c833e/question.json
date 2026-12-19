@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "question_id": "f25a34aa",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "6e51407b-255f-4375-91cf-b3145e516d19",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117017719,
+    "update_date": 1755117017719,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=f25a34aa&external_id=6e51407b-255f-4375-91cf-b3145e516d19&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">The area of a triangle is equal to <math alttext=\"x squared\"><msup>\n<mi>x</mi>\n<mn>2</mn>\n</msup>\n</math> square centimeters. The length of the base of the triangle is <math alttext=\"2 x plus 22\"><mrow>\n<mrow>\n<mn>2</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>22</mn>\n</mrow>\n</math> centimeters, and the height of the triangle is <math alttext=\"x minus 10\"><mrow>\n<mi>x</mi>\n<mo>-</mo>\n<mn>10</mn>\n</mrow>\n</math> centimeters. What is the value of <math alttext=\"x\"><mi>x</mi>\n</math>?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"110\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>110</mn></math>. The area of a triangle is equal to one half of the product of the length of the base of the triangle and the height of the triangle. It's given that the length of the base of the triangle is <math alttext=\"2 x plus 22\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn></math> centimeters and the height of the triangle is <math alttext=\"x minus 10\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>-</mo><mn>10</mn></math> centimeters; therefore, its area is <math alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo></math> square centimeters. It's also given that the area of the triangle is equal to <math alttext=\"x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>x</mi><mn>2</mn></msup></math> square centimeters. Therefore, it follows that <math alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>.  This equation can be rewritten as <math alttext=\"left parenthesis x plus 11 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>, or <math alttext=\"x squared plus x minus 110 equals x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. Subtracting <math alttext=\"x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>x</mi><mn>2</mn></msup></math> from both sides of this equation yields <math alttext=\"x minus 110 equals 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><mn>0</mn></math>. Adding <math alttext=\"110\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>110</mn></math> to both sides of this equation yields <math alttext=\"x equals 110\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>=</mo><mn>110</mn></math>. Therefore, the value of <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> is <math alttext=\"110\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>110</mn></math>.</p>",
+    "correct_answers": [
+      "110"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117017719,
+    "pPcc": "SAT#P",
+    "questionId": "f25a34aa",
+    "skill_cd": "P.C.",
+    "score_band_range_cd": 7,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1755117017719,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "6e51407b-255f-4375-91cf-b3145e516d19",
+    "primary_class_cd": "P",
+    "uId": "f08a3f45-368e-42da-bf5d-e480cb8c2c82",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">The area of a triangle is equal to <math alttext=\"x squared\"><msup>\n\t<mi>x</mi>\n\t<mn>2</mn>\n</msup>\n</math> square centimeters. The length of the base of the triangle is <math alttext=\"2 x plus 22\"><mrow>\n\t<mrow>\n\t\t<mn>2</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>22</mn>\n</mrow>\n</math> centimeters, and the height of the triangle is <math alttext=\"x minus 10\"><mrow>\n\t<mi>x</mi>\n\t<mo>-</mo>\n\t<mn>10</mn>\n</mrow>\n</math> centimeters. What is the value of <math alttext=\"x\"><mi>x</mi>\n</math>?</p>",
+    "keys": [
+      "110"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math>. The area of a triangle is equal to one half of the product of the length of the base of the triangle and the height of the triangle. It's given that the length of the base of the triangle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 x plus 22\"><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn></math> centimeters and the height of the triangle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x minus 10\"><mi>x</mi><mo>-</mo><mn>10</mn></math> centimeters; therefore, its area is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo></math> square centimeters. It's also given that the area of the triangle is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> square centimeters. Therefore, it follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. &nbsp;This equation can be rewritten as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"left parenthesis x plus 11 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\"><mo>(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared plus x minus 110 equals x squared\"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. Subtracting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> from both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x minus 110 equals 0\"><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><mn>0</mn></math>. Adding&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x equals 110\"><mi>x</mi><mo>=</mo><mn>110</mn></math>. Therefore, the value of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math>.</p>",
+    "externalid": "6e51407b-255f-4375-91cf-b3145e516d19",
+    "correct_answer": [
+      "110"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">The area of a triangle is equal to <math alttext=\"x squared\"><msup>\n\t<mi>x</mi>\n\t<mn>2</mn>\n</msup>\n</math> square centimeters. The length of the base of the triangle is <math alttext=\"2 x plus 22\"><mrow>\n\t<mrow>\n\t\t<mn>2</mn>\n\t\t<mi>x</mi>\n\t</mrow>\n\t<mo>+</mo>\n\t<mn>22</mn>\n</mrow>\n</math> centimeters, and the height of the triangle is <math alttext=\"x minus 10\"><mrow>\n\t<mi>x</mi>\n\t<mo>-</mo>\n\t<mn>10</mn>\n</mrow>\n</math> centimeters. What is the value of <math alttext=\"x\"><mi>x</mi>\n</math>?</p>",
+    "keys": [
+      "110"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math>. The area of a triangle is equal to one half of the product of the length of the base of the triangle and the height of the triangle. It's given that the length of the base of the triangle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 x plus 22\"><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn></math> centimeters and the height of the triangle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x minus 10\"><mi>x</mi><mo>-</mo><mn>10</mn></math> centimeters; therefore, its area is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo></math> square centimeters. It's also given that the area of the triangle is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> square centimeters. Therefore, it follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one half left parenthesis 2 x plus 22 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\"><mfrac><mn>1</mn><mn>2</mn></mfrac><mo>(</mo><mn>2</mn><mi>x</mi><mo>+</mo><mn>22</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. &nbsp;This equation can be rewritten as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"left parenthesis x plus 11 right parenthesis left parenthesis x minus 10 right parenthesis equals x squared\"><mo>(</mo><mi>x</mi><mo>+</mo><mn>11</mn><mo>)</mo><mo>(</mo><mi>x</mi><mo>-</mo><mn>10</mn><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared plus x minus 110 equals x squared\"><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup></math>. Subtracting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> from both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x minus 110 equals 0\"><mi>x</mi><mo>-</mo><mn>110</mn><mo>=</mo><mn>0</mn></math>. Adding&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x equals 110\"><mi>x</mi><mo>=</mo><mn>110</mn></math>. Therefore, the value of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"110\"><mn>110</mn></math>.</p>",
+    "externalid": "6e51407b-255f-4375-91cf-b3145e516d19",
+    "correct_answer": [
+      "110"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:30.852391+00:00",
+    "modified_time": "2026-09-13T17:09:30.852391+00:00"
+  }
+}

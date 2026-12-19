@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "progress_version": "1.0.0",
+  "run_id": "20260913T170838Z-a4f7e2ab",
+  "profile_id": "cd935daee08c9186",
+  "stage": "completed",
+  "updated_at_utc": "2026-09-13T17:08:39.642725+00:00",
+  "selection": {
+    "available_count": 340,
+    "requested_count": 5,
+    "candidate_count": 0,
+    "skipped_success_count": 5,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 0,
+    "processed_count": 0,
+    "success_count": 0,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    },
+    "success": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {},
+      "by_question_type": {}
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 0,
+    "total_bytes": 0,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0
+    }
+  },
+  "bytes": {
+    "record_json_total": 0,
+    "content_html_total": 0,
+    "raw_table_row_total": 0,
+    "raw_detail_payload_total": 0,
+    "written_question_json_total": 0,
+    "written_question_html_total": 0,
+    "written_question_markdown_total": 0
+  },
+  "dataset": {
+    "new_count": 0,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 20
+  },
+  "todo": {
+    "total_items": 0,
+    "unique_signatures_in_run": 0
+  },
+  "current": {
+    "question_key": null,
+    "question_id": null,
+    "position": null,
+    "total_candidates": null
+  }
+}

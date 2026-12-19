@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "6181924a",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "21fbde8c-e745-471a-9fa8-b2cee04b8ed2",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=6181924a&external_id=21fbde8c-e745-471a-9fa8-b2cee04b8ed2&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Fernando Palma Rodríguez creates robotic sculptures that combine mechanical elements with materials like feathers, soil, and seeds. The artist is from a rural farming community outside Mexico City, and he studied engineering in college. The natural and mechanical <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> highlight these two aspects of his background.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>materials that Palma Rodríguez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>materials that Palma Rodríguez uses in his art</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodríguez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodríguez uses in his art</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. The convention being tested is the punctuation of an integrated relative clause within a sentence. No punctuation is needed between the noun phrase (“The natural and mechanical materials”) and the integrated relative clause (“that Palma Rodríguez uses in his art”). The integrated relative clause provides essential information about the materials, so no punctuation should separate it from the noun phrase it modifies. Additionally, no punctuation is needed between the sentence’s subject (“The natural and mechanical materials that Palma Rodríguez uses in his art”) and its main verb (“highlight”).</p><p>Choice A is incorrect because no punctuation is needed between the sentence’s subject (“The natural...art”) and its main verb (“highlight”). Choice C is incorrect because no punctuation is needed between the noun phrase (“The natural...materials”) and the integrated relative clause (“that...art”) that modifies it. Additionally, no punctuation is needed between the sentence’s subject (“The natural...art”) and its main verb (“highlight”). Choice D is incorrect because no punctuation is needed between the noun phrase (“The natural...materials”) and the integrated relative clause (“that...art”) that modifies it.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#SEC",
+    "questionId": "6181924a",
+    "skill_cd": "BOU",
+    "child_name": "OSP-963-SEC-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "21fbde8c-e745-471a-9fa8-b2cee04b8ed2",
+    "primary_class_cd": "SEC",
+    "uId": "6cf668d0-badc-4344-aeaf-448b5d344d9e",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Fernando Palma Rodr&iacute;guez creates robotic sculptures that combine mechanical elements with materials like feathers, soil, and seeds. The artist is from a rural farming community outside Mexico City, and he studied engineering in college. The natural and mechanical <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> highlight these two aspects of his background.</p>",
+    "keys": [
+      "ed778ca5-3d1d-46d3-b5cc-5b208d680266"
+    ],
+    "answerOptions": [
+      {
+        "id": "bb59c7c1-4be3-4854-a9e0-805ce7cf2bc5",
+        "content": "<p>materials that Palma Rodr&iacute;guez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ed778ca5-3d1d-46d3-b5cc-5b208d680266",
+        "content": "<p>materials that Palma Rodr&iacute;guez uses in his art</p>"
+      },
+      {
+        "id": "74c3730c-6e8f-4015-abe1-68ba582b5f86",
+        "content": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodr&iacute;guez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "2bb0a0ed-08ed-4396-9305-2799d412d2a8",
+        "content": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodr&iacute;guez uses in his art</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the punctuation of an integrated relative clause within a sentence. No punctuation is needed between the noun phrase (&ldquo;The natural and mechanical materials&rdquo;) and the integrated relative clause (&ldquo;that Palma Rodr&iacute;guez uses in his art&rdquo;). The integrated relative clause provides essential information about the materials, so no punctuation should separate it from the noun phrase it modifies. Additionally, no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural and mechanical materials that Palma Rodr&iacute;guez uses in his art&rdquo;) and its main verb (&ldquo;highlight&rdquo;).</p><p>Choice A is incorrect because no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural...art&rdquo;) and its main verb (&ldquo;highlight&rdquo;). Choice C is incorrect because no punctuation is needed between the noun phrase (&ldquo;The natural...materials&rdquo;) and the integrated relative clause (&ldquo;that...art&rdquo;) that modifies it. Additionally, no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural...art&rdquo;) and its main verb (&ldquo;highlight&rdquo;). Choice D is incorrect because no punctuation is needed between the noun phrase (&ldquo;The natural...materials&rdquo;) and the integrated relative clause (&ldquo;that...art&rdquo;) that modifies it.</p>",
+    "externalid": "21fbde8c-e745-471a-9fa8-b2cee04b8ed2",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Fernando Palma Rodr&iacute;guez creates robotic sculptures that combine mechanical elements with materials like feathers, soil, and seeds. The artist is from a rural farming community outside Mexico City, and he studied engineering in college. The natural and mechanical <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> highlight these two aspects of his background.</p>",
+    "keys": [
+      "ed778ca5-3d1d-46d3-b5cc-5b208d680266"
+    ],
+    "answerOptions": [
+      {
+        "id": "bb59c7c1-4be3-4854-a9e0-805ce7cf2bc5",
+        "content": "<p>materials that Palma Rodr&iacute;guez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ed778ca5-3d1d-46d3-b5cc-5b208d680266",
+        "content": "<p>materials that Palma Rodr&iacute;guez uses in his art</p>"
+      },
+      {
+        "id": "74c3730c-6e8f-4015-abe1-68ba582b5f86",
+        "content": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodr&iacute;guez uses in his art<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "2bb0a0ed-08ed-4396-9305-2799d412d2a8",
+        "content": "<p>materials<span data-ssml-say-as=\"characters\">,</span> that Palma Rodr&iacute;guez uses in his art</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the punctuation of an integrated relative clause within a sentence. No punctuation is needed between the noun phrase (&ldquo;The natural and mechanical materials&rdquo;) and the integrated relative clause (&ldquo;that Palma Rodr&iacute;guez uses in his art&rdquo;). The integrated relative clause provides essential information about the materials, so no punctuation should separate it from the noun phrase it modifies. Additionally, no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural and mechanical materials that Palma Rodr&iacute;guez uses in his art&rdquo;) and its main verb (&ldquo;highlight&rdquo;).</p><p>Choice A is incorrect because no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural...art&rdquo;) and its main verb (&ldquo;highlight&rdquo;). Choice C is incorrect because no punctuation is needed between the noun phrase (&ldquo;The natural...materials&rdquo;) and the integrated relative clause (&ldquo;that...art&rdquo;) that modifies it. Additionally, no punctuation is needed between the sentence&rsquo;s subject (&ldquo;The natural...art&rdquo;) and its main verb (&ldquo;highlight&rdquo;). Choice D is incorrect because no punctuation is needed between the noun phrase (&ldquo;The natural...materials&rdquo;) and the integrated relative clause (&ldquo;that...art&rdquo;) that modifies it.</p>",
+    "externalid": "21fbde8c-e745-471a-9fa8-b2cee04b8ed2",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.470548+00:00",
+    "modified_time": "2026-09-13T17:10:07.470548+00:00"
+  }
+}

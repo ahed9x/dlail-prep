@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "2584bcfb",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "084d8f9f-c1fe-4c1b-8c34-e8d1f0cb8182",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959377,
+    "update_date": 1691007959377,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=2584bcfb&external_id=084d8f9f-c1fe-4c1b-8c34-e8d1f0cb8182&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Matthew D. Rocklage and team examined whether consumer ratings of movies can predict box office success. The team considered both numeric star ratings and written reviews in their research. To analyze the written reviews, the team measured the emotionality—the degree to which a written review expresses an emotional reaction—of user reviews on a movie rating website, assigning each review an emotionality score. After reviewing this research, a student argues that the emotionality of movie reviews is unrelated to a movie’s success at the box office.</p>",
+    "stem_html": "<p>Which finding, if true, would most directly weaken the student’s conclusion?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Movies that had the highest average emotionality scores received the lowest average star ratings on the movie rating website. </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>The average emotionality score of a movie’s reviews was a positive predictor of that movie’s box office earnings. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>More than half of the movies that the team examined received an average star rating of 3 out of 5 stars.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>The movies that were most successful at the box office tended to have high average star ratings.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. This choice weakens the student’s conclusion by suggesting that the emotionality of movie reviews is related to box office success: the higher the emotionality score, the better the movie performs at the box office. </p><p>Choice A is incorrect. While this choice does mention emotionality scores, it only connects them to star ratings, not to box office success. Choice C is incorrect. The fact that many movies received an average star rating doesn’t tell us anything about the relationship between emotionality and box office success. Choice D is incorrect. While this choice suggests that star ratings can predict box office success, it doesn’t address the issue of emotionality in written reviews, which is the focus of the student’s conclusion. </p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959377,
+    "external_id": "084d8f9f-c1fe-4c1b-8c34-e8d1f0cb8182",
+    "ibn": null,
+    "pPcc": "SAT#INI",
+    "primary_class_cd": "INI",
+    "primary_class_cd_desc": "Information and Ideas",
+    "program": "SAT",
+    "questionId": "2584bcfb",
+    "score_band_range_cd": 6,
+    "skill_cd": "COE",
+    "skill_desc": "Command of Evidence",
+    "updateDate": 1691007959377,
+    "uId": "70592592-23d1-4927-948a-ac160e0023f8",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "235c4e4e-0a9d-42b0-a944-0528fd4b814a",
+    "keys": [
+      "4703e76d-a6cf-40ac-9c3c-30f89ff723e0"
+    ],
+    "rationale": "<p>Choice B is the best answer. This choice weakens the student&rsquo;s conclusion by suggesting that the emotionality of movie reviews is related to box office success: the higher the emotionality score, the better the movie performs at the box office. </p><p>Choice A is incorrect. While this choice does mention emotionality scores, it only connects them to star ratings, not to box office success. Choice C is incorrect. The fact that many movies received an average star rating doesn&rsquo;t tell us anything about the relationship between emotionality and box office success. Choice D is incorrect. While this choice suggests that star ratings can predict box office success, it doesn&rsquo;t address the issue of emotionality in written reviews, which is the focus of the student&rsquo;s conclusion. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding, if true, would most directly weaken the student&rsquo;s conclusion?</p>",
+    "externalid": "084d8f9f-c1fe-4c1b-8c34-e8d1f0cb8182",
+    "stimulus": "<p>Matthew D. Rocklage and team examined whether consumer ratings of movies can predict box office success. The team considered both numeric star ratings and written reviews in their research. To analyze the written reviews, the team measured the emotionality&mdash;the degree to which a written review expresses an emotional reaction&mdash;of user reviews on a movie rating website, assigning each review an emotionality score. After reviewing this research, a student argues that the emotionality of movie reviews is unrelated to a movie&rsquo;s success at the box office.</p>",
+    "templateclusterid": "108b79d7-b110-421f-a89f-57317da1a9f3",
+    "parenttemplatename": "OSP-KA-TXT-M008",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "4a2b9a4b-41f8-480a-899d-0c93aad92876",
+        "content": "<p>Movies that had the highest average emotionality scores received the lowest average star ratings on the movie rating website.&nbsp;</p>"
+      },
+      {
+        "id": "4703e76d-a6cf-40ac-9c3c-30f89ff723e0",
+        "content": "<p>The average emotionality score of a movie&rsquo;s reviews was a positive predictor of that movie&rsquo;s box office earnings.&nbsp;</p>"
+      },
+      {
+        "id": "bc7ff556-98c9-42a8-806e-26fbb231f90a",
+        "content": "<p>More than half of the movies that the team examined received an average star rating of 3 out of 5 stars.</p>"
+      },
+      {
+        "id": "737cec55-1f82-4d61-92d8-30878a8c523c",
+        "content": "<p>The movies that were most successful at the box office tended to have high average star ratings.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "235c4e4e-0a9d-42b0-a944-0528fd4b814a",
+    "keys": [
+      "4703e76d-a6cf-40ac-9c3c-30f89ff723e0"
+    ],
+    "rationale": "<p>Choice B is the best answer. This choice weakens the student&rsquo;s conclusion by suggesting that the emotionality of movie reviews is related to box office success: the higher the emotionality score, the better the movie performs at the box office. </p><p>Choice A is incorrect. While this choice does mention emotionality scores, it only connects them to star ratings, not to box office success. Choice C is incorrect. The fact that many movies received an average star rating doesn&rsquo;t tell us anything about the relationship between emotionality and box office success. Choice D is incorrect. While this choice suggests that star ratings can predict box office success, it doesn&rsquo;t address the issue of emotionality in written reviews, which is the focus of the student&rsquo;s conclusion. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding, if true, would most directly weaken the student&rsquo;s conclusion?</p>",
+    "externalid": "084d8f9f-c1fe-4c1b-8c34-e8d1f0cb8182",
+    "stimulus": "<p>Matthew D. Rocklage and team examined whether consumer ratings of movies can predict box office success. The team considered both numeric star ratings and written reviews in their research. To analyze the written reviews, the team measured the emotionality&mdash;the degree to which a written review expresses an emotional reaction&mdash;of user reviews on a movie rating website, assigning each review an emotionality score. After reviewing this research, a student argues that the emotionality of movie reviews is unrelated to a movie&rsquo;s success at the box office.</p>",
+    "templateclusterid": "108b79d7-b110-421f-a89f-57317da1a9f3",
+    "parenttemplatename": "OSP-KA-TXT-M008",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "4a2b9a4b-41f8-480a-899d-0c93aad92876",
+        "content": "<p>Movies that had the highest average emotionality scores received the lowest average star ratings on the movie rating website.&nbsp;</p>"
+      },
+      {
+        "id": "4703e76d-a6cf-40ac-9c3c-30f89ff723e0",
+        "content": "<p>The average emotionality score of a movie&rsquo;s reviews was a positive predictor of that movie&rsquo;s box office earnings.&nbsp;</p>"
+      },
+      {
+        "id": "bc7ff556-98c9-42a8-806e-26fbb231f90a",
+        "content": "<p>More than half of the movies that the team examined received an average star rating of 3 out of 5 stars.</p>"
+      },
+      {
+        "id": "737cec55-1f82-4d61-92d8-30878a8c523c",
+        "content": "<p>The movies that were most successful at the box office tended to have high average star ratings.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.095561+00:00",
+    "modified_time": "2026-09-13T17:10:05.095561+00:00"
+  }
+}

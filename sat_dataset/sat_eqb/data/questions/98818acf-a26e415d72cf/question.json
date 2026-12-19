@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "question_id": "98818acf",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Percentages",
+    "skill_code": "Q.B.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "0eac6bca-d744-4e7a-be68-7d4922a300ce",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603430,
+    "update_date": 1785434603430,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=98818acf&external_id=0eac6bca-d744-4e7a-be68-7d4922a300ce&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.B.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">The number of audiobooks in a library increased by <math alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> from last year to this year. The number of audiobooks in the library last year was <math alttext=\"n\"><mi>n</mi>\n</math>, and the number of audiobooks in the library this year is <math alttext=\"b n\"><mrow>\n<mi>b</mi>\n<mi>n</mi>\n</mrow>\n</math>, where <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"n\"><mi>n</mi>\n</math> are constants. What is the value of <math alttext=\"b\"><mi>b</mi>\n</math>?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"2.31\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2.31</mn></math>. It’s given that the number of audiobooks in the library increased by <math alttext=\"131 percent sign\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>131</mn><mo>%</mo></math> from last year to this year. Converting <math alttext=\"131 percent sign\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>131</mn><mo>%</mo></math> to a decimal yields <math alttext=\"1.31\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1.31</mn></math>. It’s also given that the number of audiobooks in the library last year was <math alttext=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi></math>, where <math alttext=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi></math> is a constant. It follows that the number of audiobooks in the library this year can be represented by <math alttext=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi></math> plus <math alttext=\"131 percent sign\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>131</mn><mo>%</mo></math> of <math alttext=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi></math>, or <math alttext=\"n plus 1.31 n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo>+</mo><mn>1.31</mn><mi>n</mi></math>. Combining like terms in this expression yields <math alttext=\"2.31 n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2.31</mn><mi>n</mi></math>. Since the number of audiobooks in the library this year is represented as <math alttext=\"b n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mi>n</mi></math>, where <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> is a constant, it follows that the value of <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> is <math alttext=\"2.31\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2.31</mn></math>.</p>",
+    "correct_answers": [
+      "2.31"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603430,
+    "pPcc": "SAT#Q",
+    "questionId": "98818acf",
+    "skill_cd": "Q.B.",
+    "child_name": "Q.B.2XP091.R6CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Percentages",
+    "createDate": 1785434603430,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "",
+    "external_id": "0eac6bca-d744-4e7a-be68-7d4922a300ce",
+    "primary_class_cd": "Q",
+    "uId": "f7434edd-6cb9-402c-b56e-b9a578c41447",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">The number of audiobooks in a library increased by <math alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> from last year to this year. The number of audiobooks in the library last year was <math alttext=\"n\"><mi>n</mi>\n</math>, and the number of audiobooks in the library this year is <math alttext=\"b n\"><mrow>\n\t<mi>b</mi>\n\t<mi>n</mi>\n</mrow>\n</math>, where <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"n\"><mi>n</mi>\n</math> are constants. What is the value of <math alttext=\"b\"><mi>b</mi>\n</math>?</p>",
+    "keys": [
+      "2.31"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31\"><mn>2.31</mn></math>. It&rsquo;s given that the number of audiobooks in the library increased by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> from last year to this year. Converting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> to a decimal yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.31\"><mn>1.31</mn></math>. It&rsquo;s also given that the number of audiobooks in the library last year was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> is a constant. It follows that the number of audiobooks in the library this year can be represented by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> plus <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n plus 1.31 n\"><mi>n</mi><mo>+</mo><mn>1.31</mn><mi>n</mi></math>. Combining like terms in this expression yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31 n\"><mn>2.31</mn><mi>n</mi></math>. Since the number of audiobooks in the library this year is represented as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b n\"><mi>b</mi><mi>n</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is a constant, it follows that the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31\"><mn>2.31</mn></math>.</p>",
+    "externalid": "0eac6bca-d744-4e7a-be68-7d4922a300ce",
+    "correct_answer": [
+      "2.31"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">The number of audiobooks in a library increased by <math alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> from last year to this year. The number of audiobooks in the library last year was <math alttext=\"n\"><mi>n</mi>\n</math>, and the number of audiobooks in the library this year is <math alttext=\"b n\"><mrow>\n\t<mi>b</mi>\n\t<mi>n</mi>\n</mrow>\n</math>, where <math alttext=\"b\"><mi>b</mi>\n</math> and <math alttext=\"n\"><mi>n</mi>\n</math> are constants. What is the value of <math alttext=\"b\"><mi>b</mi>\n</math>?</p>",
+    "keys": [
+      "2.31"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31\"><mn>2.31</mn></math>. It&rsquo;s given that the number of audiobooks in the library increased by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> from last year to this year. Converting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> to a decimal yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.31\"><mn>1.31</mn></math>. It&rsquo;s also given that the number of audiobooks in the library last year was <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> is a constant. It follows that the number of audiobooks in the library this year can be represented by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> plus <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"131 percent sign\"><mn>131</mn><mo>%</mo></math> of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n plus 1.31 n\"><mi>n</mi><mo>+</mo><mn>1.31</mn><mi>n</mi></math>. Combining like terms in this expression yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31 n\"><mn>2.31</mn><mi>n</mi></math>. Since the number of audiobooks in the library this year is represented as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b n\"><mi>b</mi><mi>n</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is a constant, it follows that the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2.31\"><mn>2.31</mn></math>.</p>",
+    "externalid": "0eac6bca-d744-4e7a-be68-7d4922a300ce",
+    "correct_answer": [
+      "2.31"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:43.904221+00:00",
+    "modified_time": "2026-09-13T17:09:43.904221+00:00"
+  }
+}

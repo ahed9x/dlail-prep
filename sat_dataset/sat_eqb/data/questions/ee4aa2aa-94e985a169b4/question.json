@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "ee4aa2aa",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "47474852-6ff8-4b48-a279-fe85c6295046",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=ee4aa2aa&external_id=47474852-6ff8-4b48-a279-fe85c6295046&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>During a <span data-ssml-say-as=\"date\">2022</span> expedition led by research zoologist Andrea Quattrini, scientists discovered a new species of black coral off the coast of Puerto Rico. Like other black corals, the newly discovered species, which they named <em>Aphanipathes puertoricoensis,</em> has coiled branching structures that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it survive in the deep sea.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>has helped</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>helps</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>helping</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>help</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The plural verb “help” provides the relative clause beginning with “that” with a finite verb and agrees in number with the plural subject “coiled branching structures.”</p><p>Choice A is incorrect because the singular verb “has helped” doesn’t agree in number with the plural subject “coiled branching structures.” Choice B is incorrect because the singular verb “helps” doesn’t agree in number with the plural subject “coiled branching structures.” Choice C is incorrect because it results in an ungrammatical sentence. The nonfinite participle “helping” doesn’t supply a finite verb to the relative clause beginning with “that.”</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#SEC",
+    "questionId": "ee4aa2aa",
+    "skill_cd": "FSS",
+    "child_name": "OSP-097-SEC-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "47474852-6ff8-4b48-a279-fe85c6295046",
+    "primary_class_cd": "SEC",
+    "uId": "2c614b21-11c1-4b85-91b0-45928106e619",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>During a <span data-ssml-say-as=\"date\">2022</span> expedition led by research zoologist Andrea Quattrini, scientists discovered a new species of black coral off the coast of Puerto Rico. Like other black corals, the newly discovered species, which they named <em>Aphanipathes puertoricoensis,</em> has coiled branching structures that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it survive in the deep sea.</p>",
+    "keys": [
+      "f6741645-8a73-46f4-9571-88699f7dea7f"
+    ],
+    "answerOptions": [
+      {
+        "id": "87a19cce-938e-41ba-a9b2-0cbe2115c06b",
+        "content": "<p>has helped</p>"
+      },
+      {
+        "id": "9a9fc78a-004d-490e-a50a-c7d24cceb027",
+        "content": "<p>helps</p>"
+      },
+      {
+        "id": "87093a4b-7ba3-4371-a2ee-2b795fb3018f",
+        "content": "<p>helping</p>"
+      },
+      {
+        "id": "f6741645-8a73-46f4-9571-88699f7dea7f",
+        "content": "<p>help</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The plural verb &ldquo;help&rdquo; provides the relative clause beginning with &ldquo;that&rdquo; with a finite verb and agrees in number with the plural subject &ldquo;coiled branching structures.&rdquo;</p><p>Choice A is incorrect because the singular verb &ldquo;has helped&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;coiled branching structures.&rdquo; Choice B is incorrect because the singular verb &ldquo;helps&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;coiled branching structures.&rdquo; Choice C is incorrect because it results in an ungrammatical sentence. The nonfinite participle &ldquo;helping&rdquo; doesn&rsquo;t supply a finite verb to the relative clause beginning with &ldquo;that.&rdquo;</p>",
+    "externalid": "47474852-6ff8-4b48-a279-fe85c6295046",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>During a <span data-ssml-say-as=\"date\">2022</span> expedition led by research zoologist Andrea Quattrini, scientists discovered a new species of black coral off the coast of Puerto Rico. Like other black corals, the newly discovered species, which they named <em>Aphanipathes puertoricoensis,</em> has coiled branching structures that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> it survive in the deep sea.</p>",
+    "keys": [
+      "f6741645-8a73-46f4-9571-88699f7dea7f"
+    ],
+    "answerOptions": [
+      {
+        "id": "87a19cce-938e-41ba-a9b2-0cbe2115c06b",
+        "content": "<p>has helped</p>"
+      },
+      {
+        "id": "9a9fc78a-004d-490e-a50a-c7d24cceb027",
+        "content": "<p>helps</p>"
+      },
+      {
+        "id": "87093a4b-7ba3-4371-a2ee-2b795fb3018f",
+        "content": "<p>helping</p>"
+      },
+      {
+        "id": "f6741645-8a73-46f4-9571-88699f7dea7f",
+        "content": "<p>help</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The plural verb &ldquo;help&rdquo; provides the relative clause beginning with &ldquo;that&rdquo; with a finite verb and agrees in number with the plural subject &ldquo;coiled branching structures.&rdquo;</p><p>Choice A is incorrect because the singular verb &ldquo;has helped&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;coiled branching structures.&rdquo; Choice B is incorrect because the singular verb &ldquo;helps&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;coiled branching structures.&rdquo; Choice C is incorrect because it results in an ungrammatical sentence. The nonfinite participle &ldquo;helping&rdquo; doesn&rsquo;t supply a finite verb to the relative clause beginning with &ldquo;that.&rdquo;</p>",
+    "externalid": "47474852-6ff8-4b48-a279-fe85c6295046",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.030536+00:00",
+    "modified_time": "2026-09-13T17:10:07.030536+00:00"
+  }
+}

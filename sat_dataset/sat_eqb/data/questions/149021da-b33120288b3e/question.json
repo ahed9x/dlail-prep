@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "question_id": "149021da",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Geometry and Trigonometry",
+    "domain_code": "S",
+    "skill": "Circles",
+    "skill_code": "S.D.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "c744c3b6-b2fb-433d-8650-de2dcf230cc9",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603432,
+    "update_date": 1785434603432,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=149021da&external_id=c744c3b6-b2fb-433d-8650-de2dcf230cc9&domain=Geometry+and+Trigonometry&domain_code=S&skill_code=S.D.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">A circle has center <math alttext=\"upper P\"><mi>P</mi>\n</math>, and points <math alttext=\"upper A\"><mi>A</mi>\n</math> and <math alttext=\"upper B\"><mi>B</mi>\n</math> lie on the circle. The measure of arc <math alttext=\"upper A upper B\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"45 degree\"><mn>45</mn><mo>°</mo></math> and the length of arc <math alttext=\"upper A upper B\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"4 pi\"><mrow>\n<mn>4</mn>\n<mi>π</mi>\n</mrow>\n</math> units. What is the length, in units, of the radius of the circle?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"16\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>16</mn></math>. It’s given that the measure of arc <math alttext=\"upper A upper B\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi></math> is <math alttext=\"45 degree\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>45</mn><mo>°</mo></math> and the length of arc <math alttext=\"upper A upper B\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi></math> is <math alttext=\"4 pi\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>4</mn><mi>π</mi></math> units. In a circle, the circumference corresponds to an arc measure of <math alttext=\"360 degree\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>360</mn><mo>°</mo></math>. Therefore, the ratio of the measure of arc <math alttext=\"upper A upper B\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi></math> to <math alttext=\"360 degree\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>360</mn><mo>°</mo></math> is equal to the ratio of the length of arc <math alttext=\"upper A upper B\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>A</mi><mi>B</mi></math> to the circumference. Since the circumference of a circle is <math alttext=\"2 pi r\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>2</mn><mi>π</mi><mi>r</mi></math>, it follows that <math alttext=\"StartFraction 45 Over 360 EndFraction equals StartFraction 4 pi Over 2 pi r EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>45</mn><mn>360</mn></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mi>π</mi></mrow><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow></mfrac></math>. This equation can be rewritten as <math alttext=\"one eighth equals StartFraction 2 Over r EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mi>r</mi></mfrac></math>. Multiplying both sides of this equation by <math alttext=\"8 r\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>8</mn><mi>r</mi></math> yields <math alttext=\"1 left parenthesis r right parenthesis equals 2 left parenthesis 8 right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn><mo>(</mo><mi>r</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mn>8</mn><mo>)</mo></math>, or <math alttext=\"r equals 16\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>r</mi><mo>=</mo><mn>16</mn></math>. Therefore, the length, in units, of the radius of the circle is <math alttext=\"16\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>16</mn></math>.</p>",
+    "correct_answers": [
+      "16"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603432,
+    "pPcc": "SAT#S",
+    "questionId": "149021da",
+    "skill_cd": "S.D.",
+    "child_name": "S.D.1XP002CH013",
+    "score_band_range_cd": 7,
+    "skill_desc": "Circles",
+    "createDate": 1785434603432,
+    "program": "SAT",
+    "primary_class_cd_desc": "Geometry and Trigonometry",
+    "ibn": "",
+    "external_id": "c744c3b6-b2fb-433d-8650-de2dcf230cc9",
+    "primary_class_cd": "S",
+    "uId": "becd2528-fe2b-4d7c-8bff-7e5bda8f214e",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">A circle has center <math alttext=\"upper P\"><mi>P</mi>\n</math>, and points <math alttext=\"upper A\"><mi>A</mi>\n</math> and <math alttext=\"upper B\"><mi>B</mi>\n</math> lie on the circle. The measure of arc <math alttext=\"upper A upper B\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"45 degree\"><mn>45</mn><mo>&#176;</mo></math> and the length of arc <math alttext=\"upper A upper B\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"4 pi\"><mrow>\n\t<mn>4</mn>\n\t<mi>&pi;</mi>\n</mrow>\n</math> units. What is the length, in units, of the radius of the circle?</p>",
+    "keys": [
+      "16"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math>. It&rsquo;s given that the measure of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"45 degree\"><mn>45</mn><mo>&#176;</mo></math> and the length of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4 pi\"><mn>4</mn><mi>&#960;</mi></math> units. In a circle, the circumference corresponds to an arc measure of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"360 degree\"><mn>360</mn><mo>&#176;</mo></math>. Therefore, the ratio of the measure of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"360 degree\"><mn>360</mn><mo>&#176;</mo></math> is equal to the ratio of the length of arc&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> to the circumference. Since the circumference of a circle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 pi r\"><mn>2</mn><mi>&#960;</mi><mi>r</mi></math>,&nbsp;it follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 45 Over 360 EndFraction equals StartFraction 4 pi Over 2 pi r EndFraction\"><mfrac><mn>45</mn><mn>360</mn></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mi>&#960;</mi></mrow><mrow><mn>2</mn><mi>&#960;</mi><mi>r</mi></mrow></mfrac></math>. This equation can be rewritten as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one eighth equals StartFraction 2 Over r EndFraction\"><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mi>r</mi></mfrac></math>. Multiplying both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8 r\"><mn>8</mn><mi>r</mi></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1 left parenthesis r right parenthesis equals 2 left parenthesis 8 right parenthesis\"><mn>1</mn><mo>(</mo><mi>r</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mn>8</mn><mo>)</mo></math>, or&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r equals 16\"><mi>r</mi><mo>=</mo><mn>16</mn></math>. Therefore, the length, in units, of the radius of the circle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math>.</p>",
+    "externalid": "c744c3b6-b2fb-433d-8650-de2dcf230cc9",
+    "correct_answer": [
+      "16"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">A circle has center <math alttext=\"upper P\"><mi>P</mi>\n</math>, and points <math alttext=\"upper A\"><mi>A</mi>\n</math> and <math alttext=\"upper B\"><mi>B</mi>\n</math> lie on the circle. The measure of arc <math alttext=\"upper A upper B\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"45 degree\"><mn>45</mn><mo>&#176;</mo></math> and the length of arc <math alttext=\"upper A upper B\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n</mrow>\n</math> is <math alttext=\"4 pi\"><mrow>\n\t<mn>4</mn>\n\t<mi>&pi;</mi>\n</mrow>\n</math> units. What is the length, in units, of the radius of the circle?</p>",
+    "keys": [
+      "16"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math>. It&rsquo;s given that the measure of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"45 degree\"><mn>45</mn><mo>&#176;</mo></math> and the length of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"4 pi\"><mn>4</mn><mi>&#960;</mi></math> units. In a circle, the circumference corresponds to an arc measure of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"360 degree\"><mn>360</mn><mo>&#176;</mo></math>. Therefore, the ratio of the measure of arc <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"360 degree\"><mn>360</mn><mo>&#176;</mo></math> is equal to the ratio of the length of arc&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper A upper B\"><mi>A</mi><mi>B</mi></math> to the circumference. Since the circumference of a circle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"2 pi r\"><mn>2</mn><mi>&#960;</mi><mi>r</mi></math>,&nbsp;it follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 45 Over 360 EndFraction equals StartFraction 4 pi Over 2 pi r EndFraction\"><mfrac><mn>45</mn><mn>360</mn></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mi>&#960;</mi></mrow><mrow><mn>2</mn><mi>&#960;</mi><mi>r</mi></mrow></mfrac></math>. This equation can be rewritten as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"one eighth equals StartFraction 2 Over r EndFraction\"><mfrac><mn>1</mn><mn>8</mn></mfrac><mo>=</mo><mfrac><mn>2</mn><mi>r</mi></mfrac></math>. Multiplying both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"8 r\"><mn>8</mn><mi>r</mi></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1 left parenthesis r right parenthesis equals 2 left parenthesis 8 right parenthesis\"><mn>1</mn><mo>(</mo><mi>r</mi><mo>)</mo><mo>=</mo><mn>2</mn><mo>(</mo><mn>8</mn><mo>)</mo></math>, or&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r equals 16\"><mi>r</mi><mo>=</mo><mn>16</mn></math>. Therefore, the length, in units, of the radius of the circle is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math>.</p>",
+    "externalid": "c744c3b6-b2fb-433d-8650-de2dcf230cc9",
+    "correct_answer": [
+      "16"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:51.494591+00:00",
+    "modified_time": "2026-09-13T17:09:51.494591+00:00"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "81f43b85",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "7874904b-6d17-4f70-b5bc-30a06997bf8e",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1786995570033,
+    "update_date": 1786995570033,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=81f43b85&external_id=7874904b-6d17-4f70-b5bc-30a06997bf8e&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>For the past 20 million years, Earth’s magnetic poles in the far north and far south have remained roughly where they are today. This has not always been the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> throughout geologic history, Earth’s magnetic poles have swapped places several times through a process called polar wandering.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>case<span data-ssml-say-as=\"characters\">,</span> though</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>case<span data-ssml-say-as=\"characters\">;</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. Placing the semicolon after the supplementary adverb “though” correctly indicates that the contrast in the text is between the information in the first sentence (that Earth’s magnetic poles have remained fixed for the past 20 million years) and the initial clause of the second sentence (“This has not always been the case”), rather than between the two clauses of the second sentence.</p><p>Choice A is incorrect. Using the adverb “though” as the head of a subordinate clause illogically indicates that the information in the previous main clause (“This…case”) is contrary to the information in the subordinate clause. Instead, the information in the second clause (that Earth’s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth’s magnetic poles are not as fixed as they may seem). Choice B is incorrect because it results in a comma splice. Commas can’t be used in this way to punctuate a supplementary word or phrase between two main clauses. Choice C is incorrect. Using a semicolon after “case” places the adverb “though” inside the second main clause (“throughout…wandering”), illogically indicating that the information in the previous main clause is contrary to the information in the second one. Instead, the information in the second main clause (that Earth’s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth’s magnetic poles are not as fixed as they may seem).</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1786995570033,
+    "pPcc": "SAT#SEC",
+    "questionId": "81f43b85",
+    "skill_cd": "BOU",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1786995570033,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "7874904b-6d17-4f70-b5bc-30a06997bf8e",
+    "primary_class_cd": "SEC",
+    "uId": "0f8f83ce-0d2d-428c-901e-ba1a840313eb",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>For the past 20 million years, Earth&rsquo;s magnetic poles in the far north and far south have remained roughly where they are today. This has not always been the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> throughout geologic history, Earth&rsquo;s magnetic poles have swapped places several times through a process called polar wandering.</p>",
+    "keys": [
+      "283bc793-47fe-48ec-a830-60ee4967a0ee"
+    ],
+    "answerOptions": [
+      {
+        "id": "c59cc5dd-ea9d-4490-a588-18c7f8ca5e06",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though</p>"
+      },
+      {
+        "id": "2cc9c097-bbcf-449c-b20f-2eb07a24e7f3",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "c0172600-21fe-4269-ad6f-105c82048456",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">;</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "283bc793-47fe-48ec-a830-60ee4967a0ee",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. Placing the semicolon after the supplementary adverb &ldquo;though&rdquo; correctly indicates that the contrast in the text is between the information in the first sentence (that Earth&rsquo;s magnetic poles have remained fixed for the past 20 million years) and the initial clause of the second sentence (&ldquo;This has not always been the case&rdquo;), rather than between the two clauses of the second sentence.</p><p>Choice A is incorrect. Using the adverb &ldquo;though&rdquo; as the head of a subordinate clause illogically indicates that the information in the previous main clause (&ldquo;This&hellip;case&rdquo;) is contrary to the information in the subordinate clause. Instead, the information in the second clause (that Earth&rsquo;s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth&rsquo;s magnetic poles are not as fixed as they may seem). Choice B is incorrect because it results in a comma splice. Commas can&rsquo;t be used in this way to punctuate a supplementary word or phrase between two main clauses. Choice C is incorrect. Using a semicolon after &ldquo;case&rdquo; places the adverb &ldquo;though&rdquo; inside the second main clause (&ldquo;throughout&hellip;wandering&rdquo;), illogically indicating that the information in the previous main clause is contrary to the information in the second one. Instead, the information in the second main clause (that Earth&rsquo;s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth&rsquo;s magnetic poles are not as fixed as they may seem).</p>",
+    "externalid": "7874904b-6d17-4f70-b5bc-30a06997bf8e",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>For the past 20 million years, Earth&rsquo;s magnetic poles in the far north and far south have remained roughly where they are today. This has not always been the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> throughout geologic history, Earth&rsquo;s magnetic poles have swapped places several times through a process called polar wandering.</p>",
+    "keys": [
+      "283bc793-47fe-48ec-a830-60ee4967a0ee"
+    ],
+    "answerOptions": [
+      {
+        "id": "c59cc5dd-ea9d-4490-a588-18c7f8ca5e06",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though</p>"
+      },
+      {
+        "id": "2cc9c097-bbcf-449c-b20f-2eb07a24e7f3",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "c0172600-21fe-4269-ad6f-105c82048456",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">;</span> though<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "283bc793-47fe-48ec-a830-60ee4967a0ee",
+        "content": "<p>case<span data-ssml-say-as=\"characters\">,</span> though<span data-ssml-say-as=\"characters\">;</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of punctuation within a sentence. Placing the semicolon after the supplementary adverb &ldquo;though&rdquo; correctly indicates that the contrast in the text is between the information in the first sentence (that Earth&rsquo;s magnetic poles have remained fixed for the past 20 million years) and the initial clause of the second sentence (&ldquo;This has not always been the case&rdquo;), rather than between the two clauses of the second sentence.</p><p>Choice A is incorrect. Using the adverb &ldquo;though&rdquo; as the head of a subordinate clause illogically indicates that the information in the previous main clause (&ldquo;This&hellip;case&rdquo;) is contrary to the information in the subordinate clause. Instead, the information in the second clause (that Earth&rsquo;s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth&rsquo;s magnetic poles are not as fixed as they may seem). Choice B is incorrect because it results in a comma splice. Commas can&rsquo;t be used in this way to punctuate a supplementary word or phrase between two main clauses. Choice C is incorrect. Using a semicolon after &ldquo;case&rdquo; places the adverb &ldquo;though&rdquo; inside the second main clause (&ldquo;throughout&hellip;wandering&rdquo;), illogically indicating that the information in the previous main clause is contrary to the information in the second one. Instead, the information in the second main clause (that Earth&rsquo;s magnetic poles have swapped places several times) elaborates on the statement made in the previous clause (that Earth&rsquo;s magnetic poles are not as fixed as they may seem).</p>",
+    "externalid": "7874904b-6d17-4f70-b5bc-30a06997bf8e",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.900619+00:00",
+    "modified_time": "2026-09-13T17:10:06.900619+00:00"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "594b4a94",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "8d60a30c-fcdb-46e7-b6e5-c48625b28d83",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959358,
+    "update_date": 1691007959358,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=594b4a94&external_id=8d60a30c-fcdb-46e7-b6e5-c48625b28d83&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The field of geological oceanography owes much to American <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Marie Tharp, a pioneering oceanographic cartographer whose detailed topographical maps of the ocean floor and its multiple rift valleys helped garner acceptance for the theories of plate tectonics and continental drift.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>geologist,</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>geologist</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>geologist;</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>geologist:</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. “Marie tharp” is essential information that completes the first clause — the first clause doesn’t function without it. So we don’t want to separate it with punctuation. </p><p>Choice A is incorrect. This choice creates a punctuation error. “The field of geological oceanography owes much to American geologist” is unclear: which geologist are we talking about? We need the “Marie Tharp” for clarity, which means it’s essential information and should not be separated by a comma. Choice C is incorrect. This choice creates a punctuation error. “The field of geological oceanography owes much to American geologist” is unclear: which geologist are we talking about? We need the “Marie Tharp” for clarity, which means it’s essential information and should not be separated by a semicolon. Choice D is incorrect. This choice creates a punctuation error. “The field of geological oceanography owes much to American geologist” is unclear: which geologist are we talking about? We need the “Marie Tharp” for clarity, which means it’s essential information and should not be separated by a colon. </p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959358,
+    "external_id": "8d60a30c-fcdb-46e7-b6e5-c48625b28d83",
+    "ibn": null,
+    "pPcc": "SAT#SEC",
+    "primary_class_cd": "SEC",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "program": "SAT",
+    "questionId": "594b4a94",
+    "score_band_range_cd": 6,
+    "skill_cd": "BOU",
+    "skill_desc": "Boundaries",
+    "updateDate": 1691007959358,
+    "uId": "a79b66c9-8943-4bc3-bb54-44edd54a9745",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "dfb21238-ff24-4c8b-8f19-bf46606c730a",
+    "keys": [
+      "976cd32e-46a6-45a7-afde-4d076c44e9a9"
+    ],
+    "rationale": "<p>Choice B is the best answer. &ldquo;Marie tharp&rdquo; is essential information that completes the first clause &mdash; the first clause doesn&rsquo;t function without it. So we don&rsquo;t want to separate it with punctuation.&nbsp;</p><p>Choice A is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a comma.&nbsp;Choice C is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a semicolon.&nbsp;Choice D is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a colon.&nbsp;</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "8d60a30c-fcdb-46e7-b6e5-c48625b28d83",
+    "stimulus": "<p>The field of geological oceanography owes much to American <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Marie Tharp, a pioneering oceanographic cartographer whose detailed topographical maps of the ocean floor and its multiple rift valleys helped garner acceptance for the theories of plate tectonics and continental drift.</p>",
+    "templateclusterid": "ad3f2412-d330-4cf7-aedb-7d7eca1c5b73",
+    "parenttemplatename": "OSP-KA-BOU-H004",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "d68ccf79-86e5-4a9d-872c-c77f87be5246",
+        "content": "<p>geologist,</p>"
+      },
+      {
+        "id": "976cd32e-46a6-45a7-afde-4d076c44e9a9",
+        "content": "<p>geologist</p>"
+      },
+      {
+        "id": "a2a55579-098b-4bfa-a5d1-b43d3de79ab8",
+        "content": "<p>geologist;</p>"
+      },
+      {
+        "id": "f904dd6c-1783-4214-9cb3-2fcb9117eac7",
+        "content": "<p>geologist:</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "dfb21238-ff24-4c8b-8f19-bf46606c730a",
+    "keys": [
+      "976cd32e-46a6-45a7-afde-4d076c44e9a9"
+    ],
+    "rationale": "<p>Choice B is the best answer. &ldquo;Marie tharp&rdquo; is essential information that completes the first clause &mdash; the first clause doesn&rsquo;t function without it. So we don&rsquo;t want to separate it with punctuation.&nbsp;</p><p>Choice A is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a comma.&nbsp;Choice C is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a semicolon.&nbsp;Choice D is incorrect. This choice creates a punctuation error. &ldquo;The field of geological oceanography owes much to American geologist&rdquo; is unclear: which geologist are we talking about? We need the &ldquo;Marie Tharp&rdquo; for clarity, which means it&rsquo;s essential information and should not be separated by a colon.&nbsp;</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "8d60a30c-fcdb-46e7-b6e5-c48625b28d83",
+    "stimulus": "<p>The field of geological oceanography owes much to American <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Marie Tharp, a pioneering oceanographic cartographer whose detailed topographical maps of the ocean floor and its multiple rift valleys helped garner acceptance for the theories of plate tectonics and continental drift.</p>",
+    "templateclusterid": "ad3f2412-d330-4cf7-aedb-7d7eca1c5b73",
+    "parenttemplatename": "OSP-KA-BOU-H004",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "d68ccf79-86e5-4a9d-872c-c77f87be5246",
+        "content": "<p>geologist,</p>"
+      },
+      {
+        "id": "976cd32e-46a6-45a7-afde-4d076c44e9a9",
+        "content": "<p>geologist</p>"
+      },
+      {
+        "id": "a2a55579-098b-4bfa-a5d1-b43d3de79ab8",
+        "content": "<p>geologist;</p>"
+      },
+      {
+        "id": "f904dd6c-1783-4214-9cb3-2fcb9117eac7",
+        "content": "<p>geologist:</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.675929+00:00",
+    "modified_time": "2026-09-13T17:10:07.675929+00:00"
+  }
+}

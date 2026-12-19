@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "question_id": "4c5ea142",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Ratios, rates, proportional relationships, and units",
+    "skill_code": "Q.A.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "93a3d90a-8e47-405b-bf18-8a2d7da11a63",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603430,
+    "update_date": 1785434603430,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=4c5ea142&external_id=93a3d90a-8e47-405b-bf18-8a2d7da11a63&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.A.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">On average, a certain plant grows <math alttext=\"87\"><mn>87</mn>\n</math> millimeters every <math alttext=\"m\"><mi>m</mi>\n</math> months. At this rate, which expression represents the number of millimeters, on average, the plant grows every <math alttext=\"k\"><mi>k</mi>\n</math> years?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p><math alttext=\"StartFraction 29 m Over 4 k EndFraction\"><mfrac><mrow><mn>29</mn><mi>m</mi></mrow><mrow><mn>4</mn><mi>k</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p><math alttext=\"StartFraction 29 k Over 4 m EndFraction\"><mfrac><mrow><mn>29</mn><mi>k</mi></mrow><mrow><mn>4</mn><mi>m</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p><math alttext=\"StartFraction 1,044 m Over k EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>m</mi></mrow><mi>k</mi></mfrac></math></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p><math alttext=\"StartFraction 1,044 k Over m EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math></p>"
+      }
+    ],
+    "rationale_html": "<p style=\"text-align: left;\">Choice D is correct. It’s given that on average, a certain plant grows <math alttext=\"87\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>87</mn></math> millimeters every <math alttext=\"m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>m</mi></math> months. This average rate can be written as <math alttext=\"StartFraction 87 Over m EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month. Since there are <math alttext=\"12\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn></math> months in <math alttext=\"1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math> year, it follows that there are <math alttext=\"12 k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mi>k</mi></math> months in <math alttext=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>k</mi></math> years. Therefore, the number of millimeters, on average, the plant grows every <math alttext=\"k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>k</mi></math> years can be calculated by multiplying the rate <math alttext=\"StartFraction 87 Over m EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month by <math alttext=\"12 k\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>12</mn><mi>k</mi></math> months, which yields <math alttext=\"left parenthesis StartFraction 87 Over m EndFraction right parenthesis left parenthesis 12 k right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>(</mo><mfrac><mn>87</mn><mi>m</mi></mfrac><mo>)</mo></mrow><mo>(</mo><mn>12</mn><mi>k</mi><mo>)</mo></math>, or <math alttext=\"StartFraction 1,044 k Over m EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603430,
+    "pPcc": "SAT#Q",
+    "questionId": "4c5ea142",
+    "skill_cd": "Q.A.",
+    "child_name": "Q.A.4XP077.R3CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Ratios, rates, proportional relationships, and units",
+    "createDate": 1785434603430,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "",
+    "external_id": "93a3d90a-8e47-405b-bf18-8a2d7da11a63",
+    "primary_class_cd": "Q",
+    "uId": "94715064-3345-44f9-a187-db955b2bd198",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">On average, a certain plant grows <math alttext=\"87\"><mn>87</mn>\n</math> millimeters every <math alttext=\"m\"><mi>m</mi>\n</math> months. At this rate, which expression represents the number of millimeters, on average, the plant grows every <math alttext=\"k\"><mi>k</mi>\n</math> years?</p>",
+    "keys": [
+      "6df61b03-d2c8-4f55-9103-c393b10ea952"
+    ],
+    "answerOptions": [
+      {
+        "id": "7b884249-7711-4163-93f0-ee6f8da01529",
+        "content": "<p><math alttext=\"StartFraction 29 m Over 4 k EndFraction\"><mfrac><mrow><mn>29</mn><mi>m</mi></mrow><mrow><mn>4</mn><mi>k</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "id": "21eb85f5-4c21-493e-8f88-c7952c66e681",
+        "content": "<p><math alttext=\"StartFraction 29 k Over 4 m EndFraction\"><mfrac><mrow><mn>29</mn><mi>k</mi></mrow><mrow><mn>4</mn><mi>m</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "id": "58bd2b5d-3e05-4e9f-a2c6-97b94beb1fd1",
+        "content": "<p><math alttext=\"StartFraction 1,044 m Over k EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>m</mi></mrow><mi>k</mi></mfrac></math></p>"
+      },
+      {
+        "id": "6df61b03-d2c8-4f55-9103-c393b10ea952",
+        "content": "<p><math alttext=\"StartFraction 1,044 k Over m EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math></p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice D&nbsp;is correct. It&rsquo;s given that on average, a certain plant grows <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"87\"><mn>87</mn></math> millimeters every <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"m\"><mi>m</mi></math> months. This average rate can be written as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 87 Over m EndFraction\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month. Since there are <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12\"><mn>12</mn></math> months in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1\"><mn>1</mn></math> year, it follows that there are <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 k\"><mn>12</mn><mi>k</mi></math> months in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> years. Therefore, the number of millimeters, on average, the plant grows every <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> years can be calculated by multiplying the rate <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 87 Over m EndFraction\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 k\"><mn>12</mn><mi>k</mi></math> months, which yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"left parenthesis StartFraction 87 Over m EndFraction right parenthesis left parenthesis 12 k right parenthesis\"><mfenced><mfrac><mn>87</mn><mi>m</mi></mfrac></mfenced><mo>(</mo><mn>12</mn><mi>k</mi><mo>)</mo></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 1,044 k Over m EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "93a3d90a-8e47-405b-bf18-8a2d7da11a63",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">On average, a certain plant grows <math alttext=\"87\"><mn>87</mn>\n</math> millimeters every <math alttext=\"m\"><mi>m</mi>\n</math> months. At this rate, which expression represents the number of millimeters, on average, the plant grows every <math alttext=\"k\"><mi>k</mi>\n</math> years?</p>",
+    "keys": [
+      "6df61b03-d2c8-4f55-9103-c393b10ea952"
+    ],
+    "answerOptions": [
+      {
+        "id": "7b884249-7711-4163-93f0-ee6f8da01529",
+        "content": "<p><math alttext=\"StartFraction 29 m Over 4 k EndFraction\"><mfrac><mrow><mn>29</mn><mi>m</mi></mrow><mrow><mn>4</mn><mi>k</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "id": "21eb85f5-4c21-493e-8f88-c7952c66e681",
+        "content": "<p><math alttext=\"StartFraction 29 k Over 4 m EndFraction\"><mfrac><mrow><mn>29</mn><mi>k</mi></mrow><mrow><mn>4</mn><mi>m</mi></mrow></mfrac></math></p>"
+      },
+      {
+        "id": "58bd2b5d-3e05-4e9f-a2c6-97b94beb1fd1",
+        "content": "<p><math alttext=\"StartFraction 1,044 m Over k EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>m</mi></mrow><mi>k</mi></mfrac></math></p>"
+      },
+      {
+        "id": "6df61b03-d2c8-4f55-9103-c393b10ea952",
+        "content": "<p><math alttext=\"StartFraction 1,044 k Over m EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math></p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice D&nbsp;is correct. It&rsquo;s given that on average, a certain plant grows <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"87\"><mn>87</mn></math> millimeters every <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"m\"><mi>m</mi></math> months. This average rate can be written as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 87 Over m EndFraction\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month. Since there are <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12\"><mn>12</mn></math> months in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1\"><mn>1</mn></math> year, it follows that there are <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 k\"><mn>12</mn><mi>k</mi></math> months in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> years. Therefore, the number of millimeters, on average, the plant grows every <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"k\"><mi>k</mi></math> years can be calculated by multiplying the rate <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 87 Over m EndFraction\"><mfrac><mn>87</mn><mi>m</mi></mfrac></math> millimeters per month by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"12 k\"><mn>12</mn><mi>k</mi></math> months, which yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"left parenthesis StartFraction 87 Over m EndFraction right parenthesis left parenthesis 12 k right parenthesis\"><mfenced><mfrac><mn>87</mn><mi>m</mi></mfrac></mfenced><mo>(</mo><mn>12</mn><mi>k</mi><mo>)</mo></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 1,044 k Over m EndFraction\"><mfrac><mrow><mn>1,044</mn><mi>k</mi></mrow><mi>m</mi></mfrac></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "93a3d90a-8e47-405b-bf18-8a2d7da11a63",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:38.156070+00:00",
+    "modified_time": "2026-09-13T17:09:38.156070+00:00"
+  }
+}

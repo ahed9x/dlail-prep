@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "df46a2ee",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Text Structure and Purpose",
+    "skill_code": "TSP",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "76bf8cd6-f573-4f30-a750-5030c3070924",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959375,
+    "update_date": 1691007959375,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=df46a2ee&external_id=76bf8cd6-f573-4f30-a750-5030c3070924&domain=Craft+and+Structure&domain_code=CAS&skill_code=TSP&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The following text is from Joseph Conrad’s 1907 novel <em>The Secret Agent: A Simple Tale. </em>Mr. Verloc is navigating the London streets on his way to a meeting.</p>\n<p>Before reaching Knightsbridge, Mr. Verloc took a turn to the left out of the busy main thoroughfare, uproarious with the traffic of swaying omnibuses and trotting vans, in the almost silent, swift flow of hansoms [horse-drawn carriages]. Under his hat, worn with a slight backward tilt, his hair had been carefully brushed into respectful sleekness; for his business was with an Embassy. And Mr. Verloc, steady like a rock—<u>a soft kind of rock</u>—marched now along a street which could with every propriety be described as private.</p>",
+    "stem_html": "<p>Which choice best describes the function of the underlined phrase in the text as a whole?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>It qualifies an earlier description of Mr. Verloc.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>It emphasizes an internal struggle Mr. Verloc experiences. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It contrasts Mr. Verloc with his surroundings.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>It reveals a private opinion Mr. Verloc holds. </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer. The underline phrase qualifies (meaning adds limits or conditions to) the description of Mr. Verloc as “steady like a rock,” adding that he is a “soft” rock. </p><p>Choice B is incorrect. In fact, the passage never mentions Mr. Verloc experiencing any internal struggles. Choice C is incorrect. The underlined phrase doesn’t contrast Mr. Verloc with his surroundings, but is instead modifying the description of him as a rock. Choice D is incorrect. The underlined phrase doesn’t reveal a private opinion Mr. Verloc holds: instead, it further describes his character for the reader. </p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959375,
+    "external_id": "76bf8cd6-f573-4f30-a750-5030c3070924",
+    "ibn": null,
+    "pPcc": "SAT#CAS",
+    "primary_class_cd": "CAS",
+    "primary_class_cd_desc": "Craft and Structure",
+    "program": "SAT",
+    "questionId": "df46a2ee",
+    "score_band_range_cd": 7,
+    "skill_cd": "TSP",
+    "skill_desc": "Text Structure and Purpose",
+    "updateDate": 1691007959375,
+    "uId": "3273611e-e72f-439b-90f4-26966e30cbe4",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "a6ec87da-7386-47ed-b022-26f3b99a0d11",
+    "keys": [
+      "84f90017-757e-4487-afec-652677866834"
+    ],
+    "rationale": "<p>Choice A is the best answer. The underline phrase qualifies (meaning adds limits or conditions to) the description of Mr. Verloc as &ldquo;steady like a rock,&rdquo; adding that he is a &ldquo;soft&rdquo; rock. </p><p>Choice B is incorrect. In fact, the passage never mentions Mr. Verloc experiencing any internal struggles. Choice C is incorrect. The underlined phrase doesn&rsquo;t contrast Mr. Verloc with his surroundings, but is instead modifying the description of him as a rock. Choice D is incorrect. The underlined phrase doesn&rsquo;t reveal a private opinion Mr. Verloc holds: instead, it further describes his character for the reader. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice best describes the function of the underlined phrase in the text as a whole?</p>",
+    "externalid": "76bf8cd6-f573-4f30-a750-5030c3070924",
+    "stimulus": "<p>The following text is from Joseph Conrad&rsquo;s 1907 novel <em>The Secret Agent: A Simple Tale. </em>Mr. Verloc is navigating the London streets on his way to a meeting.</p>\n<p>Before reaching Knightsbridge, Mr. Verloc took a turn to the left out of the busy main thoroughfare, uproarious with the traffic of swaying omnibuses and trotting vans, in the almost silent, swift flow of hansoms [horse-drawn carriages]. Under his hat, worn with a slight backward tilt, his hair had been carefully brushed into respectful sleekness; for his business was with an Embassy. And Mr. Verloc, steady like a rock&mdash;<u>a soft kind of rock</u>&mdash;marched now along a street which could with every propriety be described as private.</p>",
+    "templateclusterid": "ff0b7407-6043-4014-8f7c-acaeffea0c6d",
+    "parenttemplatename": "OSP-KA-TSP-H005",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "84f90017-757e-4487-afec-652677866834",
+        "content": "<p>It qualifies an earlier description of Mr. Verloc.</p>"
+      },
+      {
+        "id": "e03afb9b-5042-4e79-b101-a23c6f4fa23b",
+        "content": "<p>It emphasizes an internal struggle Mr. Verloc experiences.&nbsp;</p>"
+      },
+      {
+        "id": "d099c1f8-d6f3-479b-87c6-61f58b799200",
+        "content": "<p>It contrasts Mr. Verloc with his surroundings.</p>"
+      },
+      {
+        "id": "383eb7a6-d25a-415f-9ca9-4d502d3ee9d3",
+        "content": "<p>It reveals a private opinion Mr. Verloc holds.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "a6ec87da-7386-47ed-b022-26f3b99a0d11",
+    "keys": [
+      "84f90017-757e-4487-afec-652677866834"
+    ],
+    "rationale": "<p>Choice A is the best answer. The underline phrase qualifies (meaning adds limits or conditions to) the description of Mr. Verloc as &ldquo;steady like a rock,&rdquo; adding that he is a &ldquo;soft&rdquo; rock. </p><p>Choice B is incorrect. In fact, the passage never mentions Mr. Verloc experiencing any internal struggles. Choice C is incorrect. The underlined phrase doesn&rsquo;t contrast Mr. Verloc with his surroundings, but is instead modifying the description of him as a rock. Choice D is incorrect. The underlined phrase doesn&rsquo;t reveal a private opinion Mr. Verloc holds: instead, it further describes his character for the reader. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice best describes the function of the underlined phrase in the text as a whole?</p>",
+    "externalid": "76bf8cd6-f573-4f30-a750-5030c3070924",
+    "stimulus": "<p>The following text is from Joseph Conrad&rsquo;s 1907 novel <em>The Secret Agent: A Simple Tale. </em>Mr. Verloc is navigating the London streets on his way to a meeting.</p>\n<p>Before reaching Knightsbridge, Mr. Verloc took a turn to the left out of the busy main thoroughfare, uproarious with the traffic of swaying omnibuses and trotting vans, in the almost silent, swift flow of hansoms [horse-drawn carriages]. Under his hat, worn with a slight backward tilt, his hair had been carefully brushed into respectful sleekness; for his business was with an Embassy. And Mr. Verloc, steady like a rock&mdash;<u>a soft kind of rock</u>&mdash;marched now along a street which could with every propriety be described as private.</p>",
+    "templateclusterid": "ff0b7407-6043-4014-8f7c-acaeffea0c6d",
+    "parenttemplatename": "OSP-KA-TSP-H005",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "84f90017-757e-4487-afec-652677866834",
+        "content": "<p>It qualifies an earlier description of Mr. Verloc.</p>"
+      },
+      {
+        "id": "e03afb9b-5042-4e79-b101-a23c6f4fa23b",
+        "content": "<p>It emphasizes an internal struggle Mr. Verloc experiences.&nbsp;</p>"
+      },
+      {
+        "id": "d099c1f8-d6f3-479b-87c6-61f58b799200",
+        "content": "<p>It contrasts Mr. Verloc with his surroundings.</p>"
+      },
+      {
+        "id": "383eb7a6-d25a-415f-9ca9-4d502d3ee9d3",
+        "content": "<p>It reveals a private opinion Mr. Verloc holds.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.960988+00:00",
+    "modified_time": "2026-09-13T17:10:05.960988+00:00"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "d1b8a9ad",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Central Ideas and Details",
+    "skill_code": "CID",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "ea859268-8f45-40e6-add4-ecd3844151f4",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959360,
+    "update_date": 1691007959360,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=d1b8a9ad&external_id=ea859268-8f45-40e6-add4-ecd3844151f4&domain=Information+and+Ideas&domain_code=INI&skill_code=CID&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Disco remains one of the most ridiculed popular music genres of the late twentieth century. But as scholars have argued, the genre is far less superficial than many people believe. Take the case of disco icon Donna Summer: she may have been associated with popular songs about love and heartbreak (subjects hardly unique to disco, by the way), but like many Black women singers before her, much of her music also reflects concerns about community and identity. These concerns are present in many of the genre’s greatest songs, and they generally don’t require much digging to reveal.</p>",
+    "stem_html": "<p>What does the text most strongly suggest about the disco genre?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>It has been unjustly ignored by most scholars despite the importance of the themes addressed by many of the genre’s songs.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>It evolved over time from a superficial genre focused on romance to a genre focused on more serious concerns.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It has been unfairly dismissed for the inclusion of subject matter that is also found in other musical genres.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>It gave rise to a Black women’s musical tradition that has endured even though the genre itself faded in the late twentieth century.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The text argues that disco is \"far less superficial\" than its popular perception might indicate, and that love and heartbreak are \"subjects hardly unique to disco.\"</p><p>Choice A is incorrect. This choice conflicts with the text, which says that scholars argue that disco \"is far less superficial than many people believe.\" Choice B is incorrect. This choice says the opposite of what the text suggests. The writer argues that the genre is not as superficial as commonly believed, but that it always reflected \"concerns about community and identity.\" Choice D is incorrect. The text doesn’t support this choice. There’s nothing in the text about disco giving rise to an enduring Black women’s musical tradition.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959360,
+    "external_id": "ea859268-8f45-40e6-add4-ecd3844151f4",
+    "ibn": null,
+    "pPcc": "SAT#INI",
+    "primary_class_cd": "INI",
+    "primary_class_cd_desc": "Information and Ideas",
+    "program": "SAT",
+    "questionId": "d1b8a9ad",
+    "score_band_range_cd": 7,
+    "skill_cd": "CID",
+    "skill_desc": "Central Ideas and Details",
+    "updateDate": 1691007959360,
+    "uId": "76980acb-6cc7-4017-99bb-86fb1d861543",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "5a148608-1905-4aeb-ab84-7f598d114a9d",
+    "keys": [
+      "65da6c9a-0fbd-4dcf-947d-a8f26c58f85a"
+    ],
+    "rationale": "<p>Choice C is the best answer. The text argues that disco is \"far less superficial\" than its popular perception might indicate, and that love and heartbreak are \"subjects hardly unique to disco.\"</p><p>Choice A is incorrect. This choice conflicts with the text, which says that scholars argue that disco \"is far less superficial than many people believe.\" Choice B is incorrect. This choice says the opposite of what the text suggests. The writer argues that the genre is not as superficial as commonly believed, but that it always reflected \"concerns about community and identity.\" Choice D is incorrect. The text doesn&rsquo;t support this choice. There&rsquo;s nothing in the text about disco giving rise to an enduring Black women&rsquo;s musical tradition.</p>",
+    "origin": "proteus",
+    "stem": "<p>What does the text most strongly suggest about the disco genre?</p>",
+    "externalid": "ea859268-8f45-40e6-add4-ecd3844151f4",
+    "stimulus": "<p>Disco remains one of the most ridiculed popular music genres of the late twentieth century. But as scholars have argued, the genre is far less superficial than many people believe. Take the case of disco icon Donna Summer: she may have been associated with popular songs about love and heartbreak (subjects hardly unique to disco, by the way), but like many Black women singers before her, much of her music also reflects concerns about community and identity. These concerns are present in many of the genre&rsquo;s greatest songs, and they generally don&rsquo;t require much digging to reveal.</p>",
+    "templateclusterid": "eb1e8475-3d55-463c-b097-6407b8da612c",
+    "parenttemplatename": "OSP-KA-CID-H002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "f26804f5-dbd4-4f55-8c01-054ab0315e97",
+        "content": "<p>It has been unjustly ignored by most scholars despite the importance of the themes addressed by many of the genre&rsquo;s songs.</p>"
+      },
+      {
+        "id": "4d23e698-e966-41c3-af34-f2c7c9ea5024",
+        "content": "<p>It evolved over time from a superficial genre focused on romance to a genre focused on more serious concerns.</p>"
+      },
+      {
+        "id": "65da6c9a-0fbd-4dcf-947d-a8f26c58f85a",
+        "content": "<p>It has been unfairly dismissed for the inclusion of subject matter that is also found in other musical genres.</p>"
+      },
+      {
+        "id": "15bf39b6-80bc-4280-84c4-4bb2126aac7a",
+        "content": "<p>It gave rise to a Black women&rsquo;s musical tradition that has endured even though the genre itself faded in the late twentieth century.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "5a148608-1905-4aeb-ab84-7f598d114a9d",
+    "keys": [
+      "65da6c9a-0fbd-4dcf-947d-a8f26c58f85a"
+    ],
+    "rationale": "<p>Choice C is the best answer. The text argues that disco is \"far less superficial\" than its popular perception might indicate, and that love and heartbreak are \"subjects hardly unique to disco.\"</p><p>Choice A is incorrect. This choice conflicts with the text, which says that scholars argue that disco \"is far less superficial than many people believe.\" Choice B is incorrect. This choice says the opposite of what the text suggests. The writer argues that the genre is not as superficial as commonly believed, but that it always reflected \"concerns about community and identity.\" Choice D is incorrect. The text doesn&rsquo;t support this choice. There&rsquo;s nothing in the text about disco giving rise to an enduring Black women&rsquo;s musical tradition.</p>",
+    "origin": "proteus",
+    "stem": "<p>What does the text most strongly suggest about the disco genre?</p>",
+    "externalid": "ea859268-8f45-40e6-add4-ecd3844151f4",
+    "stimulus": "<p>Disco remains one of the most ridiculed popular music genres of the late twentieth century. But as scholars have argued, the genre is far less superficial than many people believe. Take the case of disco icon Donna Summer: she may have been associated with popular songs about love and heartbreak (subjects hardly unique to disco, by the way), but like many Black women singers before her, much of her music also reflects concerns about community and identity. These concerns are present in many of the genre&rsquo;s greatest songs, and they generally don&rsquo;t require much digging to reveal.</p>",
+    "templateclusterid": "eb1e8475-3d55-463c-b097-6407b8da612c",
+    "parenttemplatename": "OSP-KA-CID-H002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "f26804f5-dbd4-4f55-8c01-054ab0315e97",
+        "content": "<p>It has been unjustly ignored by most scholars despite the importance of the themes addressed by many of the genre&rsquo;s songs.</p>"
+      },
+      {
+        "id": "4d23e698-e966-41c3-af34-f2c7c9ea5024",
+        "content": "<p>It evolved over time from a superficial genre focused on romance to a genre focused on more serious concerns.</p>"
+      },
+      {
+        "id": "65da6c9a-0fbd-4dcf-947d-a8f26c58f85a",
+        "content": "<p>It has been unfairly dismissed for the inclusion of subject matter that is also found in other musical genres.</p>"
+      },
+      {
+        "id": "15bf39b6-80bc-4280-84c4-4bb2126aac7a",
+        "content": "<p>It gave rise to a Black women&rsquo;s musical tradition that has endured even though the genre itself faded in the late twentieth century.</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.141058+00:00",
+    "modified_time": "2026-09-13T17:10:05.141058+00:00"
+  }
+}

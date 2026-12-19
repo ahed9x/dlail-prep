@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "question_id": "70753f99",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": null,
+    "ibn": "08364-DC",
+    "program": "SAT",
+    "create_date": 1691007959635,
+    "update_date": 1691007959635,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/results?assessment=SAT&test=Math&question_id=70753f99&ibn=08364-DC&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "legacy",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p class=\"stem_paragraph\">The function <span class=\"italic\">f</span> is defined by <span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"f of x equals, open parenthesis, x plus 3, close parenthesis, times, open parenthesis, x plus 1, close parenthesis\" class=\"math-img\" role=\"math\" src=\"assets/c19a5371bf0847a3d08f46201098d50217d380b3a5b3b660387dcd2b7bbbe44b.png\"/></span></span>. The graph of <span class=\"italic\">f</span> in the <span class=\"italic\">xy</span>-plane is a parabola. Which of the following intervals contains the <span class=\"italic\">x</span>-coordinate of the vertex of the graph of <span class=\"italic\">f</span> ?</p>\n",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p class=\"choice_paragraph\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"negative 4 is less than x, which is less than negative 3\" class=\"math-img\" role=\"math\" src=\"assets/0490b888f59a123d9435a96ffb8a5bb16847b5a8dffeb9f7bdcce723db0ef113.png\"/></span></span></p>\n"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p class=\"choice_paragraph\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"negative 3 is less than x, which is less than 1\" class=\"math-img\" role=\"math\" src=\"assets/1b05435993425dfa43b109081db05f5edbc96f8cfaaa9a1383aeb999202614d8.png\"/></span></span></p>\n"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p class=\"choice_paragraph\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"1 is less than x, which is less than 3\" class=\"math-img\" role=\"math\" src=\"assets/005274595d16b693b53001f72cfa9c735b24592073c7ce8c7ce8426aab19f013.png\"/></span></span></p>\n"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p class=\"choice_paragraph\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"3 is less than x, which is less than 4\" class=\"math-img\" role=\"math\" src=\"assets/afa5263d02754c3eef24e204ebdf72866bf7d76933b3c774c55628fc31613693.png\"/></span></span></p>\n"
+      }
+    ],
+    "rationale_html": "<p>Choice B is correct. The graph of a quadratic function in the <span class=\"italic\">xy</span>-plane is a parabola. The axis of symmetry of the parabola passes through the vertex of the parabola. Therefore, the vertex of the parabola and the midpoint of the segment between the two <span class=\"italic\">x</span>-intercepts of the graph have the same <span class=\"italic\">x</span>-coordinate. Since <span class=\"math-container\"><img align=\"middle\" alt=\"f of negative 3, equals, f of negative 1, which equals 0\" class=\"math-img\" role=\"math\" src=\"assets/5b2f7e63778fce5e823e48b84119e9bdc7a12a63a9a47465a711416cf944fa0b.png\"/></span>, the <span class=\"italic\">x</span>-coordinate of the vertex is <span class=\"math-container\"><img align=\"middle\" alt=\"the fraction with numerator negative 3 plus negative 1, and denominator 2, equals negative 2\" class=\"math-img\" role=\"math\" src=\"assets/7f1cfbbf2bdf3c357ba6640f24ed2e5bfd713cd27e26f4d7c3227cb00043c0e9.png\"/></span>. Of the shown intervals, only the interval in choice B contains –2. Choices A, C, and D are incorrect and may result from either calculation errors or misidentification of the graph’s <span class=\"italic\">x</span>-intercepts.</p>\n",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "Multiple Choice"
+  },
+  "assets": [
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAAAWCAYAAAC1zAClAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABSklEQVRYR+2W4RGDIAyFGY+BGIddXMVNUiAEqVKMEOsP891xWmqTvNeAGAlg9WDDxS0Aeeo1LM5EzXlY8KuwB5TgbeaibgdBdtINiwtXQYMx4Li5EEpzVYF3cEeO1moFWMFbAza4m6fGoWDOX98WUPD3P78ndYb1Icv2PXYLrzs4OSQhP0wwIk+Ns3qL4i/suVcE07MUN+VjGPtvUwlufafUwjkvtFHBpXtzjt6Se9bUmLfhwVZUf9Q/TKLDRLw/Mxfjjwmm2PG2t9ymcgzob1Fq7dR5CgbZ2v/Ozo3s38q/mMkhxfTWUC+D4+gHvmrAlotf8JMmyx/HGJ27h2MAHfPiPltvQ1zuNJlq22vGZhDMN2IugQYciynGZENnOuJXjhnKsas6KtbNED+LMGNui1bHiZ4hhSg1pVpxSHmgKIqiKIqiKIqiyGHMB6taS0MN1O+9AAAAAElFTkSuQmCC",
+      "local_path": "assets/0490b888f59a123d9435a96ffb8a5bb16847b5a8dffeb9f7bdcce723db0ef113.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 453,
+      "sha256": "0490b888f59a123d9435a96ffb8a5bb16847b5a8dffeb9f7bdcce723db0ef113"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABPElEQVRYR+2WiQ3DIAxFGY+BGIddsgqbuDjGQGkhXKkU1U9COZpi++c7oFY4jAJ/CEODdYDnjwXr0b6IcLkGiWPgABIFDvNokSj/TQKBs6D9wXh1wi0F4MDq8QDgJTaZ0HdwFcNZjffPsc1BJSyQ8qqFW00o6XcXlpwu1dbPnH4n5/Y5tSdGcj49e5tA9BauE+9JmuFn2al3xGD4P9sFyu2Zt1zJTNJIdFFo61YBszGQpkBp4vZoChAK+NZiNP940kictzI3sxIDaQq0i1YLpJcwXkS5YtZYifETgXqW+tEiUgtff3uYGaG2CsR7hrLlqJi+pHqKyPcmp4saLfaNEaH2CsRLerYE58XgdS+U2GcBsbggSo87a9Ri5GwVCIki+VMepaNmieJkRY3us0bZLpAgCIIgCIIg/DFKvQBSWBdOdmk3sQAAAABJRU5ErkJggg==",
+      "local_path": "assets/1b05435993425dfa43b109081db05f5edbc96f8cfaaa9a1383aeb999202614d8.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 439,
+      "sha256": "1b05435993425dfa43b109081db05f5edbc96f8cfaaa9a1383aeb999202614d8"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABMklEQVRYR+2Wiw3EIAiGHc+BHMdduoqbcChirXftYfEuacKXmL6swA8+3Aq24MDHBPXxcWT/8VKbBwxlXSywhTLwUwUicQJsQKJQPItEStHnQUq7KxCga6Fz8Bec2YAUweMl4If6CvsmiH5Bwnels/H5AcnpY/ZGSnZ9RJf375RxWYYlNkZYIIeq1Vc62AmpQDNOc1/OMFXsd3HuCMNIbYiRCnTX6VZFdTpc2dELk/89Tjk1EoGoz7zTGV4n8u1V2Wts9DR7/55imuyOO80ZGhs9S6eZVCBmNoi99OUOa4VautXPCsRIgujPWKWKJsv+mw0ef1xzKCm6KmzcFYih/9+dacFVUTRZPbdRt/TuKNEnJT+r0Qr0iSZOF9Ty80mljVvsURsryjAMwzAMwzCMOZx7AYgwBvbGo8J2AAAAAElFTkSuQmCC",
+      "local_path": "assets/005274595d16b693b53001f72cfa9c735b24592073c7ce8c7ce8426aab19f013.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 429,
+      "sha256": "005274595d16b693b53001f72cfa9c735b24592073c7ce8c7ce8426aab19f013"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2W2Q3DIAyGGY+BGIddsko2ce0YE0ouQ+Chqj8papq2Pn4f1L1hCQ7wJV0e4gp0/7PAGsHjS1gG5MHiBEBbmzFYws+LJAV/LdCZ0gArRO/Ao0LpkQpAiUMh9Aw0PrjAgwQ6QwRyaD09uoWD/u7Cmq2iPqLl/XOusq5TNT4IiT3EgSNWs0avClwbNCHflYBn+CA2u1SIkTtI4KApmHvDrUELuYtS8Hcj3OOjLMLQJV0jxs9GjINoE0bIdi9sC70+tgIku1MFIu5GoLeDCN47z79r9cGC7PFOF0hz1LcmsY/w8+4RtD7K9XC89P4OyJFYK80OldVTJCF+aO+Uo6Clr6MGdFA+0osjuEyG3mvhJI4J5OSSKJruvOLKR83QEcsi4a1cQwwjZ5Vv/Z/Vw/QdZBiGYRiGYRh/gnMfrP4qk2vvJXwAAAAASUVORK5CYII=",
+      "local_path": "assets/afa5263d02754c3eef24e204ebdf72866bf7d76933b3c774c55628fc31613693.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 443,
+      "sha256": "afa5263d02754c3eef24e204ebdf72866bf7d76933b3c774c55628fc31613693"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIkAAAAcCAYAAABVj5w5AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACs0lEQVRoQ+2XAZatIAiGW14Lajnt5W6lnfhEpIxAsaaaO4/vHM90O4o/CNgMf4WwzGEcxjAvIeRXrxDCEuZxCNNH1/FNWi9hdfR2IZEQPmH6BUEnanq+Sesleg3fHZjPNIQxGs8/fwXhM4VhnGOJ7H3+Jq1NqAPAYxqFkTOOnhbSADvaFNPwngTUgBjEP3kcC0DqoG9pJbRzO9Xt1wSJq/KrYVnQ+FlH77p2lnnc6XwCTJAtBqkApESB92UMX9BKoEa9uLnWJmhQToQrjnYLMQAHFk3+iE28Fuv2sEhYh8gFwA+AF9TTWol0ZnEuDDVJeos/VUrcPf/cITma5rOrJL1j1fXT7RYP51jBVj2cnsCXSJ0XKL/F3tKKBQ+2cL6aJIXW/EqGNobHdRSOa45ywZi52jx9PTzWBg9Iy15LD4evs6L7u8Xrba00X08S+WwPhPjdsVSuGs1RYK2I3I4lMWYhRq7q4fQGvmzj0hpLkgBPaKX5l5MESILjzvnnjpqjdFfDo77+uSSx6cHAwWNttA5i3YvtU+p7Wyut15NE17eDDNU30g3hXap/c2jraV94rA2uC5NO19vSw2n5X0O6JtAe7v+2VppfTxLD/rX/aoCao1vr1ZPILKQDCK7kuEUPpzfwJdsH4rY2vSs+St/U2kwSplUlZXPcNf8UkRzFAOH7mg2zkA4km1Y9HEvgyTafgwe9LwAeq6e1lrSSRDrXA9ZNuaO0jpxDp+WKMAnphHe3Hj0cSwxov10MioOG3wDaYp3lYa0lNF+Kv6RVBAW2r4LS0dXJYt0axOw4YRZygqQ9HZpdzxVWm2kvHPywoLOIB/KwVqKWJJrWA12tbnXUfuBmISfBdn9PEvawHnQlPt+kNZGSI87vFW111CzEcRzHcRzHcRzHcRzHcRzHcRznf2cY/gHjZHZmAXsBbAAAAABJRU5ErkJggg==",
+      "local_path": "assets/c19a5371bf0847a3d08f46201098d50217d380b3a5b3b660387dcd2b7bbbe44b.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 814,
+      "sha256": "c19a5371bf0847a3d08f46201098d50217d380b3a5b3b660387dcd2b7bbbe44b"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAAAcCAYAAACpmrfzAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACIUlEQVRoQ+2YAa6DIAyGOZ4H8jjexatwkz6gVpFRxrTF5NkvIdvYBv3L37LMXQX8ApObYPEA25QYAB6WycG8yq99hTdp7QJghVkpIcSIPXp4k9Zu1tnBFKLdXqoB6wxuWkKNPJeYN2k9Qa0pPk1jCw7b4Rw8ez/QmNzwsI3PChjVHkdoJThDaWpN5iJtPZ1mT0iIZpty3mPQfplO81fBwz+Si0FWTBDnBfbjGKGVoIPgOoqG1jKvXJ5P4Ifqzo8HF2Lkv9wBVtZ5HTqIMjkaVZijrZVIZgrbxcEaQFgrl9NUfC2jcR/ABTtayAVqlRjR/oE0QutRdVFLwwDCWmuFFkEzVoyGAaBL95ElR/MwMKjPtbmDqMZaGaV44gmttCdvAFmtaIDKelzXg3D3+UZL1EhK3hprh6XVdZ7QetUAV+Hue24+0bofuKRcdWgOtauRV8BorfTdYVfArwagALmDQoe2D/IOtWsAY/qs0jsHEXlCK+3ZNoCc1t+vAO6NjFg1nIC71JyZ5hT+IHlC61cDCGv9+UdgqyUSEkFi8vsC0zLcKK053wwgbzjsYuWaVe0UXHkoJRKtkdbIk0umyIPFmCp31U1Gas1pGUBNa8rrsW75egffaLdEQqIydhOEpzTKRMeOIFkRxGitRMsAWloj2Fkpz4zJelpiDi4q79hIrUNI8iatX0nJaDnjH/EmrYZhGIZhGIZhGIZhGIZhGIaRcO4Pf1jmZeWPshgAAAAASUVORK5CYII=",
+      "local_path": "assets/5b2f7e63778fce5e823e48b84119e9bdc7a12a63a9a47465a711416cf944fa0b.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 668,
+      "sha256": "5b2f7e63778fce5e823e48b84119e9bdc7a12a63a9a47465a711416cf944fa0b"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIIAAAAyCAYAAACQyQOIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAZpE86XgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACRElEQVR4Xu2aAXKEIAxFOZ4H8jjexat4kxSIqe4KSGsyCv43w9S1sxLJTwhp3Rm0TDS4gaaFaL2lBtFC0+BonPWfHWjZ9kdBNNNotJCC1Rwt2/445tHR4N9y/WgGzSO5YfIxpregLdv+KDitjl7z118wOMX/WMcxgrTTrKbtQk5Y3W8RyzSQ82+3fvw3LILNKTGCUmII9xXmC2jZLrDN+QyjafvjCA68qnKOzM/nSAR9L2pNFPOefG6Xhu1CFJWfM4ysEAwy0CNgZ9kUQSKE7wiqKbxqhKBp+5a9eN6sECpsbxLLF+MIOz67xoF1QtC3XebNC8EucG7FYjH3KTblSAjhgeQWUxYkXJZG0VFr3VCzNfxnPgvb5bsv3BqCwssOvUJqe+DFvF4sWtheJ4QOi8VA7tysQeoIGe+dNGZqhBDQtv1UCBW2N4vGy7HDj47jjPAZQTXOqxWCtmPOhGAZNLejkWLlGXuniDj2C8cLfb7HVgtBwfY9JSHU2t40KllBxOAvZaQyhHZEaWaFkhAsbLcg5Yc/2Z0q7LRIZQxNWrZdk00E23acysygc/jIfgyIVK0GXghnBQjhFqTeCJeloVXolginnRa2NmCI1AgpwcVfYKgOdTQyioig2/+haIG7twYuEP0cEMF7iTWBFwGOjC9GMgFE8GLkT//Ni+Bye/Tl/NYFydFIHwHtURBBexQUQXsURNAeBcX2KHgJaI8CtEcB2qPAg/Yo6Kc9Cq7RRXsUAAAAAAAAAAAAAAAAAAAAgP5x7gckVtGozNsqmwAAAABJRU5ErkJggg==",
+      "local_path": "assets/7f1cfbbf2bdf3c357ba6640f24ed2e5bfd713cd27e26f4d7c3227cb00043c0e9.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 703,
+      "sha256": "7f1cfbbf2bdf3c357ba6640f24ed2e5bfd713cd27e26f4d7c3227cb00043c0e9"
+    }
+  ],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959635,
+    "pPcc": "SAT#P",
+    "questionId": "70753f99",
+    "skill_cd": "P.C.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1691007959635,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "08364-DC",
+    "external_id": null,
+    "primary_class_cd": "P",
+    "uId": "8051471b-302b-47c8-97c9-c65dd28bb43c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "item_id": "08364-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">The function <span class=\"italic\">f</span> is defined by <span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIkAAAAcCAYAAABVj5w5AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACs0lEQVRoQ+2XAZatIAiGW14Lajnt5W6lnfhEpIxAsaaaO4/vHM90O4o/CNgMf4WwzGEcxjAvIeRXrxDCEuZxCNNH1/FNWi9hdfR2IZEQPmH6BUEnanq+Sesleg3fHZjPNIQxGs8/fwXhM4VhnGOJ7H3+Jq1NqAPAYxqFkTOOnhbSADvaFNPwngTUgBjEP3kcC0DqoG9pJbRzO9Xt1wSJq/KrYVnQ+FlH77p2lnnc6XwCTJAtBqkApESB92UMX9BKoEa9uLnWJmhQToQrjnYLMQAHFk3+iE28Fuv2sEhYh8gFwA+AF9TTWol0ZnEuDDVJeos/VUrcPf/cITma5rOrJL1j1fXT7RYP51jBVj2cnsCXSJ0XKL/F3tKKBQ+2cL6aJIXW/EqGNobHdRSOa45ywZi52jx9PTzWBg9Iy15LD4evs6L7u8Xrba00X08S+WwPhPjdsVSuGs1RYK2I3I4lMWYhRq7q4fQGvmzj0hpLkgBPaKX5l5MESILjzvnnjpqjdFfDo77+uSSx6cHAwWNttA5i3YvtU+p7Wyut15NE17eDDNU30g3hXap/c2jraV94rA2uC5NO19vSw2n5X0O6JtAe7v+2VppfTxLD/rX/aoCao1vr1ZPILKQDCK7kuEUPpzfwJdsH4rY2vSs+St/U2kwSplUlZXPcNf8UkRzFAOH7mg2zkA4km1Y9HEvgyTafgwe9LwAeq6e1lrSSRDrXA9ZNuaO0jpxDp+WKMAnphHe3Hj0cSwxov10MioOG3wDaYp3lYa0lNF+Kv6RVBAW2r4LS0dXJYt0axOw4YRZygqQ9HZpdzxVWm2kvHPywoLOIB/KwVqKWJJrWA12tbnXUfuBmISfBdn9PEvawHnQlPt+kNZGSI87vFW111CzEcRzHcRzHcRzHcRzHcRzHcRznf2cY/gHjZHZmAXsBbAAAAABJRU5ErkJggg==\" alt=\"f of x equals, open parenthesis, x plus 3, close parenthesis, times, open parenthesis, x plus 1, close parenthesis\"></span></span>. The graph of <span class=\"italic\">f</span> in the <span class=\"italic \">xy</span>-plane is a parabola. Which of the following intervals contains the <span class=\"italic \">x</span>-coordinate of the vertex of the graph of <span class=\"italic\">f</span> ?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAAAWCAYAAAC1zAClAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABSklEQVRYR+2W4RGDIAyFGY+BGIddXMVNUiAEqVKMEOsP891xWmqTvNeAGAlg9WDDxS0Aeeo1LM5EzXlY8KuwB5TgbeaibgdBdtINiwtXQYMx4Li5EEpzVYF3cEeO1moFWMFbAza4m6fGoWDOX98WUPD3P78ndYb1Icv2PXYLrzs4OSQhP0wwIk+Ns3qL4i/suVcE07MUN+VjGPtvUwlufafUwjkvtFHBpXtzjt6Se9bUmLfhwVZUf9Q/TKLDRLw/Mxfjjwmm2PG2t9ymcgzob1Fq7dR5CgbZ2v/Ozo3s38q/mMkhxfTWUC+D4+gHvmrAlotf8JMmyx/HGJ27h2MAHfPiPltvQ1zuNJlq22vGZhDMN2IugQYciynGZENnOuJXjhnKsas6KtbNED+LMGNui1bHiZ4hhSg1pVpxSHmgKIqiKIqiKIqiyGHMB6taS0MN1O+9AAAAAElFTkSuQmCC\" alt=\"negative 4 is less than x, which is less than negative 3\"></span></span></p>\n"
+        },
+        "b": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABPElEQVRYR+2WiQ3DIAxFGY+BGIddsgqbuDjGQGkhXKkU1U9COZpi++c7oFY4jAJ/CEODdYDnjwXr0b6IcLkGiWPgABIFDvNokSj/TQKBs6D9wXh1wi0F4MDq8QDgJTaZ0HdwFcNZjffPsc1BJSyQ8qqFW00o6XcXlpwu1dbPnH4n5/Y5tSdGcj49e5tA9BauE+9JmuFn2al3xGD4P9sFyu2Zt1zJTNJIdFFo61YBszGQpkBp4vZoChAK+NZiNP940kictzI3sxIDaQq0i1YLpJcwXkS5YtZYifETgXqW+tEiUgtff3uYGaG2CsR7hrLlqJi+pHqKyPcmp4saLfaNEaH2CsRLerYE58XgdS+U2GcBsbggSo87a9Ri5GwVCIki+VMepaNmieJkRY3us0bZLpAgCIIgCIIg/DFKvQBSWBdOdmk3sQAAAABJRU5ErkJggg==\" alt=\"negative 3 is less than x, which is less than 1\"></span></span></p>\n"
+        },
+        "c": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABMklEQVRYR+2Wiw3EIAiGHc+BHMdduoqbcChirXftYfEuacKXmL6swA8+3Aq24MDHBPXxcWT/8VKbBwxlXSywhTLwUwUicQJsQKJQPItEStHnQUq7KxCga6Fz8Bec2YAUweMl4If6CvsmiH5Bwnels/H5AcnpY/ZGSnZ9RJf375RxWYYlNkZYIIeq1Vc62AmpQDNOc1/OMFXsd3HuCMNIbYiRCnTX6VZFdTpc2dELk/89Tjk1EoGoz7zTGV4n8u1V2Wts9DR7/55imuyOO80ZGhs9S6eZVCBmNoi99OUOa4VautXPCsRIgujPWKWKJsv+mw0ef1xzKCm6KmzcFYih/9+dacFVUTRZPbdRt/TuKNEnJT+r0Qr0iSZOF9Ty80mljVvsURsryjAMwzAMwzCMOZx7AYgwBvbGo8J2AAAAAElFTkSuQmCC\" alt=\"1 is less than x, which is less than 3\"></span></span></p>\n"
+        },
+        "d": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2W2Q3DIAyGGY+BGIddsko2ce0YE0ouQ+Chqj8papq2Pn4f1L1hCQ7wJV0e4gp0/7PAGsHjS1gG5MHiBEBbmzFYws+LJAV/LdCZ0gArRO/Ao0LpkQpAiUMh9Aw0PrjAgwQ6QwRyaD09uoWD/u7Cmq2iPqLl/XOusq5TNT4IiT3EgSNWs0avClwbNCHflYBn+CA2u1SIkTtI4KApmHvDrUELuYtS8Hcj3OOjLMLQJV0jxs9GjINoE0bIdi9sC70+tgIku1MFIu5GoLeDCN47z79r9cGC7PFOF0hz1LcmsY/w8+4RtD7K9XC89P4OyJFYK80OldVTJCF+aO+Uo6Clr6MGdFA+0osjuEyG3mvhJI4J5OSSKJruvOLKR83QEcsi4a1cQwwjZ5Vv/Z/Vw/QdZBiGYRiGYRh/gnMfrP4qk2vvJXwAAAAASUVORK5CYII=\" alt=\"3 is less than x, which is less than 4\"></span></span></p>\n"
+        }
+      },
+      "correct_choice": "b",
+      "rationale": "<p>Choice B is correct. The graph of a quadratic function in the <span class=\"italic\">xy</span>-plane is a parabola. The axis of symmetry of the parabola passes through the vertex of the parabola. Therefore, the vertex of the parabola and the midpoint of the segment between the two <span class=\"italic\">x</span>-intercepts of the graph have the same <span class=\"italic\">x</span>-coordinate. Since <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAAAcCAYAAACpmrfzAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACIUlEQVRoQ+2YAa6DIAyGOZ4H8jjexatwkz6gVpFRxrTF5NkvIdvYBv3L37LMXQX8ApObYPEA25QYAB6WycG8yq99hTdp7QJghVkpIcSIPXp4k9Zu1tnBFKLdXqoB6wxuWkKNPJeYN2k9Qa0pPk1jCw7b4Rw8ez/QmNzwsI3PChjVHkdoJThDaWpN5iJtPZ1mT0iIZpty3mPQfplO81fBwz+Si0FWTBDnBfbjGKGVoIPgOoqG1jKvXJ5P4Ifqzo8HF2Lkv9wBVtZ5HTqIMjkaVZijrZVIZgrbxcEaQFgrl9NUfC2jcR/ABTtayAVqlRjR/oE0QutRdVFLwwDCWmuFFkEzVoyGAaBL95ElR/MwMKjPtbmDqMZaGaV44gmttCdvAFmtaIDKelzXg3D3+UZL1EhK3hprh6XVdZ7QetUAV+Hue24+0bofuKRcdWgOtauRV8BorfTdYVfArwagALmDQoe2D/IOtWsAY/qs0jsHEXlCK+3ZNoCc1t+vAO6NjFg1nIC71JyZ5hT+IHlC61cDCGv9+UdgqyUSEkFi8vsC0zLcKK053wwgbzjsYuWaVe0UXHkoJRKtkdbIk0umyIPFmCp31U1Gas1pGUBNa8rrsW75egffaLdEQqIydhOEpzTKRMeOIFkRxGitRMsAWloj2Fkpz4zJelpiDi4q79hIrUNI8iatX0nJaDnjH/EmrYZhGIZhGIZhGIZhGIZhGIaRcO4Pf1jmZeWPshgAAAAASUVORK5CYII=\" alt=\"f of negative 3, equals, f of negative 1, which equals 0\"></span>, the <span class=\"italic\">x</span>-coordinate of the vertex is <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIIAAAAyCAYAAACQyQOIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAZpE86XgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACRElEQVR4Xu2aAXKEIAxFOZ4H8jjexat4kxSIqe4KSGsyCv43w9S1sxLJTwhp3Rm0TDS4gaaFaL2lBtFC0+BonPWfHWjZ9kdBNNNotJCC1Rwt2/445tHR4N9y/WgGzSO5YfIxpregLdv+KDitjl7z118wOMX/WMcxgrTTrKbtQk5Y3W8RyzSQ82+3fvw3LILNKTGCUmII9xXmC2jZLrDN+QyjafvjCA68qnKOzM/nSAR9L2pNFPOefG6Xhu1CFJWfM4ysEAwy0CNgZ9kUQSKE7wiqKbxqhKBp+5a9eN6sECpsbxLLF+MIOz67xoF1QtC3XebNC8EucG7FYjH3KTblSAjhgeQWUxYkXJZG0VFr3VCzNfxnPgvb5bsv3BqCwssOvUJqe+DFvF4sWtheJ4QOi8VA7tysQeoIGe+dNGZqhBDQtv1UCBW2N4vGy7HDj47jjPAZQTXOqxWCtmPOhGAZNLejkWLlGXuniDj2C8cLfb7HVgtBwfY9JSHU2t40KllBxOAvZaQyhHZEaWaFkhAsbLcg5Yc/2Z0q7LRIZQxNWrZdk00E23acysygc/jIfgyIVK0GXghnBQjhFqTeCJeloVXolginnRa2NmCI1AgpwcVfYKgOdTQyioig2/+haIG7twYuEP0cEMF7iTWBFwGOjC9GMgFE8GLkT//Ni+Bye/Tl/NYFydFIHwHtURBBexQUQXsURNAeBcX2KHgJaI8CtEcB2qPAg/Yo6Kc9Cq7RRXsUAAAAAAAAAAAAAAAAAAAAgP5x7gckVtGozNsqmwAAAABJRU5ErkJggg==\" alt=\"the fraction with numerator negative 3 plus negative 1, and denominator 2, equals negative 2\"></span>. Of the shown intervals, only the interval in choice B contains &ndash;2. Choices A, C, and D are incorrect and may result from either calculation errors or misidentification of the graph&rsquo;s <span class=\"italic\">x</span>-intercepts.</p>\n"
+    }
+  },
+  "raw_payload": {
+    "item_id": "08364-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">The function <span class=\"italic\">f</span> is defined by <span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIkAAAAcCAYAAABVj5w5AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACs0lEQVRoQ+2XAZatIAiGW14Lajnt5W6lnfhEpIxAsaaaO4/vHM90O4o/CNgMf4WwzGEcxjAvIeRXrxDCEuZxCNNH1/FNWi9hdfR2IZEQPmH6BUEnanq+Sesleg3fHZjPNIQxGs8/fwXhM4VhnGOJ7H3+Jq1NqAPAYxqFkTOOnhbSADvaFNPwngTUgBjEP3kcC0DqoG9pJbRzO9Xt1wSJq/KrYVnQ+FlH77p2lnnc6XwCTJAtBqkApESB92UMX9BKoEa9uLnWJmhQToQrjnYLMQAHFk3+iE28Fuv2sEhYh8gFwA+AF9TTWol0ZnEuDDVJeos/VUrcPf/cITma5rOrJL1j1fXT7RYP51jBVj2cnsCXSJ0XKL/F3tKKBQ+2cL6aJIXW/EqGNobHdRSOa45ywZi52jx9PTzWBg9Iy15LD4evs6L7u8Xrba00X08S+WwPhPjdsVSuGs1RYK2I3I4lMWYhRq7q4fQGvmzj0hpLkgBPaKX5l5MESILjzvnnjpqjdFfDo77+uSSx6cHAwWNttA5i3YvtU+p7Wyut15NE17eDDNU30g3hXap/c2jraV94rA2uC5NO19vSw2n5X0O6JtAe7v+2VppfTxLD/rX/aoCao1vr1ZPILKQDCK7kuEUPpzfwJdsH4rY2vSs+St/U2kwSplUlZXPcNf8UkRzFAOH7mg2zkA4km1Y9HEvgyTafgwe9LwAeq6e1lrSSRDrXA9ZNuaO0jpxDp+WKMAnphHe3Hj0cSwxov10MioOG3wDaYp3lYa0lNF+Kv6RVBAW2r4LS0dXJYt0axOw4YRZygqQ9HZpdzxVWm2kvHPywoLOIB/KwVqKWJJrWA12tbnXUfuBmISfBdn9PEvawHnQlPt+kNZGSI87vFW111CzEcRzHcRzHcRzHcRzHcRzHcRznf2cY/gHjZHZmAXsBbAAAAABJRU5ErkJggg==\" alt=\"f of x equals, open parenthesis, x plus 3, close parenthesis, times, open parenthesis, x plus 1, close parenthesis\"></span></span>. The graph of <span class=\"italic\">f</span> in the <span class=\"italic \">xy</span>-plane is a parabola. Which of the following intervals contains the <span class=\"italic \">x</span>-coordinate of the vertex of the graph of <span class=\"italic\">f</span> ?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFcAAAAWCAYAAAC1zAClAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABSklEQVRYR+2W4RGDIAyFGY+BGIddXMVNUiAEqVKMEOsP891xWmqTvNeAGAlg9WDDxS0Aeeo1LM5EzXlY8KuwB5TgbeaibgdBdtINiwtXQYMx4Li5EEpzVYF3cEeO1moFWMFbAza4m6fGoWDOX98WUPD3P78ndYb1Icv2PXYLrzs4OSQhP0wwIk+Ns3qL4i/suVcE07MUN+VjGPtvUwlufafUwjkvtFHBpXtzjt6Se9bUmLfhwVZUf9Q/TKLDRLw/Mxfjjwmm2PG2t9ymcgzob1Fq7dR5CgbZ2v/Ozo3s38q/mMkhxfTWUC+D4+gHvmrAlotf8JMmyx/HGJ27h2MAHfPiPltvQ1zuNJlq22vGZhDMN2IugQYciynGZENnOuJXjhnKsas6KtbNED+LMGNui1bHiZ4hhSg1pVpxSHmgKIqiKIqiKIqiyGHMB6taS0MN1O+9AAAAAElFTkSuQmCC\" alt=\"negative 4 is less than x, which is less than negative 3\"></span></span></p>\n"
+        },
+        "b": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABPElEQVRYR+2WiQ3DIAxFGY+BGIddsgqbuDjGQGkhXKkU1U9COZpi++c7oFY4jAJ/CEODdYDnjwXr0b6IcLkGiWPgABIFDvNokSj/TQKBs6D9wXh1wi0F4MDq8QDgJTaZ0HdwFcNZjffPsc1BJSyQ8qqFW00o6XcXlpwu1dbPnH4n5/Y5tSdGcj49e5tA9BauE+9JmuFn2al3xGD4P9sFyu2Zt1zJTNJIdFFo61YBszGQpkBp4vZoChAK+NZiNP940kictzI3sxIDaQq0i1YLpJcwXkS5YtZYifETgXqW+tEiUgtff3uYGaG2CsR7hrLlqJi+pHqKyPcmp4saLfaNEaH2CsRLerYE58XgdS+U2GcBsbggSo87a9Ri5GwVCIki+VMepaNmieJkRY3us0bZLpAgCIIgCIIg/DFKvQBSWBdOdmk3sQAAAABJRU5ErkJggg==\" alt=\"negative 3 is less than x, which is less than 1\"></span></span></p>\n"
+        },
+        "c": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABMklEQVRYR+2Wiw3EIAiGHc+BHMdduoqbcChirXftYfEuacKXmL6swA8+3Aq24MDHBPXxcWT/8VKbBwxlXSywhTLwUwUicQJsQKJQPItEStHnQUq7KxCga6Fz8Bec2YAUweMl4If6CvsmiH5Bwnels/H5AcnpY/ZGSnZ9RJf375RxWYYlNkZYIIeq1Vc62AmpQDNOc1/OMFXsd3HuCMNIbYiRCnTX6VZFdTpc2dELk/89Tjk1EoGoz7zTGV4n8u1V2Wts9DR7/55imuyOO80ZGhs9S6eZVCBmNoi99OUOa4VautXPCsRIgujPWKWKJsv+mw0ef1xzKCm6KmzcFYih/9+dacFVUTRZPbdRt/TuKNEnJT+r0Qr0iSZOF9Ty80mljVvsURsryjAMwzAMwzCMOZx7AYgwBvbGo8J2AAAAAElFTkSuQmCC\" alt=\"1 is less than x, which is less than 3\"></span></span></p>\n"
+        },
+        "d": {
+          "body": "<p class=\"choice_paragraph \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEgAAAAWCAYAAABjadrAAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2W2Q3DIAyGGY+BGIddsko2ce0YE0ouQ+Chqj8papq2Pn4f1L1hCQ7wJV0e4gp0/7PAGsHjS1gG5MHiBEBbmzFYws+LJAV/LdCZ0gArRO/Ao0LpkQpAiUMh9Aw0PrjAgwQ6QwRyaD09uoWD/u7Cmq2iPqLl/XOusq5TNT4IiT3EgSNWs0avClwbNCHflYBn+CA2u1SIkTtI4KApmHvDrUELuYtS8Hcj3OOjLMLQJV0jxs9GjINoE0bIdi9sC70+tgIku1MFIu5GoLeDCN47z79r9cGC7PFOF0hz1LcmsY/w8+4RtD7K9XC89P4OyJFYK80OldVTJCF+aO+Uo6Clr6MGdFA+0osjuEyG3mvhJI4J5OSSKJruvOLKR83QEcsi4a1cQwwjZ5Vv/Z/Vw/QdZBiGYRiGYRh/gnMfrP4qk2vvJXwAAAAASUVORK5CYII=\" alt=\"3 is less than x, which is less than 4\"></span></span></p>\n"
+        }
+      },
+      "correct_choice": "b",
+      "rationale": "<p>Choice B is correct. The graph of a quadratic function in the <span class=\"italic\">xy</span>-plane is a parabola. The axis of symmetry of the parabola passes through the vertex of the parabola. Therefore, the vertex of the parabola and the midpoint of the segment between the two <span class=\"italic\">x</span>-intercepts of the graph have the same <span class=\"italic\">x</span>-coordinate. Since <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAAAcCAYAAACpmrfzAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAOJ5y/mQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACIUlEQVRoQ+2YAa6DIAyGOZ4H8jjexatwkz6gVpFRxrTF5NkvIdvYBv3L37LMXQX8ApObYPEA25QYAB6WycG8yq99hTdp7QJghVkpIcSIPXp4k9Zu1tnBFKLdXqoB6wxuWkKNPJeYN2k9Qa0pPk1jCw7b4Rw8ez/QmNzwsI3PChjVHkdoJThDaWpN5iJtPZ1mT0iIZpty3mPQfplO81fBwz+Si0FWTBDnBfbjGKGVoIPgOoqG1jKvXJ5P4Ifqzo8HF2Lkv9wBVtZ5HTqIMjkaVZijrZVIZgrbxcEaQFgrl9NUfC2jcR/ABTtayAVqlRjR/oE0QutRdVFLwwDCWmuFFkEzVoyGAaBL95ElR/MwMKjPtbmDqMZaGaV44gmttCdvAFmtaIDKelzXg3D3+UZL1EhK3hprh6XVdZ7QetUAV+Hue24+0bofuKRcdWgOtauRV8BorfTdYVfArwagALmDQoe2D/IOtWsAY/qs0jsHEXlCK+3ZNoCc1t+vAO6NjFg1nIC71JyZ5hT+IHlC61cDCGv9+UdgqyUSEkFi8vsC0zLcKK053wwgbzjsYuWaVe0UXHkoJRKtkdbIk0umyIPFmCp31U1Gas1pGUBNa8rrsW75egffaLdEQqIydhOEpzTKRMeOIFkRxGitRMsAWloj2Fkpz4zJelpiDi4q79hIrUNI8iatX0nJaDnjH/EmrYZhGIZhGIZhGIZhGIZhGIaRcO4Pf1jmZeWPshgAAAAASUVORK5CYII=\" alt=\"f of negative 3, equals, f of negative 1, which equals 0\"></span>, the <span class=\"italic\">x</span>-coordinate of the vertex is <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIIAAAAyCAYAAACQyQOIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAZpE86XgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACRElEQVR4Xu2aAXKEIAxFOZ4H8jjexat4kxSIqe4KSGsyCv43w9S1sxLJTwhp3Rm0TDS4gaaFaL2lBtFC0+BonPWfHWjZ9kdBNNNotJCC1Rwt2/445tHR4N9y/WgGzSO5YfIxpregLdv+KDitjl7z118wOMX/WMcxgrTTrKbtQk5Y3W8RyzSQ82+3fvw3LILNKTGCUmII9xXmC2jZLrDN+QyjafvjCA68qnKOzM/nSAR9L2pNFPOefG6Xhu1CFJWfM4ysEAwy0CNgZ9kUQSKE7wiqKbxqhKBp+5a9eN6sECpsbxLLF+MIOz67xoF1QtC3XebNC8EucG7FYjH3KTblSAjhgeQWUxYkXJZG0VFr3VCzNfxnPgvb5bsv3BqCwssOvUJqe+DFvF4sWtheJ4QOi8VA7tysQeoIGe+dNGZqhBDQtv1UCBW2N4vGy7HDj47jjPAZQTXOqxWCtmPOhGAZNLejkWLlGXuniDj2C8cLfb7HVgtBwfY9JSHU2t40KllBxOAvZaQyhHZEaWaFkhAsbLcg5Yc/2Z0q7LRIZQxNWrZdk00E23acysygc/jIfgyIVK0GXghnBQjhFqTeCJeloVXolginnRa2NmCI1AgpwcVfYKgOdTQyioig2/+haIG7twYuEP0cEMF7iTWBFwGOjC9GMgFE8GLkT//Ni+Bye/Tl/NYFydFIHwHtURBBexQUQXsURNAeBcX2KHgJaI8CtEcB2qPAg/Yo6Kc9Cq7RRXsUAAAAAAAAAAAAAAAAAAAAgP5x7gckVtGozNsqmwAAAABJRU5ErkJggg==\" alt=\"the fraction with numerator negative 3 plus negative 1, and denominator 2, equals negative 2\"></span>. Of the shown intervals, only the interval in choice B contains &ndash;2. Choices A, C, and D are incorrect and may result from either calculation errors or misidentification of the graph&rsquo;s <span class=\"italic\">x</span>-intercepts.</p>\n"
+    }
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:24.668483+00:00",
+    "modified_time": "2026-09-13T17:09:24.668483+00:00"
+  }
+}

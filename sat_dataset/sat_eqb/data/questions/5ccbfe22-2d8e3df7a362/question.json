@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "5ccbfe22",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "cfec973b-6800-48fa-af32-35a8e76f5a90",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=5ccbfe22&external_id=cfec973b-6800-48fa-af32-35a8e76f5a90&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>To entice study participants, psychology researchers commonly offer a gift card or other compensation. However, this practice may undercut the applicability of the study’s results: people who join a study in response to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> may differ in important ways from a representative sample of the population of interest.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>a propensity</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>an inducement</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>a paradigm</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>an appeasement</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of how compensation in psychology studies may affect the applicability of results. In this context, “an inducement” means a reward offered to encourage a person to take a particular action. The text indicates that psychology researchers commonly offer rewards such as gift cards to encourage people to participate in their studies, potentially rendering the participant pool unrepresentative of the target population. This context supports the idea that participants are joining studies in response to an inducement.</p><p>Choice A is incorrect. While participants might join a study in response to “a propensity,” or a natural inclination, to do so, the text isn’t focused on participants’ predispositions. Rather, the text is concerned with the external rewards that researchers offer to attract participants. Choice C is incorrect because saying that participants join studies in response to “a paradigm,” or a typical model or framework, wouldn’t make sense in context. The text doesn’t address any such framework. Instead, it focuses on tangible rewards that researchers offer to attract study participants. Choice D is incorrect because saying that participants join a study in response to “an appeasement,” or a concession made to pacify a person, wouldn’t make sense in context. The text describes researchers offering gift cards and other forms of compensation to attract willing study participants, not to address anyone’s grievance or dissatisfaction.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#CAS",
+    "questionId": "5ccbfe22",
+    "skill_cd": "WIC",
+    "child_name": "OSP-073-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "cfec973b-6800-48fa-af32-35a8e76f5a90",
+    "primary_class_cd": "CAS",
+    "uId": "9f7f9e1f-c018-4234-8975-e54347f7f823",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>To entice study participants, psychology researchers commonly offer a gift card or other compensation. However, this practice may undercut the applicability of the study&rsquo;s results: people who join a study in response to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> may differ in important ways from a representative sample of the population of interest.</p>",
+    "keys": [
+      "a2295111-d606-4cf3-a609-ff7acba7e0da"
+    ],
+    "answerOptions": [
+      {
+        "id": "fbe6e6d8-0ea6-46b4-a3d0-14ffa926183f",
+        "content": "<p>a propensity</p>"
+      },
+      {
+        "id": "a2295111-d606-4cf3-a609-ff7acba7e0da",
+        "content": "<p>an inducement</p>"
+      },
+      {
+        "id": "7932dcaf-b08b-42ec-8726-087a9ac8ae12",
+        "content": "<p>a paradigm</p>"
+      },
+      {
+        "id": "8dd1d6e7-9d67-498b-b490-b69beddb9ac8",
+        "content": "<p>an appeasement</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of how compensation in psychology studies may affect the applicability of results. In this context, &ldquo;an inducement&rdquo; means a reward offered to encourage a person to take a particular action. The text indicates that psychology researchers commonly offer rewards such as gift cards to encourage people to participate in their studies, potentially rendering the participant pool unrepresentative of the target population. This context supports the idea that participants are joining studies in response to an inducement.</p><p>Choice A is incorrect. While participants might join a study in response to &ldquo;a propensity,&rdquo; or a natural inclination, to do so, the text isn&rsquo;t focused on participants&rsquo; predispositions. Rather, the text is concerned with the external rewards that researchers offer to attract participants. Choice C is incorrect because saying that participants join studies in response to &ldquo;a paradigm,&rdquo; or a typical model or framework, wouldn&rsquo;t make sense in context. The text doesn&rsquo;t address any such framework. Instead, it focuses on tangible rewards that researchers offer to attract study participants. Choice D is incorrect because saying that participants join a study in response to &ldquo;an appeasement,&rdquo; or a concession made to pacify a person, wouldn&rsquo;t make sense in context. The text describes researchers offering gift cards and other forms of compensation to attract willing study participants, not to address anyone&rsquo;s grievance or dissatisfaction.</p>",
+    "externalid": "cfec973b-6800-48fa-af32-35a8e76f5a90",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>To entice study participants, psychology researchers commonly offer a gift card or other compensation. However, this practice may undercut the applicability of the study&rsquo;s results: people who join a study in response to <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> may differ in important ways from a representative sample of the population of interest.</p>",
+    "keys": [
+      "a2295111-d606-4cf3-a609-ff7acba7e0da"
+    ],
+    "answerOptions": [
+      {
+        "id": "fbe6e6d8-0ea6-46b4-a3d0-14ffa926183f",
+        "content": "<p>a propensity</p>"
+      },
+      {
+        "id": "a2295111-d606-4cf3-a609-ff7acba7e0da",
+        "content": "<p>an inducement</p>"
+      },
+      {
+        "id": "7932dcaf-b08b-42ec-8726-087a9ac8ae12",
+        "content": "<p>a paradigm</p>"
+      },
+      {
+        "id": "8dd1d6e7-9d67-498b-b490-b69beddb9ac8",
+        "content": "<p>an appeasement</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of how compensation in psychology studies may affect the applicability of results. In this context, &ldquo;an inducement&rdquo; means a reward offered to encourage a person to take a particular action. The text indicates that psychology researchers commonly offer rewards such as gift cards to encourage people to participate in their studies, potentially rendering the participant pool unrepresentative of the target population. This context supports the idea that participants are joining studies in response to an inducement.</p><p>Choice A is incorrect. While participants might join a study in response to &ldquo;a propensity,&rdquo; or a natural inclination, to do so, the text isn&rsquo;t focused on participants&rsquo; predispositions. Rather, the text is concerned with the external rewards that researchers offer to attract participants. Choice C is incorrect because saying that participants join studies in response to &ldquo;a paradigm,&rdquo; or a typical model or framework, wouldn&rsquo;t make sense in context. The text doesn&rsquo;t address any such framework. Instead, it focuses on tangible rewards that researchers offer to attract study participants. Choice D is incorrect because saying that participants join a study in response to &ldquo;an appeasement,&rdquo; or a concession made to pacify a person, wouldn&rsquo;t make sense in context. The text describes researchers offering gift cards and other forms of compensation to attract willing study participants, not to address anyone&rsquo;s grievance or dissatisfaction.</p>",
+    "externalid": "cfec973b-6800-48fa-af32-35a8e76f5a90",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.205823+00:00",
+    "modified_time": "2026-09-13T17:10:06.205823+00:00"
+  }
+}

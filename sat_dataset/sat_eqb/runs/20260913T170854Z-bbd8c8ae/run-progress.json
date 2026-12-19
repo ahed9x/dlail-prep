@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "progress_version": "1.0.0",
+  "run_id": "20260913T170854Z-bbd8c8ae",
+  "profile_id": "cd935daee08c9186",
+  "stage": "completed",
+  "updated_at_utc": "2026-09-13T17:09:54.550736+00:00",
+  "selection": {
+    "available_count": 340,
+    "requested_count": 340,
+    "candidate_count": 330,
+    "skipped_success_count": 10,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 330,
+    "processed_count": 330,
+    "success_count": 330,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Algebra": 74,
+        "Advanced Math": 102,
+        "Problem-Solving and Data Analysis": 66,
+        "Geometry and Trigonometry": 88
+      },
+      "by_difficulty": {
+        "Hard": 330
+      },
+      "by_source": {
+        "digital": 201,
+        "legacy": 129
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Algebra": 74,
+        "Advanced Math": 102,
+        "Problem-Solving and Data Analysis": 66,
+        "Geometry and Trigonometry": 88
+      },
+      "by_difficulty": {
+        "Hard": 330
+      },
+      "by_source": {
+        "digital": 201,
+        "legacy": 129
+      },
+      "by_question_type": {
+        "mcq": 113,
+        "spr": 88,
+        "Multiple Choice": 93,
+        "SPR": 36
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 1223,
+    "total_bytes": 3083108,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 1199,
+      "inline_svg": 24
+    }
+  },
+  "bytes": {
+    "record_json_total": 17090248,
+    "content_html_total": 1597574,
+    "raw_table_row_total": 128996,
+    "raw_detail_payload_total": 5748204,
+    "written_question_json_total": 17396689,
+    "written_question_html_total": 2498843,
+    "written_question_markdown_total": 945513
+  },
+  "dataset": {
+    "new_count": 330,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 350
+  },
+  "todo": {
+    "total_items": 65,
+    "unique_signatures_in_run": 1
+  },
+  "current": {
+    "question_key": null,
+    "question_id": null,
+    "position": null,
+    "total_candidates": null
+  }
+}

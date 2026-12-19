@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "question_id": "ebed7dc6",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "f8a81d21-4cde-4a6a-bab6-e67dcb97b10f",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117017726,
+    "update_date": 1755117017726,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=ebed7dc6&external_id=f8a81d21-4cde-4a6a-bab6-e67dcb97b10f&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">An auditorium has seats for <math alttext=\"1,800\"><mn>1,800</mn>\n</math> people. Tickets to attend a show at the auditorium currently cost <math alttext=\"dollar sign 4.00\"><mo>$</mo><mn>4.00</mn>\n</math>. For each <math alttext=\"dollar sign 1.00\"><mo>$</mo><mn>1.00</mn>\n</math> increase to the ticket price, <math alttext=\"100\"><mn>100</mn>\n</math> fewer tickets will be sold. This situation can be modeled by the equation <math alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mo>-</mo>\n<mn>100</mn>\n<msup>\n<mi>x</mi>\n<mn>2</mn>\n</msup>\n</mrow>\n<mo>+</mo>\n<mrow>\n<mn>1,400</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>7,200</mn>\n</mrow>\n</mrow>\n</math>, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the increase in ticket price, in dollars, and <math alttext=\"y\"><mi>y</mi>\n</math> represents the revenue, in dollars, from ticket sales. If this equation is graphed in the <em>xy</em>-plane, at what value of <math alttext=\"x\"><mi>x</mi>\n</math> is the maximum of the graph?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p><math alttext=\"7\"><mn>7</mn>\n</math></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p><math alttext=\"14\"><mn>14</mn>\n</math></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p><math alttext=\"18\"><mn>18</mn>\n</math></p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is correct. It’s given that the situation can be modeled by the equation <math alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, where <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> represents the increase in ticket price, in dollars, and <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> represents the revenue, in dollars, from ticket sales. Since the coefficient of the <math alttext=\"x squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>x</mi><mn>2</mn></msup></math> term is negative, the graph of this equation in the <em>xy</em>-plane opens downward and reaches its maximum value at its vertex. If a quadratic equation in the form <math alttext=\"y equals a x squared plus b x plus c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></math>, where <math alttext=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi></math>, <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math>, and <math alttext=\"c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>c</mi></math> are constants, is graphed in the <em>xy</em>-plane, the <em>x</em>-coordinate of the vertex is equal to <math alttext=\"minus StartFraction b Over 2 a EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>-</mo><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></math>. For the equation <math alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, <math alttext=\"a equals negative 100\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi><mo>=</mo><mo>-</mo><mn>100</mn></math>, <math alttext=\"b equals 1,400\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo>=</mo><mn>1,400</mn></math>, and <math alttext=\"c equals 7,200\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>c</mi><mo>=</mo><mn>7,200</mn></math>. It follows that the <em>x</em>-coordinate of the vertex is <math alttext=\"minus StartFraction 1,400 Over 2 left parenthesis negative 100 right parenthesis EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>-</mo><mfrac><mn>1,400</mn><mrow><mn>2</mn><mo>(</mo><mo>-</mo><mn>100</mn><mo>)</mo></mrow></mfrac></math>, or <math alttext=\"7\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>7</mn></math>. Therefore, if the given equation is graphed in the <em>xy</em>-plane, the maximum of the graph occurs at an <em>x</em>-value of <math alttext=\"7\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>7</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117017726,
+    "pPcc": "SAT#P",
+    "questionId": "ebed7dc6",
+    "skill_cd": "P.C.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1755117017726,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "f8a81d21-4cde-4a6a-bab6-e67dcb97b10f",
+    "primary_class_cd": "P",
+    "uId": "0cf79e86-53a2-4f9e-a932-1ab7283525bc",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">An auditorium has seats for <math alttext=\"1,800\"><mn>1,800</mn>\n</math> people. Tickets to attend a show at the auditorium currently cost <math alttext=\"dollar sign 4.00\"><mo>$</mo><mn>4.00</mn>\n</math>. For each <math alttext=\"dollar sign 1.00\"><mo>$</mo><mn>1.00</mn>\n</math> increase to the ticket price, <math alttext=\"100\"><mn>100</mn>\n</math> fewer tickets will be sold. This situation can be modeled by the equation <math alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>100</mn>\n\t\t\t<msup>\n\t\t\t\t<mi>x</mi>\n\t\t\t\t<mn>2</mn>\n\t\t\t</msup>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>1,400</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>7,200</mn>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the increase in ticket price, in dollars, and <math alttext=\"y\"><mi>y</mi>\n</math> represents the revenue, in dollars, from ticket sales. If this equation is graphed in the <em>xy</em>-plane, at what value of <math alttext=\"x\"><mi>x</mi>\n</math> is the maximum of the graph?</p>",
+    "keys": [
+      "0d34bbda-9211-4d5b-be29-de8a8bb68f5e"
+    ],
+    "answerOptions": [
+      {
+        "id": "30f7fd1e-51cc-4ad0-b3ee-e990f0dd01d8",
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "id": "0d34bbda-9211-4d5b-be29-de8a8bb68f5e",
+        "content": "<p><math alttext=\"7\"><mn>7</mn>\n</math></p>"
+      },
+      {
+        "id": "1a320d28-8236-4bfe-afb6-74aa74f3533e",
+        "content": "<p><math alttext=\"14\"><mn>14</mn>\n</math></p>"
+      },
+      {
+        "id": "2d4047e4-74d1-420c-b426-7dd55194c3f7",
+        "content": "<p><math alttext=\"18\"><mn>18</mn>\n</math></p>"
+      }
+    ],
+    "rationale": "<p>Choice B is correct. It&rsquo;s given that the situation can be modeled by the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> represents the increase in ticket price, in dollars, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> represents the revenue, in dollars, from ticket sales. Since the coefficient of the <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> term is negative, the graph of this equation in the <em>xy</em>-plane opens downward and reaches its maximum value at its vertex. If a quadratic equation in the form <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals a x squared plus b x plus c\"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> are constants, is graphed in the <em>xy</em>-plane, the <em>x</em>-coordinate of the vertex is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"minus StartFraction b Over 2 a EndFraction\"><mo>-</mo><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></math>. For the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a equals negative 100\"><mi>a</mi><mo>=</mo><mo>-</mo><mn>100</mn></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals 1,400\"><mi>b</mi><mo>=</mo><mn>1,400</mn></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c equals 7,200\"><mi>c</mi><mo>=</mo><mn>7,200</mn></math>. It follows that the <em>x</em>-coordinate of the vertex is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"minus StartFraction 1,400 Over 2 left parenthesis negative 100 right parenthesis EndFraction\"><mo>-</mo><mfrac><mn>1,400</mn><mrow><mn>2</mn><mo>(</mo><mo>-</mo><mn>100</mn><mo>)</mo></mrow></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>. Therefore, if the given equation is graphed in the <em>xy</em>-plane, the maximum of the graph occurs at an <em>x</em>-value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "f8a81d21-4cde-4a6a-bab6-e67dcb97b10f",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">An auditorium has seats for <math alttext=\"1,800\"><mn>1,800</mn>\n</math> people. Tickets to attend a show at the auditorium currently cost <math alttext=\"dollar sign 4.00\"><mo>$</mo><mn>4.00</mn>\n</math>. For each <math alttext=\"dollar sign 1.00\"><mo>$</mo><mn>1.00</mn>\n</math> increase to the ticket price, <math alttext=\"100\"><mn>100</mn>\n</math> fewer tickets will be sold. This situation can be modeled by the equation <math alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>100</mn>\n\t\t\t<msup>\n\t\t\t\t<mi>x</mi>\n\t\t\t\t<mn>2</mn>\n\t\t\t</msup>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mrow>\n\t\t\t<mn>1,400</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>7,200</mn>\n\t</mrow>\n</mrow>\n</math>, where <math alttext=\"x\"><mi>x</mi>\n</math> represents the increase in ticket price, in dollars, and <math alttext=\"y\"><mi>y</mi>\n</math> represents the revenue, in dollars, from ticket sales. If this equation is graphed in the <em>xy</em>-plane, at what value of <math alttext=\"x\"><mi>x</mi>\n</math> is the maximum of the graph?</p>",
+    "keys": [
+      "0d34bbda-9211-4d5b-be29-de8a8bb68f5e"
+    ],
+    "answerOptions": [
+      {
+        "id": "30f7fd1e-51cc-4ad0-b3ee-e990f0dd01d8",
+        "content": "<p><math alttext=\"4\"><mn>4</mn>\n</math></p>"
+      },
+      {
+        "id": "0d34bbda-9211-4d5b-be29-de8a8bb68f5e",
+        "content": "<p><math alttext=\"7\"><mn>7</mn>\n</math></p>"
+      },
+      {
+        "id": "1a320d28-8236-4bfe-afb6-74aa74f3533e",
+        "content": "<p><math alttext=\"14\"><mn>14</mn>\n</math></p>"
+      },
+      {
+        "id": "2d4047e4-74d1-420c-b426-7dd55194c3f7",
+        "content": "<p><math alttext=\"18\"><mn>18</mn>\n</math></p>"
+      }
+    ],
+    "rationale": "<p>Choice B is correct. It&rsquo;s given that the situation can be modeled by the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> represents the increase in ticket price, in dollars, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> represents the revenue, in dollars, from ticket sales. Since the coefficient of the <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x squared\"><msup><mi>x</mi><mn>2</mn></msup></math> term is negative, the graph of this equation in the <em>xy</em>-plane opens downward and reaches its maximum value at its vertex. If a quadratic equation in the form <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals a x squared plus b x plus c\"><mi>y</mi><mo>=</mo><mi>a</mi><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>c</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> are constants, is graphed in the <em>xy</em>-plane, the <em>x</em>-coordinate of the vertex is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"minus StartFraction b Over 2 a EndFraction\"><mo>-</mo><mfrac><mi>b</mi><mrow><mn>2</mn><mi>a</mi></mrow></mfrac></math>. For the equation <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals minus 100 x squared plus 1,400 x plus 7,200\"><mi>y</mi><mo>=</mo><mo>-</mo><mn>100</mn><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mn>1,400</mn><mi>x</mi><mo>+</mo><mn>7,200</mn></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a equals negative 100\"><mi>a</mi><mo>=</mo><mo>-</mo><mn>100</mn></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals 1,400\"><mi>b</mi><mo>=</mo><mn>1,400</mn></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c equals 7,200\"><mi>c</mi><mo>=</mo><mn>7,200</mn></math>. It follows that the <em>x</em>-coordinate of the vertex is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"minus StartFraction 1,400 Over 2 left parenthesis negative 100 right parenthesis EndFraction\"><mo>-</mo><mfrac><mn>1,400</mn><mrow><mn>2</mn><mo>(</mo><mo>-</mo><mn>100</mn><mo>)</mo></mrow></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>. Therefore, if the given equation is graphed in the <em>xy</em>-plane, the maximum of the graph occurs at an <em>x</em>-value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"7\"><mn>7</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "f8a81d21-4cde-4a6a-bab6-e67dcb97b10f",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:17.182074+00:00",
+    "modified_time": "2026-09-13T17:09:17.182074+00:00"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "bbb77c84",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "74a079ad-8f88-4f78-b283-59cabdf3c8ac",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061178,
+    "update_date": 1755117061178,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=bbb77c84&external_id=74a079ad-8f88-4f78-b283-59cabdf3c8ac&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Containing over 160 billion base pairs of DNA resulting from polyploidy (whole genome duplication) and accumulation of noncoding DNA without significant deletion, the genome of <em>Tmesipteris oblanceolata</em> (New Caledonian fork fern) is the largest known among eukaryotes—and, given the high biological costs of extremely large genomes, is unlikely to be <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>. </p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>protracted</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>superseded</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>curtailed</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>obviated</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of the fork fern’s enormous genome. In this context, \"superseded\" means surpassed or exceeded by something else. The text establishes that this plant has \"the largest known\" genome among eukaryotes and mentions \"the high biological costs of extremely large genomes,\" suggesting there are natural constraints that make it biologically disadvantageous to maintain such massive genetic material. This context supports the idea that it’s unlikely another organism will evolve an even larger genome that would replace this plant’s record—that is, its status as having the largest genome is unlikely to be superseded.</p><p>Choice A is incorrect because in this context, \"protracted\" would mean drawn out over time or space, and the text focuses on the record size of the New Caledonian fork fern’s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern’s genome is therefore unlikely to be surpassed, or superseded, not that it’s unlikely to be protracted. Choice C is incorrect because in this context, \"curtailed\" would mean cut short or reduced, and the text focuses on the record size of the New Caledonian fork fern’s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern’s genome is therefore unlikely to be surpassed, or superseded, not that it’s unlikely to be curtailed. Choice D is incorrect because in this context, \"obviated\" would mean made unnecessary or redundant, and the text focuses on the record size of the New Caledonian fork fern’s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern’s genome is therefore unlikely to be surpassed, or superseded, not that it’s unlikely to be obviated.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061178,
+    "pPcc": "SAT#CAS",
+    "questionId": "bbb77c84",
+    "skill_cd": "WIC",
+    "score_band_range_cd": 6,
+    "skill_desc": "Words in Context",
+    "createDate": 1755117061178,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "74a079ad-8f88-4f78-b283-59cabdf3c8ac",
+    "primary_class_cd": "CAS",
+    "uId": "92ac6f35-ac5c-49e8-ad59-0eda77b15c0f",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Containing over 160 billion base pairs of DNA resulting from polyploidy (whole genome duplication) and accumulation of noncoding DNA without significant deletion, the genome of <em>Tmesipteris oblanceolata</em> (New Caledonian fork fern) is the largest known among eukaryotes&mdash;and, given the high biological costs of extremely large genomes, is unlikely to be <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>.&nbsp;</p>",
+    "keys": [
+      "d11e833b-26db-4eff-878a-cc2a1cb4cf50"
+    ],
+    "answerOptions": [
+      {
+        "id": "fcc7052b-748a-47cd-bf45-f41d1f325fcb",
+        "content": "<p>protracted</p>"
+      },
+      {
+        "id": "d11e833b-26db-4eff-878a-cc2a1cb4cf50",
+        "content": "<p>superseded</p>"
+      },
+      {
+        "id": "a554f3dd-c42f-41d4-bf95-392036c48181",
+        "content": "<p>curtailed</p>"
+      },
+      {
+        "id": "bf5d22bd-2fb9-441e-b578-68b421d0bc4f",
+        "content": "<p>obviated</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the fork fern&rsquo;s enormous genome. In this context, \"superseded\" means surpassed or exceeded by something else. The text establishes that this plant has \"the largest known\" genome among eukaryotes and mentions \"the high biological costs of extremely large genomes,\" suggesting there are natural constraints that make it biologically disadvantageous to maintain such massive genetic material. This context supports the idea that it&rsquo;s unlikely another organism will evolve an even larger genome that would replace this plant&rsquo;s record&mdash;that is, its status as having the largest genome is unlikely to be superseded.</p><p>Choice A is incorrect because in this context, \"protracted\" would mean drawn out over time or space, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be protracted. Choice C is incorrect because in this context, \"curtailed\" would mean cut short or reduced, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be curtailed. Choice D is incorrect because in this context, \"obviated\" would mean made unnecessary or redundant, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be obviated.</p>",
+    "externalid": "74a079ad-8f88-4f78-b283-59cabdf3c8ac",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Containing over 160 billion base pairs of DNA resulting from polyploidy (whole genome duplication) and accumulation of noncoding DNA without significant deletion, the genome of <em>Tmesipteris oblanceolata</em> (New Caledonian fork fern) is the largest known among eukaryotes&mdash;and, given the high biological costs of extremely large genomes, is unlikely to be <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>.&nbsp;</p>",
+    "keys": [
+      "d11e833b-26db-4eff-878a-cc2a1cb4cf50"
+    ],
+    "answerOptions": [
+      {
+        "id": "fcc7052b-748a-47cd-bf45-f41d1f325fcb",
+        "content": "<p>protracted</p>"
+      },
+      {
+        "id": "d11e833b-26db-4eff-878a-cc2a1cb4cf50",
+        "content": "<p>superseded</p>"
+      },
+      {
+        "id": "a554f3dd-c42f-41d4-bf95-392036c48181",
+        "content": "<p>curtailed</p>"
+      },
+      {
+        "id": "bf5d22bd-2fb9-441e-b578-68b421d0bc4f",
+        "content": "<p>obviated</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the fork fern&rsquo;s enormous genome. In this context, \"superseded\" means surpassed or exceeded by something else. The text establishes that this plant has \"the largest known\" genome among eukaryotes and mentions \"the high biological costs of extremely large genomes,\" suggesting there are natural constraints that make it biologically disadvantageous to maintain such massive genetic material. This context supports the idea that it&rsquo;s unlikely another organism will evolve an even larger genome that would replace this plant&rsquo;s record&mdash;that is, its status as having the largest genome is unlikely to be superseded.</p><p>Choice A is incorrect because in this context, \"protracted\" would mean drawn out over time or space, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be protracted. Choice C is incorrect because in this context, \"curtailed\" would mean cut short or reduced, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be curtailed. Choice D is incorrect because in this context, \"obviated\" would mean made unnecessary or redundant, and the text focuses on the record size of the New Caledonian fork fern&rsquo;s genome and the fact that extremely large genomes carry \"high biological costs.\" This information suggests that the biological upper limit for genome size may have been reached and that the New Caledonian fork fern&rsquo;s genome is therefore unlikely to be surpassed, or superseded, not that it&rsquo;s unlikely to be obviated.</p>",
+    "externalid": "74a079ad-8f88-4f78-b283-59cabdf3c8ac",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.165545+00:00",
+    "modified_time": "2026-09-13T17:10:06.165545+00:00"
+  }
+}

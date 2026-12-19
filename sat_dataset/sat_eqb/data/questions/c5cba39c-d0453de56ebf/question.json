@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "c5cba39c",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Central Ideas and Details",
+    "skill_code": "CID",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "14f20e82-eb6c-41e2-a77c-78351a1cd67b",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=c5cba39c&external_id=14f20e82-eb6c-41e2-a77c-78351a1cd67b&domain=Information+and+Ideas&domain_code=INI&skill_code=CID&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In episodes of high heat, corals expel symbiotic zooxanthellae from their tissues, leading to coral bleaching and heightened coral mortality. Some researchers have proposed a mitigation strategy of identifying, rearing, and disseminating corals that have evolved strong resistance to heat, but as Nia S. Walker et al. note, if genes conferring such resistance were exclusively advantageous, they should have already propagated through coral populations. Indeed, Walker et al. show that strongly heat-resistant corals display much less growth after heat stress than do moderately heat-resistant corals.</p>",
+    "stem_html": "<p>Based on the text, Walker et al. would most likely agree with which statement about the strategy some researchers have proposed?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>It would involve promoting a trait that protects corals against high heat but that is associated with reduced thriving after episodes of high heat.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>It would favor a trait that is advantageous now but would be disadvantageous if episodes of high heat become as infrequent as has been predicted.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It would benefit corals that are frequently exposed to episodes of high heat but would harm corals that are frequently exposed to episodes of moderate heat. </p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>It would require manipulating a trait that is poorly understood and that may be linked to increased coral mortality during episodes of high heat.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it presents a statement about the proposed strategy that is consistent with Walker et al.’s position. The strategy involves identifying and disseminating corals with strong heat resistance as a means of mitigating coral mortality during episodes of high heat. According to the text, Walker et al. note that if this trait were “exclusively advantageous,” it would have already spread throughout coral populations—implying that the trait carries some evolutionary cost. The text then provides evidence of this cost: Walker et al. have found that strongly heat-resistant corals display much less growth after heat stress (indicative of reduced thriving) than do moderately heat-resistant corals. Given the apparent trade-off between strong heat resistance and growth after heat stress, Walker et al. would be likely to agree that the strategy entails promoting a trait that protects against high heat but is associated with reduced thriving afterward.</p><p>Choice B is incorrect because the text doesn’t suggest that episodes of high heat are predicted to become infrequent. Also, the text establishes that Walker et al. found that the trait of high heat tolerance is associated with a significant trade-off—reduced growth after heat stress. Given the cost that accompanies strong heat resistance, Walker et al. wouldn’t be likely to agree that the trait is advantageous now. Choice C is incorrect because the text doesn’t discuss the effects of moderate heat on corals or distinguish between corals that are exposed to different levels of heat. The text also doesn’t address the frequency of corals’ exposure to heat. Therefore, there is no basis for concluding that Walker et al. would agree that the strategy benefits corals that are frequently exposed to high heat but harms those that are frequently exposed to moderate heat. Choice D is incorrect because the text doesn’t indicate that heat resistance in corals is poorly understood. On the contrary, Walker et al. present a specific finding about this trait, linking reduced growth after heat stress to strong heat resistance. In addition, the text indicates that strong heat resistance protects corals during episodes of high heat; while their research shows that heat resistance is linked to reduced growth after such episodes, Walker et al. likely wouldn’t agree that it is linked to increased coral mortality during such episodes.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#INI",
+    "questionId": "c5cba39c",
+    "skill_cd": "CID",
+    "child_name": "OSP-075-CID-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Central Ideas and Details",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "14f20e82-eb6c-41e2-a77c-78351a1cd67b",
+    "primary_class_cd": "INI",
+    "uId": "3f0eed31-fcd5-4c16-9ee7-0aab9c601b48",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, Walker et al. would most likely agree with which statement about the strategy some researchers have proposed?</p>",
+    "stimulus": "<p>In episodes of high heat, corals expel symbiotic zooxanthellae from their tissues, leading to coral bleaching and heightened coral mortality. Some researchers have proposed a mitigation strategy of identifying, rearing, and disseminating corals that have evolved strong resistance to heat, but as Nia S. Walker et al. note, if genes conferring such resistance were exclusively advantageous, they should have already propagated through coral populations. Indeed, Walker et al. show that strongly heat-resistant corals display much less growth after heat stress than do moderately heat-resistant corals.</p>",
+    "keys": [
+      "64e9cd66-8acf-4aa5-a38d-f1ab38fed6b2"
+    ],
+    "answerOptions": [
+      {
+        "id": "64e9cd66-8acf-4aa5-a38d-f1ab38fed6b2",
+        "content": "<p>It would involve promoting a trait that protects corals against high heat but that is associated with reduced thriving after episodes of high heat.</p>"
+      },
+      {
+        "id": "bd0d2eb1-829e-433f-a4ea-0b1dcb81a0cc",
+        "content": "<p>It would favor a trait that is advantageous now but would be disadvantageous if episodes of high heat become as infrequent as has been predicted.</p>"
+      },
+      {
+        "id": "cbcce0f6-6465-4fbd-bd88-59946336f2a1",
+        "content": "<p>It would benefit corals that are frequently exposed to episodes of high heat but would harm corals that are frequently exposed to episodes of moderate heat.&nbsp;</p>"
+      },
+      {
+        "id": "fd2db4d0-6fd1-462e-a0ff-459512a4882a",
+        "content": "<p>It would require manipulating a trait that is poorly understood and that may be linked to increased coral mortality during episodes of high heat.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a statement about the proposed strategy that is consistent with Walker et al.&rsquo;s position. The strategy involves identifying and disseminating corals with strong heat resistance as a means of mitigating coral mortality during episodes of high heat. According to the text, Walker et al. note that if this trait were &ldquo;exclusively advantageous,&rdquo; it would have already spread throughout coral populations&mdash;implying that the trait carries some evolutionary cost. The text then provides evidence of this cost: Walker et al. have found that strongly heat-resistant corals display much less growth after heat stress (indicative of reduced thriving) than do moderately heat-resistant corals. Given the apparent trade-off between strong heat resistance and growth after heat stress, Walker et al. would be likely to agree that the strategy entails promoting a trait that protects against high heat but is associated with reduced thriving afterward.</p><p>Choice B is incorrect because the text doesn&rsquo;t suggest that episodes of high heat are predicted to become infrequent. Also, the text establishes that Walker et al. found that the trait of high heat tolerance is associated with a significant trade-off&mdash;reduced growth after heat stress. Given the cost that accompanies strong heat resistance, Walker et al. wouldn&rsquo;t be likely to agree that the trait is advantageous now. Choice C is incorrect because the text doesn&rsquo;t discuss the effects of moderate heat on corals or distinguish between corals that are exposed to different levels of heat. The text also doesn&rsquo;t address the frequency of corals&rsquo; exposure to heat. Therefore, there is no basis for concluding that Walker et al. would agree that the strategy benefits corals that are frequently exposed to high heat but harms those that are frequently exposed to moderate heat. Choice D is incorrect because the text doesn&rsquo;t indicate that heat resistance in corals is poorly understood. On the contrary, Walker et al. present a specific finding about this trait, linking reduced growth after heat stress to strong heat resistance. In addition, the text indicates that strong heat resistance protects corals during episodes of high heat; while their research shows that heat resistance is linked to reduced growth after such episodes, Walker et al. likely wouldn&rsquo;t agree that it is linked to increased coral mortality during such episodes.</p>",
+    "externalid": "14f20e82-eb6c-41e2-a77c-78351a1cd67b",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, Walker et al. would most likely agree with which statement about the strategy some researchers have proposed?</p>",
+    "stimulus": "<p>In episodes of high heat, corals expel symbiotic zooxanthellae from their tissues, leading to coral bleaching and heightened coral mortality. Some researchers have proposed a mitigation strategy of identifying, rearing, and disseminating corals that have evolved strong resistance to heat, but as Nia S. Walker et al. note, if genes conferring such resistance were exclusively advantageous, they should have already propagated through coral populations. Indeed, Walker et al. show that strongly heat-resistant corals display much less growth after heat stress than do moderately heat-resistant corals.</p>",
+    "keys": [
+      "64e9cd66-8acf-4aa5-a38d-f1ab38fed6b2"
+    ],
+    "answerOptions": [
+      {
+        "id": "64e9cd66-8acf-4aa5-a38d-f1ab38fed6b2",
+        "content": "<p>It would involve promoting a trait that protects corals against high heat but that is associated with reduced thriving after episodes of high heat.</p>"
+      },
+      {
+        "id": "bd0d2eb1-829e-433f-a4ea-0b1dcb81a0cc",
+        "content": "<p>It would favor a trait that is advantageous now but would be disadvantageous if episodes of high heat become as infrequent as has been predicted.</p>"
+      },
+      {
+        "id": "cbcce0f6-6465-4fbd-bd88-59946336f2a1",
+        "content": "<p>It would benefit corals that are frequently exposed to episodes of high heat but would harm corals that are frequently exposed to episodes of moderate heat.&nbsp;</p>"
+      },
+      {
+        "id": "fd2db4d0-6fd1-462e-a0ff-459512a4882a",
+        "content": "<p>It would require manipulating a trait that is poorly understood and that may be linked to increased coral mortality during episodes of high heat.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a statement about the proposed strategy that is consistent with Walker et al.&rsquo;s position. The strategy involves identifying and disseminating corals with strong heat resistance as a means of mitigating coral mortality during episodes of high heat. According to the text, Walker et al. note that if this trait were &ldquo;exclusively advantageous,&rdquo; it would have already spread throughout coral populations&mdash;implying that the trait carries some evolutionary cost. The text then provides evidence of this cost: Walker et al. have found that strongly heat-resistant corals display much less growth after heat stress (indicative of reduced thriving) than do moderately heat-resistant corals. Given the apparent trade-off between strong heat resistance and growth after heat stress, Walker et al. would be likely to agree that the strategy entails promoting a trait that protects against high heat but is associated with reduced thriving afterward.</p><p>Choice B is incorrect because the text doesn&rsquo;t suggest that episodes of high heat are predicted to become infrequent. Also, the text establishes that Walker et al. found that the trait of high heat tolerance is associated with a significant trade-off&mdash;reduced growth after heat stress. Given the cost that accompanies strong heat resistance, Walker et al. wouldn&rsquo;t be likely to agree that the trait is advantageous now. Choice C is incorrect because the text doesn&rsquo;t discuss the effects of moderate heat on corals or distinguish between corals that are exposed to different levels of heat. The text also doesn&rsquo;t address the frequency of corals&rsquo; exposure to heat. Therefore, there is no basis for concluding that Walker et al. would agree that the strategy benefits corals that are frequently exposed to high heat but harms those that are frequently exposed to moderate heat. Choice D is incorrect because the text doesn&rsquo;t indicate that heat resistance in corals is poorly understood. On the contrary, Walker et al. present a specific finding about this trait, linking reduced growth after heat stress to strong heat resistance. In addition, the text indicates that strong heat resistance protects corals during episodes of high heat; while their research shows that heat resistance is linked to reduced growth after such episodes, Walker et al. likely wouldn&rsquo;t agree that it is linked to increased coral mortality during such episodes.</p>",
+    "externalid": "14f20e82-eb6c-41e2-a77c-78351a1cd67b",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.545656+00:00",
+    "modified_time": "2026-09-13T17:10:04.545656+00:00"
+  }
+}

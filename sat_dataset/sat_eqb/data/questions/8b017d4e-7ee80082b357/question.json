@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "8b017d4e",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "ada8e0c6-49b4-4d07-9331-b165a187a3f9",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061190,
+    "update_date": 1755117061190,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=8b017d4e&external_id=ada8e0c6-49b4-4d07-9331-b165a187a3f9&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Supported by biochemical analyses of over 2,000 skeletons from the Middle Ages, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>vegetables and grains were, a 2022 study found, the primary components of early medieval rulers’ diets.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>early medieval rulers’ diets were found, in a 2022 study, to have primarily consisted of vegetables and grains.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>the primary components of early medieval rulers’ diets were vegetables and grains, according to a 2022 study.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>findings from a 2022 study suggested that vegetables and grains were the primary components of early medieval rulers’ diets.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"findings from a 2022 study\" the subject of the sentence and places it immediately after the modifying phrase \"supported...Ages.\" In doing so, this choice clearly establishes that the findings—and not another noun in the sentence—are supported by the biochemical analyses.</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of \"vegetables and grains\" immediately after the modifying phrase illogically suggests that vegetables and grains are supported by biochemical analyses. Choice B is incorrect because it results in a dangling modifier. The placement of \"early medieval rulers’ diets\" immediately after the modifying phrase illogically suggests that the rulers’ diets are supported by biochemical analyses. Choice C is incorrect because it results in a dangling modifier. The placement of \"the primary components\" immediately after the modifying phrase illogically suggests that the primary components are supported by biochemical analyses.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061190,
+    "pPcc": "SAT#SEC",
+    "questionId": "8b017d4e",
+    "skill_cd": "FSS",
+    "score_band_range_cd": 7,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1755117061190,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "ada8e0c6-49b4-4d07-9331-b165a187a3f9",
+    "primary_class_cd": "SEC",
+    "uId": "127352f5-9d2b-48b0-af07-860f1b0c6db0",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Supported by biochemical analyses of over 2,000 skeletons from the Middle Ages, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "3b7bde41-44a7-4dc3-8a85-167a24a0ea06"
+    ],
+    "answerOptions": [
+      {
+        "id": "4febb40c-fdb3-4192-952c-65b1947accda",
+        "content": "<p>vegetables and grains were, a 2022 study found, the primary components of early medieval rulers&rsquo; diets.</p>"
+      },
+      {
+        "id": "051db984-d394-4b3a-be83-ed1db6905f3b",
+        "content": "<p>early medieval rulers&rsquo; diets were found, in a 2022 study, to have primarily consisted of vegetables and grains.</p>"
+      },
+      {
+        "id": "30c4ef74-af45-4627-b4ae-00b54c0148a8",
+        "content": "<p>the primary components of early medieval rulers&rsquo; diets were vegetables and grains, according to a 2022 study.</p>"
+      },
+      {
+        "id": "3b7bde41-44a7-4dc3-8a85-167a24a0ea06",
+        "content": "<p>findings from a 2022 study suggested that vegetables and grains were the primary components of early medieval rulers&rsquo; diets.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"findings from a 2022 study\" the subject of the sentence and places it immediately after the modifying phrase \"supported...Ages.\" In doing so, this choice clearly establishes that the findings&mdash;and not another noun in the sentence&mdash;are supported by the biochemical analyses.</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of \"vegetables and grains\" immediately after the modifying phrase illogically suggests that vegetables and grains are supported by biochemical analyses. Choice B is incorrect because it results in a dangling modifier. The placement of \"early medieval rulers&rsquo; diets\" immediately after the modifying phrase illogically suggests that the rulers&rsquo; diets are supported by biochemical analyses. Choice C is incorrect because it results in a dangling modifier. The placement of \"the primary components\" immediately after the modifying phrase illogically suggests that the primary components are supported by biochemical analyses.</p>",
+    "externalid": "ada8e0c6-49b4-4d07-9331-b165a187a3f9",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>Supported by biochemical analyses of over 2,000 skeletons from the Middle Ages, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "3b7bde41-44a7-4dc3-8a85-167a24a0ea06"
+    ],
+    "answerOptions": [
+      {
+        "id": "4febb40c-fdb3-4192-952c-65b1947accda",
+        "content": "<p>vegetables and grains were, a 2022 study found, the primary components of early medieval rulers&rsquo; diets.</p>"
+      },
+      {
+        "id": "051db984-d394-4b3a-be83-ed1db6905f3b",
+        "content": "<p>early medieval rulers&rsquo; diets were found, in a 2022 study, to have primarily consisted of vegetables and grains.</p>"
+      },
+      {
+        "id": "30c4ef74-af45-4627-b4ae-00b54c0148a8",
+        "content": "<p>the primary components of early medieval rulers&rsquo; diets were vegetables and grains, according to a 2022 study.</p>"
+      },
+      {
+        "id": "3b7bde41-44a7-4dc3-8a85-167a24a0ea06",
+        "content": "<p>findings from a 2022 study suggested that vegetables and grains were the primary components of early medieval rulers&rsquo; diets.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is subject-modifier placement. This choice makes the noun phrase \"findings from a 2022 study\" the subject of the sentence and places it immediately after the modifying phrase \"supported...Ages.\" In doing so, this choice clearly establishes that the findings&mdash;and not another noun in the sentence&mdash;are supported by the biochemical analyses.</p><p>Choice A is incorrect because it results in a dangling modifier. The placement of \"vegetables and grains\" immediately after the modifying phrase illogically suggests that vegetables and grains are supported by biochemical analyses. Choice B is incorrect because it results in a dangling modifier. The placement of \"early medieval rulers&rsquo; diets\" immediately after the modifying phrase illogically suggests that the rulers&rsquo; diets are supported by biochemical analyses. Choice C is incorrect because it results in a dangling modifier. The placement of \"the primary components\" immediately after the modifying phrase illogically suggests that the primary components are supported by biochemical analyses.</p>",
+    "externalid": "ada8e0c6-49b4-4d07-9331-b165a187a3f9",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.921931+00:00",
+    "modified_time": "2026-09-13T17:10:06.921931+00:00"
+  }
+}

@@ -1,0 +1,872 @@
+/* ==========================================================================
+   Dalil Prep | OnePrep Authentic Edition - Digital SAT Design System (v4)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', 'DM Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --bg-canvas: #f8fafc;
+  --bg-card: #ffffff;
+  
+  --border-subtle: #e2e8f0;
+  --border-dark: #0f172a;
+  
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  
+  --accent-sat-english: #ffe4e6;
+  --accent-sat-english-foreground: #be123c;
+  --accent-sat-math: #e0e7ff;
+  --accent-sat-math-foreground: #4338ca;
+  --accent-primary: #0f172a;
+  --accent-red: #e11d48;
+  --accent-green: #10b981;
+  --accent-amber: #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   MATHML RENDERING & MFENCED BRACKET NORMALIZATION
+   ========================================================================== */
+math {
+  font-family: 'STIX Two Math', 'Cambria Math', 'Latin Modern Math', 'KaTeX_Math', 'Times New Roman', serif;
+  font-size: 1.05em;
+  font-style: normal;
+}
+
+math mrow {
+  white-space: nowrap;
+}
+
+mfenced {
+  display: inline-math;
+}
+
+/* ==========================================================================
+   ONEPREP QUESTION SQUIRCLE CARDS (Authentic Reference Design)
+   ========================================================================== */
+.oneprep-card {
+  width: 3.85rem;
+  height: 3.85rem;
+  background-color: #fff1f2; /* Soft pastel peach/rose tint */
+  border: 2px solid #0f172a;
+  border-radius: 1.1rem;
+  box-shadow: 2.5px 3.5px 0px #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+@media (min-width: 640px) {
+  .oneprep-card {
+    width: 4.4rem;
+    height: 4.4rem;
+    border-radius: 1.25rem;
+  }
+}
+
+.oneprep-card:hover {
+  transform: translate(1px, 1.5px);
+  box-shadow: 1.5px 2px 0px #0f172a;
+}
+
+.oneprep-card:active {
+  transform: translate(2.5px, 3.5px);
+  box-shadow: 0px 0px 0px #0f172a;
+}
+
+/* Bold Red Centered Sequence Number */
+.oneprep-card .q-num {
+  color: #e11d48;
+  font-weight: 800;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 640px) {
+  .oneprep-card .q-num {
+    font-size: 1.2rem;
+  }
+}
+
+/* Top-Right Status Badge (Correct ✓ or Incorrect ✕) */
+.oneprep-card .badge-status {
+  position: absolute;
+  top: -0.45rem;
+  right: -0.45rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 9999px;
+  border: 2px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 0.7rem;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.oneprep-card .badge-correct {
+  background-color: #10b981;
+}
+
+.oneprep-card .badge-incorrect {
+  background-color: #e11d48;
+}
+
+/* Bottom-Right Explanation Camera Badge */
+.oneprep-card .badge-camera {
+  position: absolute;
+  bottom: -0.35rem;
+  right: -0.35rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 9999px;
+  background-color: #475569;
+  border: 1.5px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f1f5f9;
+  font-size: 0.6rem;
+  z-index: 5;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.oneprep-card .badge-camera:hover {
+  transform: scale(1.25);
+  background-color: #e11d48;
+}
+
+/* Flagged Bookmark Badge */
+.oneprep-card.is-flagged {
+  border-color: #d97706;
+}
+
+.oneprep-card .badge-flag {
+  position: absolute;
+  top: -0.45rem;
+  left: -0.45rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 9999px;
+  background-color: #f59e0b;
+  border: 1.5px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 0.65rem;
+  z-index: 10;
+}
+
+/* ==========================================================================
+   ERRORS MODE — count badges (green = right tries, red = wrong tries)
+   ========================================================================== */
+.oneprep-card .badge-count {
+  position: absolute;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 9999px;
+  border: 2px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 0.78rem;
+  line-height: 1;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+  z-index: 10;
+}
+
+/* Green: number of RIGHT tries (top-left) */
+.oneprep-card .badge-count-right {
+  top: -0.55rem;
+  left: -0.55rem;
+  background-color: #10b981;
+}
+
+/* Red: number of WRONG tries (top-right) */
+.oneprep-card .badge-count-wrong {
+  top: -0.55rem;
+  right: -0.55rem;
+  background-color: #e11d48;
+}
+
+/* Multi-digit counts shrink to fit the circle */
+.oneprep-card .badge-count[data-len="1"] { font-size: 0.78rem; }
+.oneprep-card .badge-count[data-len="2"] { font-size: 0.66rem; }
+.oneprep-card .badge-count[data-len="3"] { font-size: 0.54rem; }
+
+/* Picked-for-batch state: amber border + green toggle (mirrors .is-flagged) */
+.oneprep-card.is-picked {
+  border-color: #d97706;
+  box-shadow: 2.5px 3.5px 0px #d97706;
+}
+
+.oneprep-card .badge-pick {
+  position: absolute;
+  bottom: -0.35rem;
+  right: -0.35rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 9999px;
+  background-color: #475569;
+  border: 1.5px solid #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f1f5f9;
+  font-size: 0.62rem;
+  z-index: 5;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.oneprep-card .badge-pick:hover {
+  transform: scale(1.25);
+  background-color: #4f46e5;
+}
+
+.oneprep-card.is-picked .badge-pick {
+  background-color: #10b981;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   FROZEN PRACTICE HEADER TOOLBAR (Sticky Bluebook Controls)
+   ========================================================================== */
+#practice-header-sticky-container {
+  position: -webkit-sticky;
+  position: sticky;
+  top: var(--main-header-height, 111px);
+  z-index: 35;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+  background: rgba(248, 250, 252, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+#practice-header-toolbar {
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+/* ==========================================================================
+   ADAPTIVE SIDE-BY-SIDE DESMOS & QUESTION WORKSPACE (NO OVERLAYS)
+   ========================================================================== */
+#practice-split-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: calc(100vh - var(--main-header-height, 111px) - 6.5rem);
+  min-height: 520px;
+  overflow: hidden;
+  border: 2px solid #0f172a;
+  border-radius: 1.25rem;
+  background-color: #ffffff;
+  box-shadow: 4px 4px 0px #0f172a;
+}
+
+#question-stage-pane {
+  flex: 1 1 50%;
+  min-width: 0;
+  overflow-y: auto;
+  padding: 2rem 2.25rem;
+  transition: all 0.2s ease;
+}
+
+#desmos-stage-pane {
+  flex: 1 1 50%;
+  width: 50%;
+  min-width: 480px;
+  background-color: #ffffff;
+  border-left: 2px solid #0f172a;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: all 0.2s ease;
+}
+
+#desmos-stage-pane.hidden-desmos {
+  display: none !important;
+}
+
+#desmos-calculator-container {
+  flex: 1 1 auto;
+  width: 100%;
+  height: calc(100% - 3rem);
+  min-height: 350px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Two-Column Split for Reading & Writing Passages */
+.split-reading-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .split-reading-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+.reading-passage-pane {
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 0.75rem;
+}
+
+/* Choice Cards & Strikethrough */
+.choice-card {
+  transition: all 0.15s ease;
+  border: 2px solid #e2e8f0;
+}
+
+.choice-card:hover:not(.eliminated):not(.disabled) {
+  border-color: #0f172a;
+  background-color: #f8fafc;
+}
+
+.choice-card.selected {
+  border-color: #0f172a !important;
+  background-color: #f1f5f9 !important;
+  box-shadow: 2px 2px 0px #0f172a;
+}
+
+.choice-card.eliminated {
+  opacity: 0.4;
+  text-decoration: line-through;
+  background-color: #f1f5f9;
+  border-color: #e2e8f0;
+}
+
+.choice-card.correct {
+  border-color: #10b981 !important;
+  background-color: #ecfdf5 !important;
+}
+
+.choice-card.incorrect {
+  border-color: #e11d48 !important;
+  background-color: #fff1f2 !important;
+}
+
+/* Timer Ring */
+.timer-ring-circle {
+  transition: stroke-dashoffset 1s linear, stroke 0.3s ease;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
+
+/* Text Highlights */
+.sat-highlight {
+  cursor: pointer;
+  padding: 1px 3px;
+  border-radius: 3px;
+}
+
+.highlight-yellow { background-color: rgba(254, 240, 138, 0.85); }
+.highlight-blue { background-color: rgba(186, 230, 253, 0.85); }
+.highlight-pink { background-color: rgba(251, 207, 232, 0.85); }
+
+/* KaTeX Formulas & Typography */
+.katex {
+  font-size: 1.08em;
+  color: #0f172a;
+}
+
+.katex-mathml {
+  display: none !important;
+}
+
+.katex-display {
+  margin: 0.85rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.65rem 0.9rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.65rem;
+}
+
+/* DALIL AI RESPONSE BOX BEAUTIFIED TYPOGRAPHY */
+#dalil-response-box {
+  line-height: 1.65;
+  color: #1e293b;
+}
+
+#dalil-response-box p {
+  margin-bottom: 0.75rem;
+}
+
+#dalil-response-box p:last-child {
+  margin-bottom: 0;
+}
+
+#dalil-response-box h2 {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+#dalil-response-box h3 {
+  font-size: 1.05rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin-top: 0.85rem;
+  margin-bottom: 0.45rem;
+}
+
+#dalil-response-box h4 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-top: 0.75rem;
+  margin-bottom: 0.35rem;
+}
+
+#dalil-response-box strong {
+  font-weight: 800;
+  color: #0f172a;
+}
+
+#dalil-response-box em {
+  font-style: italic;
+  color: #334155;
+}
+
+#dalil-response-box ul {
+  list-style-type: disc;
+  padding-left: 1.35rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+#dalil-response-box ol {
+  list-style-type: decimal;
+  padding-left: 1.35rem;
+  margin-top: 0.35rem;
+  margin-bottom: 0.75rem;
+}
+
+#dalil-response-box li {
+  margin-bottom: 0.3rem;
+  color: #1e293b;
+}
+
+#dalil-response-box blockquote {
+  border-left: 4px solid #f43f5e;
+  background-color: rgba(255, 241, 242, 0.6);
+  padding: 0.6rem 0.85rem;
+  margin: 0.75rem 0;
+  border-radius: 0 0.5rem 0.5rem 0;
+  color: #334155;
+  font-style: italic;
+}
+
+/* DALIL'S COLLAPSIBLE THOUGHT ACCORDION */
+.dalil-thought-accordion {
+  border: 1px solid #cbd5e1;
+  background-color: #f1f5f9;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: all 0.2s ease-in-out;
+}
+
+.dalil-thought-accordion summary {
+  padding: 0.6rem 0.85rem;
+  font-weight: 700;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: background-color 0.15s ease;
+}
+
+.dalil-thought-accordion summary:hover {
+  background-color: #e2e8f0;
+  color: #0f172a;
+}
+
+.dalil-thought-body {
+  border-top: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  padding: 0.75rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.75rem;
+  line-height: 1.55;
+  color: #475569;
+  white-space: pre-wrap;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+/* ==========================================================================
+   ONEPREP VOCABULARY 3D FLIP CARDS
+   ========================================================================== */
+.vocab-card-container {
+  perspective: 1000px;
+}
+
+.vocab-card {
+  position: relative;
+  width: 100%;
+  min-height: 280px;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+.vocab-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.vocab-card-face {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border: 2px solid #0f172a;
+  border-radius: 1.25rem;
+  box-shadow: 4px 4px 0px #0f172a;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #ffffff;
+}
+
+.vocab-card-back {
+  transform: rotateY(180deg);
+  background-color: #f8fafc;
+}
+
+/* ==========================================================================
+   ONEPREP QUESTION RUSH ARCADE HUD
+   ========================================================================== */
+.rush-timer-bar {
+  transition: width 1s linear, background-color 0.3s ease;
+}
+
+@keyframes comboPulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+.combo-active {
+  animation: comboPulse 0.4s ease;
+}
+
+/* ==========================================================================
+   DALIL AI ASSISTANT DOCK
+   ========================================================================== */
+#dalil-ai-dock,
+#preppy-ai-dock {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.2s ease;
+}
+
+.dalil-chip,
+.preppy-chip {
+  transition: all 0.15s ease;
+  border: 1.5px solid #0f172a;
+  box-shadow: 1.5px 1.5px 0px #0f172a;
+}
+
+.dalil-chip:hover,
+.preppy-chip:hover {
+  transform: translate(0.5px, 0.5px);
+  box-shadow: 0.5px 0.5px 0px #0f172a;
+  background-color: #f1f5f9;
+}
+
+/* ==========================================================================
+   SCORE CALCULATOR RANGE SLIDERS
+   ========================================================================== */
+input[type=range].sat-slider {
+  -webkit-appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type=range].sat-slider:focus {
+  outline: none;
+}
+
+input[type=range].sat-slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 8px;
+  cursor: pointer;
+  background: #e2e8f0;
+  border-radius: 9999px;
+  border: 1.5px solid #0f172a;
+}
+
+input[type=range].sat-slider::-webkit-slider-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 9999px;
+  background: #0f172a;
+  cursor: pointer;
+  -webkit-appearance: none;
+  margin-top: -8px;
+  box-shadow: 1.5px 1.5px 0px #e11d48;
+  border: 2px solid #ffffff;
+  transition: transform 0.1s ease;
+}
+
+input[type=range].sat-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+/* Print Styles */
+@media print {
+  header, #desmos-stage-pane, #settings-modal, #reference-sheet-modal, #dalil-ai-dock, #preppy-ai-dock, .no-print {
+    display: none !important;
+  }
+}
+
+
+/* Scratchpad Graph/Dot Grid Canvas */
+#scratchpad-container {
+  background-color: #ffffff;
+  background-image: radial-gradient(#cbd5e1 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+#scratchpad-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+/* Analytics Skill Matrix Table & Weakness Cards */
+#analytics-skills-table-body tr {
+  transition: background-color 0.15s ease;
+}
+
+#analytics-skills-table-body tr:hover {
+  background-color: #f8fafc;
+}
+
+.analytics-sec-btn {
+  box-shadow: 1.5px 1.5px 0px #0f172a;
+}
+
+.analytics-sec-btn:active {
+  transform: translate(1px, 1px);
+  box-shadow: 0.5px 0.5px 0px #0f172a;
+}
+
+/* DALIL VOICE RECORDING & TTS VISUALIZATIONS */
+.dalil-mic-recording {
+  color: #e11d48 !important;
+  background-color: #ffe4e6 !important;
+  animation: pulse-ring 1.25s cubic-bezier(0.24, 0, 0.38, 1) infinite !important;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 8px rgba(225, 29, 72, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(225, 29, 72, 0);
+  }
+}
+
+.voice-wave-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 14px;
+}
+
+.voice-wave-bar {
+  display: inline-block;
+  width: 3px;
+  height: 10px;
+  background-color: #e11d48;
+  border-radius: 9999px;
+  animation: sound-wave 0.8s ease-in-out infinite alternate;
+}
+.voice-wave-bar:nth-child(2) { animation-delay: 0.2s; height: 14px; }
+
+
+@keyframes sound-wave {
+  0% { transform: scaleY(0.4); }
+  100% { transform: scaleY(1.3); }
+}
+
+/* ==========================================================================
+   FULLSCREEN ZEN FOCUS MODE (Distraction-Free Fullscreen Experience)
+   ========================================================================== */
+body.fullscreen-focus-mode {
+  overflow-x: hidden;
+}
+
+/* Hide navigation tabs bar in focus mode unless student explicitly clicks "Show Tabs" */
+body.fullscreen-focus-mode #main-nav-bar {
+  display: none !important;
+}
+
+body.fullscreen-focus-mode.show-tabs-in-focus #main-nav-bar {
+  display: flex !important;
+}
+
+/* Compact header in focus mode */
+body.fullscreen-focus-mode header {
+  border-bottom: 1px solid #cbd5e1;
+  background-color: rgba(255, 255, 255, 0.98);
+}
+
+body.fullscreen-focus-mode #app-header-brand-sub,
+body.fullscreen-focus-mode #header-stats-row {
+  display: none !important;
+}
+
+/* Maximize container space across all displays */
+body.fullscreen-focus-mode main {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important;
+  padding-top: 0.75rem !important;
+}
+
+/* Floating HUD styling */
+#fullscreen-hud {
+  user-select: none;
+  animation: hud-slide-down 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes hud-slide-down {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 0.95;
+  }
+}
+
+/* ==========================================================================
+   AI QUESTION DOCTOR & DATASET REPAIR MODAL
+   ========================================================================== */
+#question-doctor-modal {
+  animation: fadeIn 0.15s ease-out;
+}
+
+#doctor-live-preview-container math {
+  font-size: 1.05em;
+}
+
+#doctor-diff-original, #doctor-diff-repaired {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11px;
+  tab-size: 2;
+}
+
+/* ==========================================================================
+   AUTHENTIC COLLEGE BOARD BLUEBOOK DIGITAL SAT DESIGN SYSTEM
+   ========================================================================== */
+.bb-passage-text {
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.bb-passage-text p {
+  margin-bottom: 1.25rem;
+}
+
+.bb-passage-text p:last-child {
+  margin-bottom: 0;
+}
+
+.bb-choice-card {
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.bb-choice-card.bb-selected {
+  border-color: #0070d2 !important;
+  background-color: #f0f7ff !important;
+  box-shadow: 0 1px 3px rgba(0, 112, 210, 0.15);
+}
+
+.bb-choice-card.bb-selected .bb-choice-letter {
+  background-color: #0070d2 !important;
+  color: #ffffff !important;
+  border-color: #0070d2 !important;
+}
+
+.bb-choice-card.bb-eliminated {
+  text-decoration: line-through;
+  opacity: 0.45;
+  background-color: #f8fafc !important;
+  border-color: #e2e8f0 !important;
+}
+
+.bb-choice-card.bb-eliminated .bb-choice-letter {
+  background-color: #f1f5f9 !important;
+  color: #94a3b8 !important;
+  border-color: #cbd5e1 !important;
+}
+
+mark.bb-highlight {
+  background-color: #fef08a !important; /* Soft yellow highlighter */
+  color: inherit !important;
+  border-radius: 2px;
+  padding: 1px 2px;
+}
+
+/* Custom scrollbars for clean Bluebook columns */
+#bb-passage-col::-webkit-scrollbar,
+#bb-question-col::-webkit-scrollbar {
+  width: 6px;
+}
+
+#bb-passage-col::-webkit-scrollbar-thumb,
+#bb-question-col::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 9999px;
+}
+
+#bb-passage-col::-webkit-scrollbar-thumb:hover,
+#bb-question-col::-webkit-scrollbar-thumb:hover {
+  background-color: #94a3b8;
+}
+

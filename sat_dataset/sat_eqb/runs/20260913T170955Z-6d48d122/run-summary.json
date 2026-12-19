@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "20260913T170955Z-6d48d122",
+  "run_label": null,
+  "profile_id": "7ae955d5656c7c22",
+  "status": "completed",
+  "started_at_utc": "2026-09-13T17:09:55.159695+00:00",
+  "finished_at_utc": "2026-09-13T17:10:07.983793+00:00",
+  "duration_seconds": 12.8241,
+  "root_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb",
+  "run_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122",
+  "run_progress_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\run-progress.json",
+  "data_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\data.jsonl",
+  "data_stats_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\data-stats.json",
+  "profile_state_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\state\\profiles\\7ae955d5656c7c22.json",
+  "selection": {
+    "available_count": 287,
+    "requested_count": 287,
+    "candidate_count": 277,
+    "skipped_success_count": 10,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 277,
+    "processed_count": 277,
+    "success_count": 277,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "requests": {
+    "max_requests_per_second": 3.0,
+    "min_request_interval_seconds": 0.3333333333333333,
+    "throttle_sleep_seconds": 0.0,
+    "total": 7,
+    "failed": 0,
+    "response_bytes_total": 1778657,
+    "by_endpoint": {
+      "get_questions": {
+        "count": 1,
+        "failed": 0,
+        "total_seconds": 0.915932,
+        "response_bytes": 718813
+      },
+      "pdf_download": {
+        "count": 6,
+        "failed": 0,
+        "total_seconds": 3.699884,
+        "response_bytes": 1059844
+      }
+    },
+    "status_codes": {
+      "200": 7
+    }
+  },
+  "sources": {
+    "digital": 277,
+    "legacy": 0
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Information and Ideas": 103,
+        "Craft and Structure": 63,
+        "Expression of Ideas": 37,
+        "Standard English Conventions": 74
+      },
+      "by_difficulty": {
+        "Hard": 277
+      },
+      "by_source": {
+        "digital": 277
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Information and Ideas": 103,
+        "Craft and Structure": 63,
+        "Expression of Ideas": 37,
+        "Standard English Conventions": 74
+      },
+      "by_difficulty": {
+        "Hard": 277
+      },
+      "by_source": {
+        "digital": 277
+      },
+      "by_question_type": {
+        "mcq": 277
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 10,
+    "total_bytes": 123741,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0,
+      "inline_svg": 10
+    }
+  },
+  "bytes": {
+    "record_json_total": 3342421,
+    "content_html_total": 757627,
+    "raw_table_row_total": 109806,
+    "raw_detail_payload_total": 1059561,
+    "written_question_json_total": 3599451,
+    "written_question_html_total": 1562329,
+    "written_question_markdown_total": 1000514
+  },
+  "dataset": {
+    "new_count": 277,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 627
+  },
+  "global_dataset_stats": {
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-09-13T17:10:08.213605+00:00",
+    "total_records": 627,
+    "by_assessment": {
+      "SAT": 627
+    },
+    "by_test": {
+      "Math": 340,
+      "Reading and Writing": 287
+    },
+    "by_domain": {
+      "Advanced Math": 102,
+      "Algebra": 84,
+      "Craft and Structure": 63,
+      "Expression of Ideas": 37,
+      "Geometry and Trigonometry": 88,
+      "Information and Ideas": 113,
+      "Problem-Solving and Data Analysis": 66,
+      "Standard English Conventions": 74
+    },
+    "by_difficulty": {
+      "Hard": 627
+    },
+    "by_source": {
+      "digital": 494,
+      "legacy": 133
+    },
+    "by_question_type": {
+      "Multiple Choice": 96,
+      "SPR": 37,
+      "mcq": 402,
+      "spr": 92
+    },
+    "assets": {
+      "records_with_assets": 158,
+      "total_assets": 1269,
+      "total_asset_bytes": 3272679,
+      "by_source_type": {
+        "data_uri": 1233,
+        "inline_svg": 36
+      },
+      "by_mime_type": {
+        "image/png": 1233,
+        "image/svg+xml": 36
+      }
+    },
+    "parsing": {
+      "records_with_warnings": 0,
+      "warnings_total": 0
+    },
+    "metadata_completeness": {
+      "records_with_original_url": 627,
+      "records_missing_original_url": 0
+    },
+    "lifecycle": {
+      "created_run_ids_count": 4,
+      "modified_run_ids_count": 4,
+      "latest_modified_time": "2026-09-13T17:10:07.974351+00:00"
+    }
+  },
+  "parsing": {
+    "warnings_count": 0
+  },
+  "todo": {
+    "schema_version": "1.0.0",
+    "run_id": "20260913T170955Z-6d48d122",
+    "profile_id": "7ae955d5656c7c22",
+    "total_items": 83,
+    "new_signatures": 0,
+    "unique_signatures_in_run": 1,
+    "global_open_signatures": 1,
+    "by_category": {
+      "new_table_row_fields": 83
+    },
+    "by_severity": {
+      "info": 83
+    },
+    "run_todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\todo-items.jsonl",
+    "todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-items.jsonl",
+    "todo_index_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-index.json",
+    "todo_markdown_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\TODO.md",
+    "top_signatures": [
+      {
+        "signature": "96682e7cd67db7ec0865f320",
+        "category": "new_table_row_fields",
+        "severity": "info",
+        "summary": "Unrecognized table-row fields detected",
+        "occurrences": 150,
+        "last_seen_at_utc": "2026-09-13T17:10:07.959082+00:00"
+      }
+    ]
+  },
+  "run_artifacts": {
+    "stats_yaml_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\stats.yaml",
+    "todo_items_markdown_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\todo-items.md",
+    "new_ids_csv_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\new_ids.csv",
+    "modified_ids_csv_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\modified_ids.csv",
+    "todo_items_jsonl_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\todo-items.jsonl",
+    "todo_summary_json_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170955Z-6d48d122\\todo-summary.json"
+  },
+  "errors_count": 0,
+  "errors": [],
+  "flags": {
+    "restart": false,
+    "download_new": true,
+    "download_failed": true,
+    "save_output": true,
+    "download_assets": true,
+    "continue_on_error": true,
+    "include_state_standards": true
+  },
+  "filters": {
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "options": [
+      "Craft and Structure",
+      "Expression of Ideas",
+      "Information and Ideas",
+      "Standard English Conventions"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "skills": null,
+    "exclude_active_questions": true,
+    "state": null,
+    "include_state_standards": true,
+    "schema_version": "1.0.0"
+  }
+}

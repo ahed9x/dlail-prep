@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "5a97d9cd",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "0443f76e-d72d-41ed-b1a7-212994193aad",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061175,
+    "update_date": 1755117061175,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=5a97d9cd&external_id=0443f76e-d72d-41ed-b1a7-212994193aad&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In a study of residential mobility in Washington, DC, LaTanya Brown-Robertson et al. found that increases in household spending power (via tax credits) had mixed effects on mobility decisions, possibly because residential location choices are not fully reducible to economic factors but are also <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> noneconomic factors such as access to strong local social networks.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>transposed with</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>mediated by</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>decoupled from</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>antecedent to</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of residential mobility decisions. In this context, \"mediated by\" means influenced or affected by something. The text establishes that increasing household spending power (an economic factor) produced \"mixed effects\" on mobility decisions. The text then explains that residential choices are \"not fully reducible to economic factors,\" which means that these decisions don’t simply rely on how much money is available to spend on a residential move but on other factors as well. According to the text, noneconomic considerations, such as access to social networks, also play a significant role. Thus, \"mediated by\" accurately captures this relationship where noneconomic factors influence what might otherwise be purely economic decisions.</p><p>Choice A is incorrect because \"transposed with\" would suggest that economic and noneconomic factors are being switched or interchanged when making residential mobility decisions, which wouldn’t make logical sense in this context. The text indicates that these factors coexist and jointly influence such decisions. Choice C is incorrect. The phrase \"decoupled from\" means separated or disconnected from, which would suggest that economic factors are completely separate from noneconomic factors. This would contradict the text’s main point that residential mobility decisions involve multiple factors being considered simultaneously rather than in isolation. Choice D is incorrect because \"antecedent to,\" which means something prior or earlier, would indicate that noneconomic factors come before economic ones in time or sequence. The text doesn’t establish this chronological relationship. Instead, the text indicates that economic factors (household spending power) and noneconomic factors (access to social networks) simultaneously influence residential mobility decisions.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061175,
+    "pPcc": "SAT#CAS",
+    "questionId": "5a97d9cd",
+    "skill_cd": "WIC",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1755117061175,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "0443f76e-d72d-41ed-b1a7-212994193aad",
+    "primary_class_cd": "CAS",
+    "uId": "239db9d1-3876-4057-92df-abc7b69482ab",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In a study of residential mobility in Washington, DC, LaTanya Brown-Robertson et al. found that increases in household spending power (via tax credits) had mixed effects on mobility decisions, possibly because residential location choices are not fully reducible to economic factors but are also <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> noneconomic factors such as access to strong local social networks.</p>",
+    "keys": [
+      "462c99c4-65fc-4f1e-aeb0-d2e849c68300"
+    ],
+    "answerOptions": [
+      {
+        "id": "4ffc6d9a-20a0-47ec-af07-281e2dadc6dc",
+        "content": "<p>transposed with</p>"
+      },
+      {
+        "id": "462c99c4-65fc-4f1e-aeb0-d2e849c68300",
+        "content": "<p>mediated by</p>"
+      },
+      {
+        "id": "4336300e-36c2-4ed1-95dc-60ed8f40cd6c",
+        "content": "<p>decoupled from</p>"
+      },
+      {
+        "id": "e67a12cd-347f-40d5-bebb-08b616c510c4",
+        "content": "<p>antecedent to</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of residential mobility decisions. In this context, \"mediated by\" means influenced or affected by something. The text establishes that increasing household spending power (an economic factor) produced \"mixed effects\" on mobility decisions. The text then explains that residential choices are \"not fully reducible to economic factors,\" which means that these decisions don&rsquo;t simply rely on how much money is available to spend on a residential move but on other factors as well. According to the text, noneconomic considerations, such as access to social networks, also play a significant role. Thus, \"mediated by\" accurately captures this relationship where noneconomic factors influence what might otherwise be purely economic decisions.</p><p>Choice A is incorrect because \"transposed with\" would suggest that economic and noneconomic factors are being switched or interchanged when making residential mobility decisions, which wouldn&rsquo;t make logical sense in this context. The text indicates that these factors coexist and jointly influence such decisions. Choice C is incorrect. The phrase \"decoupled from\" means separated or disconnected from, which would suggest that economic factors are completely separate from noneconomic factors. This would contradict the text&rsquo;s main point that residential mobility decisions involve multiple factors being considered simultaneously rather than in isolation. Choice D is incorrect because \"antecedent to,\" which means something prior or earlier, would indicate that noneconomic factors come before economic ones in time or sequence. The text doesn&rsquo;t establish this chronological relationship. Instead, the text indicates that economic factors (household spending power) and noneconomic factors (access to social networks) simultaneously influence residential mobility decisions.</p>",
+    "externalid": "0443f76e-d72d-41ed-b1a7-212994193aad",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In a study of residential mobility in Washington, DC, LaTanya Brown-Robertson et al. found that increases in household spending power (via tax credits) had mixed effects on mobility decisions, possibly because residential location choices are not fully reducible to economic factors but are also <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> noneconomic factors such as access to strong local social networks.</p>",
+    "keys": [
+      "462c99c4-65fc-4f1e-aeb0-d2e849c68300"
+    ],
+    "answerOptions": [
+      {
+        "id": "4ffc6d9a-20a0-47ec-af07-281e2dadc6dc",
+        "content": "<p>transposed with</p>"
+      },
+      {
+        "id": "462c99c4-65fc-4f1e-aeb0-d2e849c68300",
+        "content": "<p>mediated by</p>"
+      },
+      {
+        "id": "4336300e-36c2-4ed1-95dc-60ed8f40cd6c",
+        "content": "<p>decoupled from</p>"
+      },
+      {
+        "id": "e67a12cd-347f-40d5-bebb-08b616c510c4",
+        "content": "<p>antecedent to</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of residential mobility decisions. In this context, \"mediated by\" means influenced or affected by something. The text establishes that increasing household spending power (an economic factor) produced \"mixed effects\" on mobility decisions. The text then explains that residential choices are \"not fully reducible to economic factors,\" which means that these decisions don&rsquo;t simply rely on how much money is available to spend on a residential move but on other factors as well. According to the text, noneconomic considerations, such as access to social networks, also play a significant role. Thus, \"mediated by\" accurately captures this relationship where noneconomic factors influence what might otherwise be purely economic decisions.</p><p>Choice A is incorrect because \"transposed with\" would suggest that economic and noneconomic factors are being switched or interchanged when making residential mobility decisions, which wouldn&rsquo;t make logical sense in this context. The text indicates that these factors coexist and jointly influence such decisions. Choice C is incorrect. The phrase \"decoupled from\" means separated or disconnected from, which would suggest that economic factors are completely separate from noneconomic factors. This would contradict the text&rsquo;s main point that residential mobility decisions involve multiple factors being considered simultaneously rather than in isolation. Choice D is incorrect because \"antecedent to,\" which means something prior or earlier, would indicate that noneconomic factors come before economic ones in time or sequence. The text doesn&rsquo;t establish this chronological relationship. Instead, the text indicates that economic factors (household spending power) and noneconomic factors (access to social networks) simultaneously influence residential mobility decisions.</p>",
+    "externalid": "0443f76e-d72d-41ed-b1a7-212994193aad",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.885529+00:00",
+    "modified_time": "2026-09-13T17:10:05.885529+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "45f66433",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "cc96d073-0bed-4c78-95f4-7dcc6b7e8d5c",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=45f66433&external_id=cc96d073-0bed-4c78-95f4-7dcc6b7e8d5c&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>While mammals collectively exhibit the highest ratio of brain size to body size among vertebrates, a team led by paleontologist Ornella Bertrand demonstrates that for ten million years following the extinction of dinosaurs, that ratio in fact shrank for mammals as they evolved to fill newly vacated ecological niches and their bodies increased in size more rapidly than their brains. Competition for resources tends to favor intelligence and thus large, complex brains, but during this period, the abundance of resources relative to mammalian population numbers likely moderated competition and facilitated an increase in body size. Bertrand and her team reason that as population numbers swelled, competition intensified, creating conditions that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>heightened the advantage that large body size conferred on mammals in certain ecological niches.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>restricted resources so drastically that mammals struggled to secure enough food to maintain large brain sizes.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>favored an evolutionary increase in brain size relative to body size among mammals.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>encouraged mammals with large brain sizes to adapt to a range of ecological niches.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it most logically completes the text’s discussion of the evolution of mammalian brain-to-body size ratios. As the text explains, mammals evolved to fill ecological niches left vacant by the dinosaurs’ extinction, and for the next ten million years, brain-to-body size ratios among mammals shrank as their bodies grew more rapidly than their brains. This decline was a natural outcome of resource abundance since increased competition for resources tends to favor intelligence and large brains, while decreased competition conversely favors large body size. Later, mammalian population sizes “swelled,” resulting in intensified competition—that is, a decrease in the abundance of resources relative to population sizes. Given the relationship established between resource availability and the ratio of brain size to body size, it can be inferred that around ten million years after the dinosaurs’ extinction, ecological conditions favored an evolutionary increase in brain size relative to body size among mammals—a reversal of the previous trend.</p><p>Choice A is incorrect because, as the text explains, competition for resources tends to favor intelligence and large brains, not large body size. Thus, when mammalian population sizes swelled and competition among mammals intensified, the result would have been a decrease, not an increase, in the advantage that large body size conferred on mammals in certain ecological niches. Choice B is incorrect because the text frames competition for resources as a selective pressure favoring intelligence and brain size relative to body size. Thus, even if competition among mammals resulted in resource deprivation, these conditions would have favored adaptation toward larger brain-to-body size and consequently greater intelligence to compete more effectively for decreased resources. Choice D is incorrect. The period when mammals adapted to a range of ecological niches that is under discussion in the text is the ten million years immediately following the dinosaurs’ extinction, when competition for resources was low. Moreover, the text explains that increased competition tends to favor brain size, while decreased competition tends to favor body size. Thus, when competition increased, the logical outcome would have been an increase in brain size relative to body size among mammals, not a dispersal of large-brained mammals into new ecological niches, which the text states had already occurred under the very different conditions of low competition.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#INI",
+    "questionId": "45f66433",
+    "skill_cd": "INF",
+    "child_name": "OSP-066-INF-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Inferences",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "cc96d073-0bed-4c78-95f4-7dcc6b7e8d5c",
+    "primary_class_cd": "INI",
+    "uId": "f2761900-c85a-4c18-a0ef-1e0055140d5d",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>While mammals collectively exhibit the highest ratio of brain size to body size among vertebrates, a team led by paleontologist Ornella Bertrand demonstrates that for ten million years following the extinction of dinosaurs, that ratio in fact shrank for mammals as they evolved to fill newly vacated ecological niches and their bodies increased in size more rapidly than their brains. Competition for resources tends to favor intelligence and thus large, complex brains, but during this period, the abundance of resources relative to mammalian population numbers likely moderated competition and facilitated an increase in body size. Bertrand and her team reason that as population numbers swelled, competition intensified, creating conditions that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "e41b215f-7ccc-484d-b4a7-05682c64b0f4"
+    ],
+    "answerOptions": [
+      {
+        "id": "7faf94fa-d99e-4d47-90a5-d4cc20309b80",
+        "content": "<p>heightened the advantage that large body size conferred on mammals in certain ecological niches.</p>"
+      },
+      {
+        "id": "21ec700d-2761-4d3c-bb61-589069daa5b3",
+        "content": "<p>restricted resources so drastically that mammals struggled to secure enough food to maintain large brain sizes.</p>"
+      },
+      {
+        "id": "e41b215f-7ccc-484d-b4a7-05682c64b0f4",
+        "content": "<p>favored an evolutionary increase in brain size relative to body size among mammals.</p>"
+      },
+      {
+        "id": "c92908b1-b854-4a9d-9766-653051695990",
+        "content": "<p>encouraged mammals with large brain sizes to adapt to a range of ecological niches.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of the evolution of mammalian brain-to-body size ratios. As the text explains, mammals evolved to fill ecological niches left vacant by the dinosaurs&rsquo; extinction, and for the next ten million years, brain-to-body size ratios among mammals shrank as their bodies grew more rapidly than their brains. This decline was a natural outcome of resource abundance since increased competition for resources tends to favor intelligence and large brains, while decreased competition conversely favors large body size. Later, mammalian population sizes &ldquo;swelled,&rdquo; resulting in intensified competition&mdash;that is, a decrease in the abundance of resources relative to population sizes. Given the relationship established between resource availability and the ratio of brain size to body size, it can be inferred that around ten million years after the dinosaurs&rsquo; extinction, ecological conditions favored an evolutionary increase in brain size relative to body size among mammals&mdash;a reversal of the previous trend.</p><p>Choice A is incorrect because, as the text explains, competition for resources tends to favor intelligence and large brains, not large body size. Thus, when mammalian population sizes swelled and competition among mammals intensified, the result would have been a decrease, not an increase, in the advantage that large body size conferred on mammals in certain ecological niches. Choice B is incorrect because the text frames competition for resources as a selective pressure favoring intelligence and brain size relative to body size. Thus, even if competition among mammals resulted in resource deprivation, these conditions would have favored adaptation toward larger brain-to-body size and consequently greater intelligence to compete more effectively for decreased resources. Choice D is incorrect. The period when mammals adapted to a range of ecological niches that is under discussion in the text is the ten million years immediately following the dinosaurs&rsquo; extinction, when competition for resources was low. Moreover, the text explains that increased competition tends to favor brain size, while decreased competition tends to favor body size. Thus, when competition increased, the logical outcome would have been an increase in brain size relative to body size among mammals, not a dispersal of large-brained mammals into new ecological niches, which the text states had already occurred under the very different conditions of low competition.</p>",
+    "externalid": "cc96d073-0bed-4c78-95f4-7dcc6b7e8d5c",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>While mammals collectively exhibit the highest ratio of brain size to body size among vertebrates, a team led by paleontologist Ornella Bertrand demonstrates that for ten million years following the extinction of dinosaurs, that ratio in fact shrank for mammals as they evolved to fill newly vacated ecological niches and their bodies increased in size more rapidly than their brains. Competition for resources tends to favor intelligence and thus large, complex brains, but during this period, the abundance of resources relative to mammalian population numbers likely moderated competition and facilitated an increase in body size. Bertrand and her team reason that as population numbers swelled, competition intensified, creating conditions that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "e41b215f-7ccc-484d-b4a7-05682c64b0f4"
+    ],
+    "answerOptions": [
+      {
+        "id": "7faf94fa-d99e-4d47-90a5-d4cc20309b80",
+        "content": "<p>heightened the advantage that large body size conferred on mammals in certain ecological niches.</p>"
+      },
+      {
+        "id": "21ec700d-2761-4d3c-bb61-589069daa5b3",
+        "content": "<p>restricted resources so drastically that mammals struggled to secure enough food to maintain large brain sizes.</p>"
+      },
+      {
+        "id": "e41b215f-7ccc-484d-b4a7-05682c64b0f4",
+        "content": "<p>favored an evolutionary increase in brain size relative to body size among mammals.</p>"
+      },
+      {
+        "id": "c92908b1-b854-4a9d-9766-653051695990",
+        "content": "<p>encouraged mammals with large brain sizes to adapt to a range of ecological niches.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of the evolution of mammalian brain-to-body size ratios. As the text explains, mammals evolved to fill ecological niches left vacant by the dinosaurs&rsquo; extinction, and for the next ten million years, brain-to-body size ratios among mammals shrank as their bodies grew more rapidly than their brains. This decline was a natural outcome of resource abundance since increased competition for resources tends to favor intelligence and large brains, while decreased competition conversely favors large body size. Later, mammalian population sizes &ldquo;swelled,&rdquo; resulting in intensified competition&mdash;that is, a decrease in the abundance of resources relative to population sizes. Given the relationship established between resource availability and the ratio of brain size to body size, it can be inferred that around ten million years after the dinosaurs&rsquo; extinction, ecological conditions favored an evolutionary increase in brain size relative to body size among mammals&mdash;a reversal of the previous trend.</p><p>Choice A is incorrect because, as the text explains, competition for resources tends to favor intelligence and large brains, not large body size. Thus, when mammalian population sizes swelled and competition among mammals intensified, the result would have been a decrease, not an increase, in the advantage that large body size conferred on mammals in certain ecological niches. Choice B is incorrect because the text frames competition for resources as a selective pressure favoring intelligence and brain size relative to body size. Thus, even if competition among mammals resulted in resource deprivation, these conditions would have favored adaptation toward larger brain-to-body size and consequently greater intelligence to compete more effectively for decreased resources. Choice D is incorrect. The period when mammals adapted to a range of ecological niches that is under discussion in the text is the ten million years immediately following the dinosaurs&rsquo; extinction, when competition for resources was low. Moreover, the text explains that increased competition tends to favor brain size, while decreased competition tends to favor body size. Thus, when competition increased, the logical outcome would have been an increase in brain size relative to body size among mammals, not a dispersal of large-brained mammals into new ecological niches, which the text states had already occurred under the very different conditions of low competition.</p>",
+    "externalid": "cc96d073-0bed-4c78-95f4-7dcc6b7e8d5c",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.693869+00:00",
+    "modified_time": "2026-09-13T17:10:05.693869+00:00"
+  }
+}

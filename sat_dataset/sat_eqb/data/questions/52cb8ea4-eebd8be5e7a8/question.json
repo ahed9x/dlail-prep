@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "question_id": "52cb8ea4",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Algebra",
+    "domain_code": "H",
+    "skill": "Systems of two linear equations in two variables",
+    "skill_code": "H.D.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": null,
+    "ibn": "029346-DC",
+    "program": "SAT",
+    "create_date": 1691007959624,
+    "update_date": 1691007959624,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/results?assessment=SAT&test=Math&question_id=52cb8ea4&ibn=029346-DC&domain=Algebra&domain_code=H&skill_code=H.D.&difficulty=Hard"
+  },
+  "source": "legacy",
+  "content": {
+    "prompt_html": "<div class=\"stimulus_reference\" xmlns=\"http://www.imsglobal.org/xsd/apip/apipv1p0/qtiitem/imsqti_v2p1\"><p class=\"standalone_statement style:1\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"Equation 1: 7 x minus 5 y, equals 4. Equation 2: 4 x minus 8 y, equals 9.\" class=\"math-img\" role=\"math\" src=\"assets/e7ba3908ed81691ec34563accb4627f4b6c780d125131ae4b689e6896332a725.png\"/></span></span></p></div>\n",
+    "stem_html": "<p class=\"stem_paragraph\">If <span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"the ordered pair x comma y \" class=\"math-img\" role=\"math\" src=\"assets/338db7e3a31d3afebe84d6ca556e60cbe33b3baf49002acc912917c4ff25d31e.png\"/></span></span> is the solution to the system of equations above, what is the value of <span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"3 x plus 3 y\" class=\"math-img\" role=\"math\" src=\"assets/cbae6c5db20126f0c8874e324aed0223e15db040c8f3eb0d058e26369fd3159d.png\"/></span> </span>?</p>\n",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p><span class=\"choice_cell align:right\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"negative 13\" class=\"math-img\" role=\"math\" src=\"assets/7b91f231e344281646dd4b239f6905feb88d2bc746ff8d42a2fdb8dda223630c.png\"/></span></span></span></p>\n"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p><span class=\"choice_cell align:right\"><span class=\"math_expression\"><span class=\"math-container\"><img align=\"middle\" alt=\"negative 5\" class=\"math-img\" role=\"math\" src=\"assets/143ecd6752fff253d223e7404295e24d105d344680b21ec83f900c5115d98d48.png\"/></span></span></span></p>\n"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>5</p>\n"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>13</p>\n"
+      }
+    ],
+    "rationale_html": "<p>Choice B is correct. Subtracting the second equation, <span class=\"math-container\"><img align=\"middle\" alt=\"4 x minus 8 y, equals 9\" class=\"math-img\" role=\"math\" src=\"assets/8355537a9c4613586326ed97ed3e4d7692cdd6492c6b07a40ed2fa869a24fd9c.png\"/></span>, from the first equation, <span class=\"math-container\"><img align=\"middle\" alt=\"7 x minus 5 y, equals 4\" class=\"math-img\" role=\"math\" src=\"assets/02479ec92290a75a1421e1510f8257dc86db8074e35d793ecd7b9ba1503274bc.png\"/></span>, results in <span class=\"math-container\"><img align=\"middle\" alt=\"open parenthesis, 7 x minus 5 y, close parenthesis, minus, open parenthesis, 4 x minus 8 y, close parenthesis, equals, 4 minus 9\" class=\"math-img\" role=\"math\" src=\"assets/c87c8a4e92c90e4f6765977adba74b10db41543a40f0ad76bd346885579bb9a0.png\"/></span>, or <span class=\"math-container\"><img align=\"middle\" alt=\"7 x minus 5 y, minus 4 x, plus 8 y, equals 5\" class=\"math-img\" role=\"math\" src=\"assets/5c1f577353669e3cb36a86d7b9e16b972873d633275d9701899c2198262a2351.png\"/></span>. Combining like terms on the left-hand side of this equation yields <span class=\"math-container\"><img align=\"middle\" alt=\"3 x plus 3 y, equals negative 5\" class=\"math-img\" role=\"math\" src=\"assets/a57f97b055ea573db5cd4917ad6cd7c1c570ec8826664d6bf24d65f19f4c4fa6.png\"/></span>.<p>Choice A is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" alt=\"4 minus 9 \" class=\"math-img\" role=\"math\" src=\"assets/cfca65a62acea3390490ea6ee2ddaf2095779b6fff80261b2c4a8426bb876f63.png\"/></span> as <span class=\"math-container\"><img align=\"middle\" alt=\"negative 13\" class=\"math-img\" role=\"math\" src=\"assets/7b91f231e344281646dd4b239f6905feb88d2bc746ff8d42a2fdb8dda223630c.png\"/></span>. Choice C is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" alt=\"4 minus 9 \" class=\"math-img\" role=\"math\" src=\"assets/cfca65a62acea3390490ea6ee2ddaf2095779b6fff80261b2c4a8426bb876f63.png\"/></span> as 5. Choice D is incorrect and may result from adding 9 to 4 instead of subtracting 9 from 4.</p><p> </p></p>\n",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "Multiple Choice"
+  },
+  "assets": [
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAh0lEQVRIS+2S3QnAIAyEM14GyjjZxVXc5BoRaxsQiz/QBz8IEYQzuZNGAQLEWjq+SkLq4yAqmMTkMSfkQRAQK+Jq4SAL1vbA5lQmsIjZUf1ljXMP3cE9rMieO/Fmwq5s89SbRGW73xUoMWzonwkXP70101aUX/EUydP2c+hSxb+Hezgc9kJ0AUBhmF6oJ3NFAAAAAElFTkSuQmCC",
+      "local_path": "assets/143ecd6752fff253d223e7404295e24d105d344680b21ec83f900c5115d98d48.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 258,
+      "sha256": "143ecd6752fff253d223e7404295e24d105d344680b21ec83f900c5115d98d48"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFUAAAAsCAYAAAAU2PRTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAWNPAnzwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAC00lEQVRoQ+2Zi3HDIAyGM54HYhzvklWyCQVkgSwj/BDQtKfvjotLHdCvl8/kxfFv5+NHfSx+/fh4PRzv394d9g/DvafsL+E/q1/CRzBDZ0cWOFEQGO/CznOCeJW3g+CqnQoLzRWYKmZZfSiMr3EqrWKVU6V0T45mosH5fVpEWuukMj7rcrDBh7/W5fy7d8F13dqh/GvOi2BLwMWTwE4ORQGLc0lAnIpjCYunGzYgc/YVBHNHO8QezYbkrBxAbU/FLOVikOzwk/vukh1AglmzBeaKA8dlaUkgqXIvA9kn91LcIF5KQrQZQuH28GqpZW4PaCtSOfVq1KGPznmI8dLObSJOkOt0M+NpcA/VoHMqGNEqacicaEyfXnpGrV/GoCanDsrSorE2burmEeKACBBEy6MHUjbU2lGac2szS3uiy9RG5HMpbY6sZZCG3HrI/hhELgbnp7UgjVNrWREpvYkIHvDULY4toyYERc7I0ojKqX8FKfjGQ7Bq/nXWzKK0oHllbxiGYRiGYRj/nt9814Wz2va7/yz2R4DKwyMUNlsQP/yWTqlmALYUR6psKcdqc8VI7/S9z22vIJ2Cpcyt/CDaBI/epJ9kk0C2KI/oU6SWw51aE9b7GBIS66hJmm+SDRYE8myCnqN3KAIBapc/zO2P/UQnbPbGy9Y46OzlVOqw1oMqZ6tQIlrOHg5gW5kfclgu6L+dRLTMWk7F/8VLSciTDCmn/iRTK4Hj1VLL3B4cqibrvuhU+AKJfsOpEb5hD6Q9ITuIuM350dH0Ot3MeFr+COjEEWxgfmqyLzk+9ouUe2+UwQXu9LEoNjl1UJZKqPaTsgYWBUG0XfSgvedeSArswJ+oMcP52irNNYG5lLZFQWzfbOVtBe3g4jC4I7P0YItWL3dq6U1kkwFP3QiIKaOWiZKze7O3ZVwAvwL+8DKUYNXQ1mQ8pLSg8WVvGIZhGIZxxuv1Ayfvn2SzuDYwAAAAAElFTkSuQmCC",
+      "local_path": "assets/e7ba3908ed81691ec34563accb4627f4b6c780d125131ae4b689e6896332a725.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 846,
+      "sha256": "e7ba3908ed81691ec34563accb4627f4b6c780d125131ae4b689e6896332a725"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAaCAYAAADWm14/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAANvpXuIwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABOUlEQVRIS+2T25EEIQhFDc+ADMdcTMVMGAFxEB/tVK1V+9Hnq8UWLxd0GsgRvPMQM0AN/RkAGaJ3ENIiN0CCcOlyYXtHCg582anLa0AK4HwsfigRbH0o+u5VL0xbkaMHVyJ1eR1yQd+H9tvhwJi1imKbOaFCzBmpWF/YOc4/jEl5YL7CKPnDkFJlppUc6891w7ibzOYCKX4eUvuMZ9UjXdE7AZwQbR+TzLCuzRxBjgUg3PezFyIVo1P6u243TAv4R1Gt4b6jgLVACwomAYvqERag9uQQLSqcgOPkwkELEH7ScVk9Qrn1a7EB6aVcymLOXBDhu7YNBes2tMtVAtm3Lkzf/cOL6fqvGWw5gIQVu/UZnpt19bi/ElcPnw8cVatcEffQyRpqNBd/LHILCu7btrb+5eXl5Z/i3Adpmyh1cg/XaQAAAABJRU5ErkJggg==",
+      "local_path": "assets/338db7e3a31d3afebe84d6ca556e60cbe33b3baf49002acc912917c4ff25d31e.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 436,
+      "sha256": "338db7e3a31d3afebe84d6ca556e60cbe33b3baf49002acc912917c4ff25d31e"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADMAAAAWCAYAAABtwKSvAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2UjRGDIAyFGY+BGIddXMVNUiAEaHwipbbXH787Ty/G8EKeGGFxhsItX5b8SvH5rZyigYs4Wog/psXNF5vkFA20erLh5kKVHDJEK3lryIZKOTQNBXlO1de8VIMUMqF6DvHOWR/e1AV5N/u7N9IMAmlYvd1oQHl3pI+USC0K5SBmm4EakvWqFSO7duQCcbfx4mU62RYjFni0mZ4GtmMVfjiViHhYJ5U4eCeI+PjYu46aQxr0xqBJQfZspE+dI2ZtFtEa2kOhfU7JPZAXqwWAR3d4phmkIW5magZNhYPbxVi4Pve5UJpOM/4eI82MaoikmPN4KuUnao68Vjjn5P8gN8Dvx6Yz1MyABkHiu1YvxVISX7J4aaSdkuTn5s6gp6FFDobNVL4RZL2vZMSyH0+1+o/Y6+Li4uJfMOYGSpZe+1r0Na0AAAAASUVORK5CYII=",
+      "local_path": "assets/cbae6c5db20126f0c8874e324aed0223e15db040c8f3eb0d058e26369fd3159d.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 443,
+      "sha256": "cbae6c5db20126f0c8874e324aed0223e15db040c8f3eb0d058e26369fd3159d"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABkElEQVRYR+2V4RGDIAyFHY+BGIddXMVNaEIIxEiwp2j7g++Oq01VXpIXumjiFqKDD7/GmEOvsfoF9yzrFxqYLTihxcWwdbSw8LcF074+wrZp37j6n+hASEstVFcL/4jrTbERSuUbeybxEMxfX4EnzUHFciiRnOdChDrWeISvwYHw0B7PlIB6SHfkKtaRoIvWEs66RxWXjHPMqRkvgowEtBto5u8XjKEG9MeTYvUexEwy68XL3jrk+W3RZEF6fwTFbYaF73J2+JK2Gh/tMsTK/2ASOQa9ovFveGkJvdLhkrx0WqMx2u0t543g4PqSdy4aBUT3OkVD9AtHYO1J3RXic3GxkPI63ay4Op4M5ckLNMg67UdCL2FHoN67j9/l63MEwGRS0R5ymUV3P6vr9BAJluM8gv6ee6GpcT50XXYHdqh+dzfnVgLF6vkhSmas2/TYsw4tnpv3pMsOWs7y1UWrZ4N4yQP/WgiJravlJKuYo9lrea5Br6D/HCYnsOvl0TExqEfE82M5mUwmk8lk8hcsywckUfvgrAewYgAAAABJRU5ErkJggg==",
+      "local_path": "assets/8355537a9c4613586326ed97ed3e4d7692cdd6492c6b07a40ed2fa869a24fd9c.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 523,
+      "sha256": "8355537a9c4613586326ed97ed3e4d7692cdd6492c6b07a40ed2fa869a24fd9c"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABgElEQVRYR+1VgY3DIAxkPAZiHHbJKt3Ej3ENvINN+iX0K3ESaoqScL47Ow6OAM45ZXmID8Dr2wFwQDidn1Y4lpyvAR4RfPpJNGwepYCFhIlcSCevMekqjkDmDUWjG9cWkBPvI6Rg/xvR2i40RdPimIUURZG4c1o4v2uQ7Ef0Jw6Q/kU/fvZV8HtDvNCePXEQ3LL8cC5gkmBM0IeQCeIWLp9enm94gpz/3QG0d+ahzkixNDGKQaOZximTZBlF0MF9r6IU2JjV40J7VaD7UlYDonVeAaVHn2X8ArzUiL7rcAvJR6a9l7wZaEeFKdpV12iOrflIyNYrbYwbzXW+WeCv5p3SbItGh1gtR87jYXNm2Qi9eYWmZdFuSlmtsbdE3VJhCSJJhNv4zoDmZm9c5L0QzZTNhJ00w7kS9adQvQS8gzIamvPZJEmW95eNCEu0nquIOhuagm74alXh6uoR5SJWpAxhivYt0MzdUMCp/2rXV6GOiHVtubGxsbGxsbHxUTj3A62po3YLRnQcAAAAAElFTkSuQmCC",
+      "local_path": "assets/02479ec92290a75a1421e1510f8257dc86db8074e35d793ecd7b9ba1503274bc.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 507,
+      "sha256": "02479ec92290a75a1421e1510f8257dc86db8074e35d793ecd7b9ba1503274bc"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALsAAAAYCAYAAACiGIwqAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAMyZLetQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAADKklEQVR4Xu2XjZGsIAyALc+CLMdetpXthGcI4c8EQYE95+WbcW7X84B8CcFbYsx3N+uymv1rjLv1aoz5mn1dzPYZE4/6einGfMzmEmc+GwQrXPOSi2ti1nBk4/hZRRyXu9WF0ri4CX5TNJ8tddW6hlG+ckY5+u6rj12sVZC0Hr9xX0/4wmsotKegkO2Y+ZkQu3nX/ehb/cSWfFHBzS52nDf4oqbVXPADfOWMcIRjhgJn468pqlzkDHpJ7308l3yRYLhmFjs1o3xOm7fjpvtaxfDXvwGO6KTIG5Dt9HEN2RsFIdKRY0VmxZjvrifUJOoUzAElK/5bK/hirFokX75I9vm+ijmK1voLXzFXju6CG+js8XQfhJQm5ZIE5N3EiuxU6CRl3TYrBW7Ble9cDCbtslzgNadXLZIvX0hC4Y30BeDGCTGih3QdT33519mLi/MDXDm6CxcDkNzHopKFS8cD4TfCxXOteKnRJuPWgvfC+rkuBeB4cpy1SL7iQqZ1cokc5YvADYQFxyZ/sq+YWkd3kMZLGspVUPiw3BFpEvgoHXsUJHwsXTWB5+uJBdrvTOcCuCK9sy7Jly1iF38pkaN8+aKN3bi5kubgxqa/bfH1lGpHN+IHTiebd11R7NKuz8knGUl+XNEaIaHxZ/twRK/kcb5QarSmQiKBEb6kOc/N4Zmvu4XY6ugu6JauI+543nKxY2CcDCIcm/wYveHezSBAmzyhSwGlOFvgxgkOuEt6tq8vzgvwa19Ei6OeJDHS7uZ2WL4bc3AgFGd31DEI/uY5tZ0KsPe2XexSACaPT2wLJV+EtPZf+EqS7ZjpS6J3Z8f1nuM5eaad7r56OFEEDe7fweyz/XYoFVU8PxULn9D02Rz7TPTP7hMkXwSXyNG+AJvY2JdbR77W2b44ehc7cIqfcywFxnVRwCcuHpiK0yWzB6Hgw8XJkZIac1WgLVwVQp7IWb4ATHi42CY22RfHiGIH0viZzVxzNP9lpE1JYLH1P3XU10sZfWyNgrpmqfAgub27lPp6Objj37Gjw6uBfNz6V4VBRam+FEVRFEVRFEVRFEVRFEVRFEX5P1iWf7iNrH7IHXvcAAAAAElFTkSuQmCC",
+      "local_path": "assets/c87c8a4e92c90e4f6765977adba74b10db41543a40f0ad76bd346885579bb9a0.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 933,
+      "sha256": "c87c8a4e92c90e4f6765977adba74b10db41543a40f0ad76bd346885579bb9a0"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAAWCAYAAAD5Cs8YAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACNklEQVRoQ+2WgZHDIAwEXZ4Lohz34lbSCY8gAiwLIgiQ/L92honjcYy4O0Q2exq7bVth7PZ4WLiejrWnNbf53TDnkvkp9nHY3X246ZfPf5qrBp+oAejyJP5ooXHBLONm/oxQFDRwtXFh3qQDbu5PBKjLE7qAFXiR9sO6RrdcJErejUeZhhuy9r7SM94Pd/P5dRnNnpTatV8AeVEI2ZijTSLQ49hvNVj37djHiYvvM8dYHUThqWmfrW+FDoDEkwucOABdvF/AoODgwndjvHhwC8buXu4feBI6wrUjhnvj/ptFYwpG9uogCQ8Qglg/tlp0wHnhsjbu65R5EsHklx6IwXrxXCtxgVlouVrCvSTQ+K6TDC51AaBHB2l4gBDIYBYbiMk6AFJPIqHo8n8d/DFclgrtTToHrYcawO1AoLeGvE3XwjNLhxiCfM2MYVIdZsBmRJpe2lZnQlsx1ghC5tf+4TcJJmVzVcIDtOpADecozXnfRHIdejdSCfZ4xElqZqR2em+lM+AKBdO8aIN3W1obN6419OggCg9njGOlDq9ga6Q7jxJ+FArO2/sIpDsO8PfMMbTrcJRq6tVBFJ7qnGt1aPGELRDBhcf/A1z63iAemdn8aBIv5PXZGXDivaODJDwAPQ6xDhqQ2Tq0eMInyhEFy1+CL36KOIJUbBqc0CUxR0PDs0oHIAQoDW6tK3SQevJrKIX8v6E6NCJt/X8d1aGBdGTMP66+GdVBURRFURRFURRFUZQi2/YDzus0RLXmBqIAAAAASUVORK5CYII=",
+      "local_path": "assets/5c1f577353669e3cb36a86d7b9e16b972873d633275d9701899c2198262a2351.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 689,
+      "sha256": "5c1f577353669e3cb36a86d7b9e16b972873d633275d9701899c2198262a2351"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAAAWCAYAAABNLPtSAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABl0lEQVRoQ+2WC66EIAxFWZ4LYjnsxa24kz4+FipWLCN+XtKTkBmxY24vbR2DzNaA/1jXBG6B8P1RvqDhKgAz2JwDWXYuuaRErQ9NCcJs/eezCX9BwwhgcTCRPHakAAP+AHIAwAJuMjD5bNetn8ETp8+vuVvDk8RCmZxX31EomCxtg1iB1YNSVbarUGI4B6dhcdNOAxf3JtGTXi0xscrI2jguhuNXw1kNccxs2/Vo9BzO0mr16mqRu9La2LFhK6zDLk1JHgvJVb6OAEm79xre0pBGTzH3a9WdD5l0IY7LplcYVCeS95l7yKjK4jTUh8dV/ChGdkgqohOdRyOj/jdxRm+FU2oNuWXDBvkegytGGnYV0T8uLqi0+8mPCVcM5zSEA4+G31jdo9nkkS72htRtgHEh2Z43scRwqYZA3LOuWd1vgWOwmUd+8dBBT8yN16tpaHK6L6tykeECDQjuf7G6cx5MoW7yL4FlYUA2mz4E49cDGEFLA0X01n8RaR7/Bm7MKDchGU/KAMpY++4oURRFURRFURQxxvwBWn4YF4SfmiMAAAAASUVORK5CYII=",
+      "local_path": "assets/a57f97b055ea573db5cd4917ad6cd7c1c570ec8826664d6bf24d65f19f4c4fa6.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 530,
+      "sha256": "a57f97b055ea573db5cd4917ad6cd7c1c570ec8826664d6bf24d65f19f4c4fa6"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAWCAYAAABOm/V6AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAx0lEQVRIS+1TwRHEIAi0PAqiHHqxFTvhUESNRuce3L3cGSaGKGzWJczgRAzywMhcUy5IBLleDWBKh/oRdaMnCa3ZG3PEfQ/7mMOLhCkLwqCmCooyQCy8ep7llUCak+916I+t8r/mGzNnT3xNgjky1sbextzVU6MOJIpxZFden0gY2bw8xXxWjYlyWvPWo5HQRGfkrYTBpk5DCI19n/M7xyCXM9QTXZ0HvJWwK5xHdLTAgl9cx+KJzcQ0/M0Tb9dwcXFxcXFECB/WSjY1bC4DZAAAAABJRU5ErkJggg==",
+      "local_path": "assets/cfca65a62acea3390490ea6ee2ddaf2095779b6fff80261b2c4a8426bb876f63.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 322,
+      "sha256": "cfca65a62acea3390490ea6ee2ddaf2095779b6fff80261b2c4a8426bb876f63"
+    },
+    {
+      "original_url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAWCAYAAAA4oUfxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAvElEQVRIS+2UgQ2EIAxFO14HYhx2YRU2+VcoPT0FgkpicuElDYjYX1oqzSA4AvuI8vhDeidDMYZsq+67BYLLjmviKuwQoIK6d1IA0XNyku0ojujBMjhRLksERHhuZ2mY7RQBriJew8RJIipLz4AkdVRcMzWx7iPi+/Lsy5AxB2nas9OHwpWT2z14Je2Jqam/Kj613Vri1v/HUunJt95/RFPc2oq9zFSo90O6RS/t3wBkala7tIvFYvFvEH0AZOXze0dxJD4AAAAASUVORK5CYII=",
+      "local_path": "assets/7b91f231e344281646dd4b239f6905feb88d2bc746ff8d42a2fdb8dda223630c.png",
+      "source_type": "data_uri",
+      "mime_type": "image/png",
+      "size_bytes": 311,
+      "sha256": "7b91f231e344281646dd4b239f6905feb88d2bc746ff8d42a2fdb8dda223630c"
+    }
+  ],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959624,
+    "pPcc": "SAT#H",
+    "questionId": "52cb8ea4",
+    "skill_cd": "H.D.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Systems of two linear equations in two variables",
+    "createDate": 1691007959624,
+    "program": "SAT",
+    "primary_class_cd_desc": "Algebra",
+    "ibn": "029346-DC",
+    "external_id": null,
+    "primary_class_cd": "H",
+    "uId": "6960b5d1-b11e-4976-b62b-28dc3fe3e76c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "item_id": "029346-DC",
+    "section": "Math",
+    "body": "<div class=\"stimulus_reference \" xmlns=\"http://www.imsglobal.org/xsd/apip/apipv1p0/qtiitem/imsqti_v2p1\"><p class=\"standalone_statement style:1 \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFUAAAAsCAYAAAAU2PRTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAWNPAnzwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAC00lEQVRoQ+2Zi3HDIAyGM54HYhzvklWyCQVkgSwj/BDQtKfvjotLHdCvl8/kxfFv5+NHfSx+/fh4PRzv394d9g/DvafsL+E/q1/CRzBDZ0cWOFEQGO/CznOCeJW3g+CqnQoLzRWYKmZZfSiMr3EqrWKVU6V0T45mosH5fVpEWuukMj7rcrDBh7/W5fy7d8F13dqh/GvOi2BLwMWTwE4ORQGLc0lAnIpjCYunGzYgc/YVBHNHO8QezYbkrBxAbU/FLOVikOzwk/vukh1AglmzBeaKA8dlaUkgqXIvA9kn91LcIF5KQrQZQuH28GqpZW4PaCtSOfVq1KGPznmI8dLObSJOkOt0M+NpcA/VoHMqGNEqacicaEyfXnpGrV/GoCanDsrSorE2burmEeKACBBEy6MHUjbU2lGac2szS3uiy9RG5HMpbY6sZZCG3HrI/hhELgbnp7UgjVNrWREpvYkIHvDULY4toyYERc7I0ojKqX8FKfjGQ7Bq/nXWzKK0oHllbxiGYRiGYRj/nt9814Wz2va7/yz2R4DKwyMUNlsQP/yWTqlmALYUR6psKcdqc8VI7/S9z22vIJ2Cpcyt/CDaBI/epJ9kk0C2KI/oU6SWw51aE9b7GBIS66hJmm+SDRYE8myCnqN3KAIBapc/zO2P/UQnbPbGy9Y46OzlVOqw1oMqZ6tQIlrOHg5gW5kfclgu6L+dRLTMWk7F/8VLSciTDCmn/iRTK4Hj1VLL3B4cqibrvuhU+AKJfsOpEb5hD6Q9ITuIuM350dH0Ot3MeFr+COjEEWxgfmqyLzk+9ouUe2+UwQXu9LEoNjl1UJZKqPaTsgYWBUG0XfSgvedeSArswJ+oMcP52irNNYG5lLZFQWzfbOVtBe3g4jC4I7P0YItWL3dq6U1kkwFP3QiIKaOWiZKze7O3ZVwAvwL+8DKUYNXQ1mQ8pLSg8WVvGIZhGIZxxuv1Ayfvn2SzuDYwAAAAAElFTkSuQmCC\" alt=\"Equation 1: 7 x minus 5 y, equals 4. Equation 2: 4 x minus 8 y, equals 9.\"></span></span></p></div>\n",
+    "prompt": "<p class=\"stem_paragraph \">If <span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAaCAYAAADWm14/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAANvpXuIwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABOUlEQVRIS+2T25EEIQhFDc+ADMdcTMVMGAFxEB/tVK1V+9Hnq8UWLxd0GsgRvPMQM0AN/RkAGaJ3ENIiN0CCcOlyYXtHCg582anLa0AK4HwsfigRbH0o+u5VL0xbkaMHVyJ1eR1yQd+H9tvhwJi1imKbOaFCzBmpWF/YOc4/jEl5YL7CKPnDkFJlppUc6891w7ibzOYCKX4eUvuMZ9UjXdE7AZwQbR+TzLCuzRxBjgUg3PezFyIVo1P6u243TAv4R1Gt4b6jgLVACwomAYvqERag9uQQLSqcgOPkwkELEH7ScVk9Qrn1a7EB6aVcymLOXBDhu7YNBes2tMtVAtm3Lkzf/cOL6fqvGWw5gIQVu/UZnpt19bi/ElcPnw8cVatcEffQyRpqNBd/LHILCu7btrb+5eXl5Z/i3Adpmyh1cg/XaQAAAABJRU5ErkJggg==\" alt=\"the ordered pair x comma y \"></span></span> is the solution to the system of equations above, what is the value of&nbsp;<span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADMAAAAWCAYAAABtwKSvAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2UjRGDIAyFGY+BGIddXMVNUiAEaHwipbbXH787Ty/G8EKeGGFxhsItX5b8SvH5rZyigYs4Wog/psXNF5vkFA20erLh5kKVHDJEK3lryIZKOTQNBXlO1de8VIMUMqF6DvHOWR/e1AV5N/u7N9IMAmlYvd1oQHl3pI+USC0K5SBmm4EakvWqFSO7duQCcbfx4mU62RYjFni0mZ4GtmMVfjiViHhYJ5U4eCeI+PjYu46aQxr0xqBJQfZspE+dI2ZtFtEa2kOhfU7JPZAXqwWAR3d4phmkIW5magZNhYPbxVi4Pve5UJpOM/4eI82MaoikmPN4KuUnao68Vjjn5P8gN8Dvx6Yz1MyABkHiu1YvxVISX7J4aaSdkuTn5s6gp6FFDobNVL4RZL2vZMSyH0+1+o/Y6+Li4uJfMOYGSpZe+1r0Na0AAAAASUVORK5CYII=\" alt=\"3 x plus 3 y\"></span>&nbsp;</span>?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p><span class=\"choice_cell align:right \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAWCAYAAAA4oUfxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAvElEQVRIS+2UgQ2EIAxFO14HYhx2YRU2+VcoPT0FgkpicuElDYjYX1oqzSA4AvuI8vhDeidDMYZsq+67BYLLjmviKuwQoIK6d1IA0XNyku0ojujBMjhRLksERHhuZ2mY7RQBriJew8RJIipLz4AkdVRcMzWx7iPi+/Lsy5AxB2nas9OHwpWT2z14Je2Jqam/Kj613Vri1v/HUunJt95/RFPc2oq9zFSo90O6RS/t3wBkala7tIvFYvFvEH0AZOXze0dxJD4AAAAASUVORK5CYII=\" alt=\"negative 13\"></span></span></span></p>\n"
+        },
+        "b": {
+          "body": "<p><span class=\"choice_cell align:right \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAh0lEQVRIS+2S3QnAIAyEM14GyjjZxVXc5BoRaxsQiz/QBz8IEYQzuZNGAQLEWjq+SkLq4yAqmMTkMSfkQRAQK+Jq4SAL1vbA5lQmsIjZUf1ljXMP3cE9rMieO/Fmwq5s89SbRGW73xUoMWzonwkXP70101aUX/EUydP2c+hSxb+Hezgc9kJ0AUBhmF6oJ3NFAAAAAElFTkSuQmCC\" alt=\"negative 5\"></span></span></span></p>\n"
+        },
+        "c": {
+          "body": "<p>5</p>\n"
+        },
+        "d": {
+          "body": "<p>13</p>\n"
+        }
+      },
+      "correct_choice": "b",
+      "rationale": "<p>Choice B is correct. Subtracting the second equation, <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABkElEQVRYR+2V4RGDIAyFHY+BGIddXMVNaEIIxEiwp2j7g++Oq01VXpIXumjiFqKDD7/GmEOvsfoF9yzrFxqYLTihxcWwdbSw8LcF074+wrZp37j6n+hASEstVFcL/4jrTbERSuUbeybxEMxfX4EnzUHFciiRnOdChDrWeISvwYHw0B7PlIB6SHfkKtaRoIvWEs66RxWXjHPMqRkvgowEtBto5u8XjKEG9MeTYvUexEwy68XL3jrk+W3RZEF6fwTFbYaF73J2+JK2Gh/tMsTK/2ASOQa9ovFveGkJvdLhkrx0WqMx2u0t543g4PqSdy4aBUT3OkVD9AtHYO1J3RXic3GxkPI63ay4Op4M5ckLNMg67UdCL2FHoN67j9/l63MEwGRS0R5ymUV3P6vr9BAJluM8gv6ee6GpcT50XXYHdqh+dzfnVgLF6vkhSmas2/TYsw4tnpv3pMsOWs7y1UWrZ4N4yQP/WgiJravlJKuYo9lrea5Br6D/HCYnsOvl0TExqEfE82M5mUwmk8lk8hcsywckUfvgrAewYgAAAABJRU5ErkJggg==\" alt=\"4 x minus 8 y, equals 9\"></span>, from the first equation, <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABgElEQVRYR+1VgY3DIAxkPAZiHHbJKt3Ej3ENvINN+iX0K3ESaoqScL47Ow6OAM45ZXmID8Dr2wFwQDidn1Y4lpyvAR4RfPpJNGwepYCFhIlcSCevMekqjkDmDUWjG9cWkBPvI6Rg/xvR2i40RdPimIUURZG4c1o4v2uQ7Ef0Jw6Q/kU/fvZV8HtDvNCePXEQ3LL8cC5gkmBM0IeQCeIWLp9enm94gpz/3QG0d+ahzkixNDGKQaOZximTZBlF0MF9r6IU2JjV40J7VaD7UlYDonVeAaVHn2X8ArzUiL7rcAvJR6a9l7wZaEeFKdpV12iOrflIyNYrbYwbzXW+WeCv5p3SbItGh1gtR87jYXNm2Qi9eYWmZdFuSlmtsbdE3VJhCSJJhNv4zoDmZm9c5L0QzZTNhJ00w7kS9adQvQS8gzIamvPZJEmW95eNCEu0nquIOhuagm74alXh6uoR5SJWpAxhivYt0MzdUMCp/2rXV6GOiHVtubGxsbGxsbHxUTj3A62po3YLRnQcAAAAAElFTkSuQmCC\" alt=\"7 x minus 5 y, equals 4\"></span>, results in <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALsAAAAYCAYAAACiGIwqAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAMyZLetQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAADKklEQVR4Xu2XjZGsIAyALc+CLMdetpXthGcI4c8EQYE95+WbcW7X84B8CcFbYsx3N+uymv1rjLv1aoz5mn1dzPYZE4/6einGfMzmEmc+GwQrXPOSi2ti1nBk4/hZRRyXu9WF0ri4CX5TNJ8tddW6hlG+ckY5+u6rj12sVZC0Hr9xX0/4wmsotKegkO2Y+ZkQu3nX/ehb/cSWfFHBzS52nDf4oqbVXPADfOWMcIRjhgJn468pqlzkDHpJ7308l3yRYLhmFjs1o3xOm7fjpvtaxfDXvwGO6KTIG5Dt9HEN2RsFIdKRY0VmxZjvrifUJOoUzAElK/5bK/hirFokX75I9vm+ijmK1voLXzFXju6CG+js8XQfhJQm5ZIE5N3EiuxU6CRl3TYrBW7Ble9cDCbtslzgNadXLZIvX0hC4Y30BeDGCTGih3QdT33519mLi/MDXDm6CxcDkNzHopKFS8cD4TfCxXOteKnRJuPWgvfC+rkuBeB4cpy1SL7iQqZ1cokc5YvADYQFxyZ/sq+YWkd3kMZLGspVUPiw3BFpEvgoHXsUJHwsXTWB5+uJBdrvTOcCuCK9sy7Jly1iF38pkaN8+aKN3bi5kubgxqa/bfH1lGpHN+IHTiebd11R7NKuz8knGUl+XNEaIaHxZ/twRK/kcb5QarSmQiKBEb6kOc/N4Zmvu4XY6ugu6JauI+543nKxY2CcDCIcm/wYveHezSBAmzyhSwGlOFvgxgkOuEt6tq8vzgvwa19Ei6OeJDHS7uZ2WL4bc3AgFGd31DEI/uY5tZ0KsPe2XexSACaPT2wLJV+EtPZf+EqS7ZjpS6J3Z8f1nuM5eaad7r56OFEEDe7fweyz/XYoFVU8PxULn9D02Rz7TPTP7hMkXwSXyNG+AJvY2JdbR77W2b44ehc7cIqfcywFxnVRwCcuHpiK0yWzB6Hgw8XJkZIac1WgLVwVQp7IWb4ATHi42CY22RfHiGIH0viZzVxzNP9lpE1JYLH1P3XU10sZfWyNgrpmqfAgub27lPp6Objj37Gjw6uBfNz6V4VBRam+FEVRFEVRFEVRFEVRFEVRFEX5P1iWf7iNrH7IHXvcAAAAAElFTkSuQmCC\" alt=\"open parenthesis, 7 x minus 5 y, close parenthesis, minus, open parenthesis, 4 x minus 8 y, close parenthesis, equals, 4 minus 9\"></span>, or <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAAWCAYAAAD5Cs8YAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACNklEQVRoQ+2WgZHDIAwEXZ4Lohz34lbSCY8gAiwLIgiQ/L92honjcYy4O0Q2exq7bVth7PZ4WLiejrWnNbf53TDnkvkp9nHY3X246ZfPf5qrBp+oAejyJP5ooXHBLONm/oxQFDRwtXFh3qQDbu5PBKjLE7qAFXiR9sO6RrdcJErejUeZhhuy9r7SM94Pd/P5dRnNnpTatV8AeVEI2ZijTSLQ49hvNVj37djHiYvvM8dYHUThqWmfrW+FDoDEkwucOABdvF/AoODgwndjvHhwC8buXu4feBI6wrUjhnvj/ptFYwpG9uogCQ8Qglg/tlp0wHnhsjbu65R5EsHklx6IwXrxXCtxgVlouVrCvSTQ+K6TDC51AaBHB2l4gBDIYBYbiMk6AFJPIqHo8n8d/DFclgrtTToHrYcawO1AoLeGvE3XwjNLhxiCfM2MYVIdZsBmRJpe2lZnQlsx1ghC5tf+4TcJJmVzVcIDtOpADecozXnfRHIdejdSCfZ4xElqZqR2em+lM+AKBdO8aIN3W1obN6419OggCg9njGOlDq9ga6Q7jxJ+FArO2/sIpDsO8PfMMbTrcJRq6tVBFJ7qnGt1aPGELRDBhcf/A1z63iAemdn8aBIv5PXZGXDivaODJDwAPQ6xDhqQ2Tq0eMInyhEFy1+CL36KOIJUbBqc0CUxR0PDs0oHIAQoDW6tK3SQevJrKIX8v6E6NCJt/X8d1aGBdGTMP66+GdVBURRFURRFURRFUZQi2/YDzus0RLXmBqIAAAAASUVORK5CYII=\" alt=\"7 x minus 5 y, minus 4 x, plus 8 y, equals 5\"></span>. Combining like terms on the left-hand side of this equation yields <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAAAWCAYAAABNLPtSAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABl0lEQVRoQ+2WC66EIAxFWZ4LYjnsxa24kz4+FipWLCN+XtKTkBmxY24vbR2DzNaA/1jXBG6B8P1RvqDhKgAz2JwDWXYuuaRErQ9NCcJs/eezCX9BwwhgcTCRPHakAAP+AHIAwAJuMjD5bNetn8ETp8+vuVvDk8RCmZxX31EomCxtg1iB1YNSVbarUGI4B6dhcdNOAxf3JtGTXi0xscrI2jguhuNXw1kNccxs2/Vo9BzO0mr16mqRu9La2LFhK6zDLk1JHgvJVb6OAEm79xre0pBGTzH3a9WdD5l0IY7LplcYVCeS95l7yKjK4jTUh8dV/ChGdkgqohOdRyOj/jdxRm+FU2oNuWXDBvkegytGGnYV0T8uLqi0+8mPCVcM5zSEA4+G31jdo9nkkS72htRtgHEh2Z43scRwqYZA3LOuWd1vgWOwmUd+8dBBT8yN16tpaHK6L6tykeECDQjuf7G6cx5MoW7yL4FlYUA2mz4E49cDGEFLA0X01n8RaR7/Bm7MKDchGU/KAMpY++4oURRFURRFURQxxvwBWn4YF4SfmiMAAAAASUVORK5CYII=\" alt=\"3 x plus 3 y, equals negative 5\"></span>.<p>Choice A is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAWCAYAAABOm/V6AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAx0lEQVRIS+1TwRHEIAi0PAqiHHqxFTvhUESNRuce3L3cGSaGKGzWJczgRAzywMhcUy5IBLleDWBKh/oRdaMnCa3ZG3PEfQ/7mMOLhCkLwqCmCooyQCy8ep7llUCak+916I+t8r/mGzNnT3xNgjky1sbextzVU6MOJIpxZFden0gY2bw8xXxWjYlyWvPWo5HQRGfkrYTBpk5DCI19n/M7xyCXM9QTXZ0HvJWwK5xHdLTAgl9cx+KJzcQ0/M0Tb9dwcXFxcXFECB/WSjY1bC4DZAAAAABJRU5ErkJggg==\" alt=\"4 minus 9 \"></span> as <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAWCAYAAAA4oUfxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAvElEQVRIS+2UgQ2EIAxFO14HYhx2YRU2+VcoPT0FgkpicuElDYjYX1oqzSA4AvuI8vhDeidDMYZsq+67BYLLjmviKuwQoIK6d1IA0XNyku0ojujBMjhRLksERHhuZ2mY7RQBriJew8RJIipLz4AkdVRcMzWx7iPi+/Lsy5AxB2nas9OHwpWT2z14Je2Jqam/Kj613Vri1v/HUunJt95/RFPc2oq9zFSo90O6RS/t3wBkala7tIvFYvFvEH0AZOXze0dxJD4AAAAASUVORK5CYII=\" alt=\"negative 13\"></span>. Choice C is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAWCAYAAABOm/V6AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAx0lEQVRIS+1TwRHEIAi0PAqiHHqxFTvhUESNRuce3L3cGSaGKGzWJczgRAzywMhcUy5IBLleDWBKh/oRdaMnCa3ZG3PEfQ/7mMOLhCkLwqCmCooyQCy8ep7llUCak+916I+t8r/mGzNnT3xNgjky1sbextzVU6MOJIpxZFden0gY2bw8xXxWjYlyWvPWo5HQRGfkrYTBpk5DCI19n/M7xyCXM9QTXZ0HvJWwK5xHdLTAgl9cx+KJzcQ0/M0Tb9dwcXFxcXFECB/WSjY1bC4DZAAAAABJRU5ErkJggg==\" alt=\"4 minus 9 \"></span> as 5. Choice D is incorrect and may result from adding 9 to 4 instead of subtracting 9 from 4.</p><p>&nbsp;</p></p>\n"
+    }
+  },
+  "raw_payload": {
+    "item_id": "029346-DC",
+    "section": "Math",
+    "body": "<div class=\"stimulus_reference \" xmlns=\"http://www.imsglobal.org/xsd/apip/apipv1p0/qtiitem/imsqti_v2p1\"><p class=\"standalone_statement style:1 \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFUAAAAsCAYAAAAU2PRTAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAWNPAnzwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAC00lEQVRoQ+2Zi3HDIAyGM54HYhzvklWyCQVkgSwj/BDQtKfvjotLHdCvl8/kxfFv5+NHfSx+/fh4PRzv394d9g/DvafsL+E/q1/CRzBDZ0cWOFEQGO/CznOCeJW3g+CqnQoLzRWYKmZZfSiMr3EqrWKVU6V0T45mosH5fVpEWuukMj7rcrDBh7/W5fy7d8F13dqh/GvOi2BLwMWTwE4ORQGLc0lAnIpjCYunGzYgc/YVBHNHO8QezYbkrBxAbU/FLOVikOzwk/vukh1AglmzBeaKA8dlaUkgqXIvA9kn91LcIF5KQrQZQuH28GqpZW4PaCtSOfVq1KGPznmI8dLObSJOkOt0M+NpcA/VoHMqGNEqacicaEyfXnpGrV/GoCanDsrSorE2burmEeKACBBEy6MHUjbU2lGac2szS3uiy9RG5HMpbY6sZZCG3HrI/hhELgbnp7UgjVNrWREpvYkIHvDULY4toyYERc7I0ojKqX8FKfjGQ7Bq/nXWzKK0oHllbxiGYRiGYRj/nt9814Wz2va7/yz2R4DKwyMUNlsQP/yWTqlmALYUR6psKcdqc8VI7/S9z22vIJ2Cpcyt/CDaBI/epJ9kk0C2KI/oU6SWw51aE9b7GBIS66hJmm+SDRYE8myCnqN3KAIBapc/zO2P/UQnbPbGy9Y46OzlVOqw1oMqZ6tQIlrOHg5gW5kfclgu6L+dRLTMWk7F/8VLSciTDCmn/iRTK4Hj1VLL3B4cqibrvuhU+AKJfsOpEb5hD6Q9ITuIuM350dH0Ot3MeFr+COjEEWxgfmqyLzk+9ouUe2+UwQXu9LEoNjl1UJZKqPaTsgYWBUG0XfSgvedeSArswJ+oMcP52irNNYG5lLZFQWzfbOVtBe3g4jC4I7P0YItWL3dq6U1kkwFP3QiIKaOWiZKze7O3ZVwAvwL+8DKUYNXQ1mQ8pLSg8WVvGIZhGIZxxuv1Ayfvn2SzuDYwAAAAAElFTkSuQmCC\" alt=\"Equation 1: 7 x minus 5 y, equals 4. Equation 2: 4 x minus 8 y, equals 9.\"></span></span></p></div>\n",
+    "prompt": "<p class=\"stem_paragraph \">If <span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAaCAYAAADWm14/AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAANvpXuIwAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABOUlEQVRIS+2T25EEIQhFDc+ADMdcTMVMGAFxEB/tVK1V+9Hnq8UWLxd0GsgRvPMQM0AN/RkAGaJ3ENIiN0CCcOlyYXtHCg582anLa0AK4HwsfigRbH0o+u5VL0xbkaMHVyJ1eR1yQd+H9tvhwJi1imKbOaFCzBmpWF/YOc4/jEl5YL7CKPnDkFJlppUc6891w7ibzOYCKX4eUvuMZ9UjXdE7AZwQbR+TzLCuzRxBjgUg3PezFyIVo1P6u243TAv4R1Gt4b6jgLVACwomAYvqERag9uQQLSqcgOPkwkELEH7ScVk9Qrn1a7EB6aVcymLOXBDhu7YNBes2tMtVAtm3Lkzf/cOL6fqvGWw5gIQVu/UZnpt19bi/ElcPnw8cVatcEffQyRpqNBd/LHILCu7btrb+5eXl5Z/i3Adpmyh1cg/XaQAAAABJRU5ErkJggg==\" alt=\"the ordered pair x comma y \"></span></span> is the solution to the system of equations above, what is the value of&nbsp;<span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADMAAAAWCAYAAABtwKSvAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABQElEQVRYR+2UjRGDIAyFGY+BGIddXMVNUiAEaHwipbbXH787Ty/G8EKeGGFxhsItX5b8SvH5rZyigYs4Wog/psXNF5vkFA20erLh5kKVHDJEK3lryIZKOTQNBXlO1de8VIMUMqF6DvHOWR/e1AV5N/u7N9IMAmlYvd1oQHl3pI+USC0K5SBmm4EakvWqFSO7duQCcbfx4mU62RYjFni0mZ4GtmMVfjiViHhYJ5U4eCeI+PjYu46aQxr0xqBJQfZspE+dI2ZtFtEa2kOhfU7JPZAXqwWAR3d4phmkIW5magZNhYPbxVi4Pve5UJpOM/4eI82MaoikmPN4KuUnao68Vjjn5P8gN8Dvx6Yz1MyABkHiu1YvxVISX7J4aaSdkuTn5s6gp6FFDobNVL4RZL2vZMSyH0+1+o/Y6+Li4uJfMOYGSpZe+1r0Na0AAAAASUVORK5CYII=\" alt=\"3 x plus 3 y\"></span>&nbsp;</span>?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p><span class=\"choice_cell align:right \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAWCAYAAAA4oUfxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAvElEQVRIS+2UgQ2EIAxFO14HYhx2YRU2+VcoPT0FgkpicuElDYjYX1oqzSA4AvuI8vhDeidDMYZsq+67BYLLjmviKuwQoIK6d1IA0XNyku0ojujBMjhRLksERHhuZ2mY7RQBriJew8RJIipLz4AkdVRcMzWx7iPi+/Lsy5AxB2nas9OHwpWT2z14Je2Jqam/Kj613Vri1v/HUunJt95/RFPc2oq9zFSo90O6RS/t3wBkala7tIvFYvFvEH0AZOXze0dxJD4AAAAASUVORK5CYII=\" alt=\"negative 13\"></span></span></span></p>\n"
+        },
+        "b": {
+          "body": "<p><span class=\"choice_cell align:right \"><span class=\"math_expression \"><span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAh0lEQVRIS+2S3QnAIAyEM14GyjjZxVXc5BoRaxsQiz/QBz8IEYQzuZNGAQLEWjq+SkLq4yAqmMTkMSfkQRAQK+Jq4SAL1vbA5lQmsIjZUf1ljXMP3cE9rMieO/Fmwq5s89SbRGW73xUoMWzonwkXP70101aUX/EUydP2c+hSxb+Hezgc9kJ0AUBhmF6oJ3NFAAAAAElFTkSuQmCC\" alt=\"negative 5\"></span></span></span></p>\n"
+        },
+        "c": {
+          "body": "<p>5</p>\n"
+        },
+        "d": {
+          "body": "<p>13</p>\n"
+        }
+      },
+      "correct_choice": "b",
+      "rationale": "<p>Choice B is correct. Subtracting the second equation, <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABkElEQVRYR+2V4RGDIAyFHY+BGIddXMVNaEIIxEiwp2j7g++Oq01VXpIXumjiFqKDD7/GmEOvsfoF9yzrFxqYLTihxcWwdbSw8LcF074+wrZp37j6n+hASEstVFcL/4jrTbERSuUbeybxEMxfX4EnzUHFciiRnOdChDrWeISvwYHw0B7PlIB6SHfkKtaRoIvWEs66RxWXjHPMqRkvgowEtBto5u8XjKEG9MeTYvUexEwy68XL3jrk+W3RZEF6fwTFbYaF73J2+JK2Gh/tMsTK/2ASOQa9ovFveGkJvdLhkrx0WqMx2u0t543g4PqSdy4aBUT3OkVD9AtHYO1J3RXic3GxkPI63ay4Op4M5ckLNMg67UdCL2FHoN67j9/l63MEwGRS0R5ymUV3P6vr9BAJluM8gv6ee6GpcT50XXYHdqh+dzfnVgLF6vkhSmas2/TYsw4tnpv3pMsOWs7y1UWrZ4N4yQP/WgiJravlJKuYo9lrea5Br6D/HCYnsOvl0TExqEfE82M5mUwmk8lk8hcsywckUfvgrAewYgAAAABJRU5ErkJggg==\" alt=\"4 x minus 8 y, equals 9\"></span>, from the first equation, <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAAWCAYAAACFQBGEAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABgElEQVRYR+1VgY3DIAxkPAZiHHbJKt3Ej3ENvINN+iX0K3ESaoqScL47Ow6OAM45ZXmID8Dr2wFwQDidn1Y4lpyvAR4RfPpJNGwepYCFhIlcSCevMekqjkDmDUWjG9cWkBPvI6Rg/xvR2i40RdPimIUURZG4c1o4v2uQ7Ef0Jw6Q/kU/fvZV8HtDvNCePXEQ3LL8cC5gkmBM0IeQCeIWLp9enm94gpz/3QG0d+ahzkixNDGKQaOZximTZBlF0MF9r6IU2JjV40J7VaD7UlYDonVeAaVHn2X8ArzUiL7rcAvJR6a9l7wZaEeFKdpV12iOrflIyNYrbYwbzXW+WeCv5p3SbItGh1gtR87jYXNm2Qi9eYWmZdFuSlmtsbdE3VJhCSJJhNv4zoDmZm9c5L0QzZTNhJ00w7kS9adQvQS8gzIamvPZJEmW95eNCEu0nquIOhuagm74alXh6uoR5SJWpAxhivYt0MzdUMCp/2rXV6GOiHVtubGxsbGxsbHxUTj3A62po3YLRnQcAAAAAElFTkSuQmCC\" alt=\"7 x minus 5 y, equals 4\"></span>, results in <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALsAAAAYCAYAAACiGIwqAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAAMyZLetQAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAADKklEQVR4Xu2XjZGsIAyALc+CLMdetpXthGcI4c8EQYE95+WbcW7X84B8CcFbYsx3N+uymv1rjLv1aoz5mn1dzPYZE4/6einGfMzmEmc+GwQrXPOSi2ti1nBk4/hZRRyXu9WF0ri4CX5TNJ8tddW6hlG+ckY5+u6rj12sVZC0Hr9xX0/4wmsotKegkO2Y+ZkQu3nX/ehb/cSWfFHBzS52nDf4oqbVXPADfOWMcIRjhgJn468pqlzkDHpJ7308l3yRYLhmFjs1o3xOm7fjpvtaxfDXvwGO6KTIG5Dt9HEN2RsFIdKRY0VmxZjvrifUJOoUzAElK/5bK/hirFokX75I9vm+ijmK1voLXzFXju6CG+js8XQfhJQm5ZIE5N3EiuxU6CRl3TYrBW7Ble9cDCbtslzgNadXLZIvX0hC4Y30BeDGCTGih3QdT33519mLi/MDXDm6CxcDkNzHopKFS8cD4TfCxXOteKnRJuPWgvfC+rkuBeB4cpy1SL7iQqZ1cokc5YvADYQFxyZ/sq+YWkd3kMZLGspVUPiw3BFpEvgoHXsUJHwsXTWB5+uJBdrvTOcCuCK9sy7Jly1iF38pkaN8+aKN3bi5kubgxqa/bfH1lGpHN+IHTiebd11R7NKuz8knGUl+XNEaIaHxZ/twRK/kcb5QarSmQiKBEb6kOc/N4Zmvu4XY6ugu6JauI+543nKxY2CcDCIcm/wYveHezSBAmzyhSwGlOFvgxgkOuEt6tq8vzgvwa19Ei6OeJDHS7uZ2WL4bc3AgFGd31DEI/uY5tZ0KsPe2XexSACaPT2wLJV+EtPZf+EqS7ZjpS6J3Z8f1nuM5eaad7r56OFEEDe7fweyz/XYoFVU8PxULn9D02Rz7TPTP7hMkXwSXyNG+AJvY2JdbR77W2b44ehc7cIqfcywFxnVRwCcuHpiK0yWzB6Hgw8XJkZIac1WgLVwVQp7IWb4ATHi42CY22RfHiGIH0viZzVxzNP9lpE1JYLH1P3XU10sZfWyNgrpmqfAgub27lPp6Objj37Gjw6uBfNz6V4VBRam+FEVRFEVRFEVRFEVRFEVRFEX5P1iWf7iNrH7IHXvcAAAAAElFTkSuQmCC\" alt=\"open parenthesis, 7 x minus 5 y, close parenthesis, minus, open parenthesis, 4 x minus 8 y, close parenthesis, equals, 4 minus 9\"></span>, or <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAI8AAAAWCAYAAAD5Cs8YAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAACNklEQVRoQ+2WgZHDIAwEXZ4Lohz34lbSCY8gAiwLIgiQ/L92honjcYy4O0Q2exq7bVth7PZ4WLiejrWnNbf53TDnkvkp9nHY3X246ZfPf5qrBp+oAejyJP5ooXHBLONm/oxQFDRwtXFh3qQDbu5PBKjLE7qAFXiR9sO6RrdcJErejUeZhhuy9r7SM94Pd/P5dRnNnpTatV8AeVEI2ZijTSLQ49hvNVj37djHiYvvM8dYHUThqWmfrW+FDoDEkwucOABdvF/AoODgwndjvHhwC8buXu4feBI6wrUjhnvj/ptFYwpG9uogCQ8Qglg/tlp0wHnhsjbu65R5EsHklx6IwXrxXCtxgVlouVrCvSTQ+K6TDC51AaBHB2l4gBDIYBYbiMk6AFJPIqHo8n8d/DFclgrtTToHrYcawO1AoLeGvE3XwjNLhxiCfM2MYVIdZsBmRJpe2lZnQlsx1ghC5tf+4TcJJmVzVcIDtOpADecozXnfRHIdejdSCfZ4xElqZqR2em+lM+AKBdO8aIN3W1obN6419OggCg9njGOlDq9ga6Q7jxJ+FArO2/sIpDsO8PfMMbTrcJRq6tVBFJ7qnGt1aPGELRDBhcf/A1z63iAemdn8aBIv5PXZGXDivaODJDwAPQ6xDhqQ2Tq0eMInyhEFy1+CL36KOIJUbBqc0CUxR0PDs0oHIAQoDW6tK3SQevJrKIX8v6E6NCJt/X8d1aGBdGTMP66+GdVBURRFURRFURRFUZQi2/YDzus0RLXmBqIAAAAASUVORK5CYII=\" alt=\"7 x minus 5 y, minus 4 x, plus 8 y, equals 5\"></span>. Combining like terms on the left-hand side of this equation yields <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAAAWCAYAAABNLPtSAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAABl0lEQVRoQ+2WC66EIAxFWZ4LYjnsxa24kz4+FipWLCN+XtKTkBmxY24vbR2DzNaA/1jXBG6B8P1RvqDhKgAz2JwDWXYuuaRErQ9NCcJs/eezCX9BwwhgcTCRPHakAAP+AHIAwAJuMjD5bNetn8ETp8+vuVvDk8RCmZxX31EomCxtg1iB1YNSVbarUGI4B6dhcdNOAxf3JtGTXi0xscrI2jguhuNXw1kNccxs2/Vo9BzO0mr16mqRu9La2LFhK6zDLk1JHgvJVb6OAEm79xre0pBGTzH3a9WdD5l0IY7LplcYVCeS95l7yKjK4jTUh8dV/ChGdkgqohOdRyOj/jdxRm+FU2oNuWXDBvkegytGGnYV0T8uLqi0+8mPCVcM5zSEA4+G31jdo9nkkS72htRtgHEh2Z43scRwqYZA3LOuWd1vgWOwmUd+8dBBT8yN16tpaHK6L6tykeECDQjuf7G6cx5MoW7yL4FlYUA2mz4E49cDGEFLA0X01n8RaR7/Bm7MKDchGU/KAMpY++4oURRFURRFURQxxvwBWn4YF4SfmiMAAAAASUVORK5CYII=\" alt=\"3 x plus 3 y, equals negative 5\"></span>.<p>Choice A is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAWCAYAAABOm/V6AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAx0lEQVRIS+1TwRHEIAi0PAqiHHqxFTvhUESNRuce3L3cGSaGKGzWJczgRAzywMhcUy5IBLleDWBKh/oRdaMnCa3ZG3PEfQ/7mMOLhCkLwqCmCooyQCy8ep7llUCak+916I+t8r/mGzNnT3xNgjky1sbextzVU6MOJIpxZFden0gY2bw8xXxWjYlyWvPWo5HQRGfkrYTBpk5DCI19n/M7xyCXM9QTXZ0HvJWwK5xHdLTAgl9cx+KJzcQ0/M0Tb9dwcXFxcXFECB/WSjY1bC4DZAAAAABJRU5ErkJggg==\" alt=\"4 minus 9 \"></span> as <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB8AAAAWCAYAAAA4oUfxAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAvElEQVRIS+2UgQ2EIAxFO14HYhx2YRU2+VcoPT0FgkpicuElDYjYX1oqzSA4AvuI8vhDeidDMYZsq+67BYLLjmviKuwQoIK6d1IA0XNyku0ojujBMjhRLksERHhuZ2mY7RQBriJew8RJIipLz4AkdVRcMzWx7iPi+/Lsy5AxB2nas9OHwpWT2z14Je2Jqam/Kj613Vri1v/HUunJt95/RFPc2oq9zFSo90O6RS/t3wBkala7tIvFYvFvEH0AZOXze0dxJD4AAAAASUVORK5CYII=\" alt=\"negative 13\"></span>. Choice C is incorrect and may result from miscalculating <span class=\"math-container\"><img align=\"middle\" role=\"math\" class=\"math-img\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACEAAAAWCAYAAABOm/V6AAAACXBIWXMAAA7EAAAOxAGVKw4bAAAABGJhU0UAAAALV/ZLFgAAAAFzUkdCAK7OHOkAAAAEZ0FNQQAAsY8L/GEFAAAAx0lEQVRIS+1TwRHEIAi0PAqiHHqxFTvhUESNRuce3L3cGSaGKGzWJczgRAzywMhcUy5IBLleDWBKh/oRdaMnCa3ZG3PEfQ/7mMOLhCkLwqCmCooyQCy8ep7llUCak+916I+t8r/mGzNnT3xNgjky1sbextzVU6MOJIpxZFden0gY2bw8xXxWjYlyWvPWo5HQRGfkrYTBpk5DCI19n/M7xyCXM9QTXZ0HvJWwK5xHdLTAgl9cx+KJzcQ0/M0Tb9dwcXFxcXFECB/WSjY1bC4DZAAAAABJRU5ErkJggg==\" alt=\"4 minus 9 \"></span> as 5. Choice D is incorrect and may result from adding 9 to 4 instead of subtracting 9 from 4.</p><p>&nbsp;</p></p>\n"
+    }
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:07.612302+00:00",
+    "modified_time": "2026-09-13T17:09:07.612302+00:00"
+  }
+}

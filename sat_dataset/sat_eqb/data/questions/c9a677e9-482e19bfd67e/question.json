@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "c9a677e9",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "ba35307b-0cc3-40fa-9bca-404dfe179803",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601264,
+    "update_date": 1785434601264,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=c9a677e9&external_id=ba35307b-0cc3-40fa-9bca-404dfe179803&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In his <span data-ssml-say-as=\"date\">2011</span> book, historian Sebouh David Aslanian quantifies the reading patterns of early modern Armenian merchants from New Julfa. Aslanian’s macroanalysis <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> nearly 1,000 book titles published between <span data-ssml-say-as=\"date\">1512</span> and <span data-ssml-say-as=\"date\">1800</span> shows not only the steady popularity of religious texts but also a broadening interest in secular books, especially those on history and geography.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>examined</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>examines</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>had examined</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>examining</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence’s subject is “Aslanian’s macroanalysis,” and its finite main verb is “shows.” This choice correctly uses the nonfinite present participle “examining” to form an integrated participial phrase (“examining...1800”) that describes the macroanalysis, indicating what it examined.</p><p>Choice A is incorrect because using the finite verb “examined” creates an ungrammatical sentence. The sentence already has the finite main verb “shows,” so “examined” can’t also function as a second main verb here without additional punctuation or conjunctions. Choice B is incorrect because using the finite verb “examines” creates an ungrammatical sentence. The sentence already has the finite main verb “shows,” so “examines” can’t also function as a second main verb here without additional punctuation or conjunctions. Choice C is incorrect because using the finite verb “had examined” creates an ungrammatical sentence. The sentence already has the finite main verb “shows,” so “had examined” can’t also function as a second main verb here without additional punctuation or conjunctions.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601264,
+    "pPcc": "SAT#SEC",
+    "questionId": "c9a677e9",
+    "skill_cd": "FSS",
+    "child_name": "OSP-019-SEC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1785434601264,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "ba35307b-0cc3-40fa-9bca-404dfe179803",
+    "primary_class_cd": "SEC",
+    "uId": "cf4a462b-01da-468a-9b1b-f30cc53abbbc",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In his <span data-ssml-say-as=\"date\">2011</span> book, historian Sebouh David Aslanian quantifies the reading patterns of early modern Armenian merchants from New Julfa. Aslanian&rsquo;s macroanalysis <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> nearly 1,000 book titles published between <span data-ssml-say-as=\"date\">1512</span> and <span data-ssml-say-as=\"date\">1800</span> shows not only the steady popularity of religious texts but also a broadening interest in secular books, especially those on history and geography.</p>",
+    "keys": [
+      "07f77e49-8f7c-43d8-9c8d-6af4204a7221"
+    ],
+    "answerOptions": [
+      {
+        "id": "f4166006-639d-448e-ae29-d73bd4d67d39",
+        "content": "<p>examined</p>"
+      },
+      {
+        "id": "6f2316b5-5254-4eeb-b23a-b8b2f4006eda",
+        "content": "<p>examines</p>"
+      },
+      {
+        "id": "696570df-a899-4371-8398-d1835a87eb9e",
+        "content": "<p>had examined</p>"
+      },
+      {
+        "id": "07f77e49-8f7c-43d8-9c8d-6af4204a7221",
+        "content": "<p>examining</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence&rsquo;s subject is &ldquo;Aslanian&rsquo;s macroanalysis,&rdquo; and its finite main verb is &ldquo;shows.&rdquo; This choice correctly uses the nonfinite present participle &ldquo;examining&rdquo; to form an integrated participial phrase (&ldquo;examining...1800&rdquo;) that describes the macroanalysis, indicating what it examined.</p><p>Choice A is incorrect because using the finite verb &ldquo;examined&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;examined&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions. Choice B is incorrect because using the finite verb &ldquo;examines&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;examines&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions. Choice C is incorrect because using the finite verb &ldquo;had examined&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;had examined&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions.</p>",
+    "externalid": "ba35307b-0cc3-40fa-9bca-404dfe179803",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In his <span data-ssml-say-as=\"date\">2011</span> book, historian Sebouh David Aslanian quantifies the reading patterns of early modern Armenian merchants from New Julfa. Aslanian&rsquo;s macroanalysis <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> nearly 1,000 book titles published between <span data-ssml-say-as=\"date\">1512</span> and <span data-ssml-say-as=\"date\">1800</span> shows not only the steady popularity of religious texts but also a broadening interest in secular books, especially those on history and geography.</p>",
+    "keys": [
+      "07f77e49-8f7c-43d8-9c8d-6af4204a7221"
+    ],
+    "answerOptions": [
+      {
+        "id": "f4166006-639d-448e-ae29-d73bd4d67d39",
+        "content": "<p>examined</p>"
+      },
+      {
+        "id": "6f2316b5-5254-4eeb-b23a-b8b2f4006eda",
+        "content": "<p>examines</p>"
+      },
+      {
+        "id": "696570df-a899-4371-8398-d1835a87eb9e",
+        "content": "<p>had examined</p>"
+      },
+      {
+        "id": "07f77e49-8f7c-43d8-9c8d-6af4204a7221",
+        "content": "<p>examining</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence&rsquo;s subject is &ldquo;Aslanian&rsquo;s macroanalysis,&rdquo; and its finite main verb is &ldquo;shows.&rdquo; This choice correctly uses the nonfinite present participle &ldquo;examining&rdquo; to form an integrated participial phrase (&ldquo;examining...1800&rdquo;) that describes the macroanalysis, indicating what it examined.</p><p>Choice A is incorrect because using the finite verb &ldquo;examined&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;examined&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions. Choice B is incorrect because using the finite verb &ldquo;examines&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;examines&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions. Choice C is incorrect because using the finite verb &ldquo;had examined&rdquo; creates an ungrammatical sentence. The sentence already has the finite main verb &ldquo;shows,&rdquo; so &ldquo;had examined&rdquo; can&rsquo;t also function as a second main verb here without additional punctuation or conjunctions.</p>",
+    "externalid": "ba35307b-0cc3-40fa-9bca-404dfe179803",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.850254+00:00",
+    "modified_time": "2026-09-13T17:10:07.850254+00:00"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "question_id": "9a1f1941",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear equations in one variable and systems of equations in two variables ",
+    "skill_code": "P.B.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "5f4a4830-04bb-473f-ac93-a66d45672ea3",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603429,
+    "update_date": 1785434603429,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=9a1f1941&external_id=5f4a4830-04bb-473f-ac93-a66d45672ea3&domain=Advanced+Math&domain_code=P&skill_code=P.B.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: center;\"><math alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\"><mrow><mo>|</mo><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>|</mo></mrow><mo>=</mo><mo>-</mo><mn>9</mn></math></p>\n<p style=\"text-align: left;\">How many solutions does the given equation have?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p style=\"text-align: left;\">Infinitely many</p>"
+      }
+    ],
+    "rationale_html": "<p style=\"text-align: left;\">Choice A is correct. It's given that <math alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>|</mo></mrow><mo>=</mo><mo>-</mo><mn>9</mn></math>. By the definition of absolute value, the left-hand side of this equation, <math alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><mo>|</mo><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow><mo>|</mo></mrow></math>, must be nonnegative. Since the right-hand side of this equation, <math alttext=\"negative 9\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>-</mo><mn>9</mn></math>, is negative, it follows that no value of <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> can make this equation true; therefore, the given equation has zero solutions.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603429,
+    "pPcc": "SAT#P",
+    "questionId": "9a1f1941",
+    "skill_cd": "P.B.",
+    "child_name": "P.B.2BP386CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Nonlinear equations in one variable and systems of equations in two variables ",
+    "createDate": 1785434603429,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "5f4a4830-04bb-473f-ac93-a66d45672ea3",
+    "primary_class_cd": "P",
+    "uId": "be191c24-4df7-4c9b-8811-ee37f65e24db",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced><mo>=</mo><mo>-</mo><mn>9</mn></math></p>\n<p style=\"text-align: left;\">How many solutions does the given equation have?</p>",
+    "keys": [
+      "0bb9d82b-08b6-4c40-af7b-926a069b9e88"
+    ],
+    "answerOptions": [
+      {
+        "id": "0bb9d82b-08b6-4c40-af7b-926a069b9e88",
+        "content": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "id": "f806e0a1-94f8-4441-9249-e854bd111a3c",
+        "content": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "id": "0cae2a89-1d86-4aec-a3ca-1e97b518cab7",
+        "content": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "id": "1dda3b39-3536-4ab0-a649-102f863a3099",
+        "content": "<p style=\"text-align: left;\">Infinitely many</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced><mo>=</mo><mo>-</mo><mn>9</mn></math>. By the definition of absolute value, the left-hand side of this equation,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced></math>, must be nonnegative. Since the right-hand side of this equation,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"negative 9\"><mo>-</mo><mn>9</mn></math>, is negative, it follows that no value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> can make this equation true; therefore, the given equation has zero solutions.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "5f4a4830-04bb-473f-ac93-a66d45672ea3",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced><mo>=</mo><mo>-</mo><mn>9</mn></math></p>\n<p style=\"text-align: left;\">How many solutions does the given equation have?</p>",
+    "keys": [
+      "0bb9d82b-08b6-4c40-af7b-926a069b9e88"
+    ],
+    "answerOptions": [
+      {
+        "id": "0bb9d82b-08b6-4c40-af7b-926a069b9e88",
+        "content": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "id": "f806e0a1-94f8-4441-9249-e854bd111a3c",
+        "content": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "id": "0cae2a89-1d86-4aec-a3ca-1e97b518cab7",
+        "content": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "id": "1dda3b39-3536-4ab0-a649-102f863a3099",
+        "content": "<p style=\"text-align: left;\">Infinitely many</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice A is correct. It's given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue equals negative 9\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced><mo>=</mo><mo>-</mo><mn>9</mn></math>. By the definition of absolute value, the left-hand side of this equation,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartAbsoluteValue 4 x minus 3 EndAbsoluteValue\"><mfenced open=\"|\" close=\"|\"><mrow><mn>4</mn><mi>x</mi><mo>-</mo><mn>3</mn></mrow></mfenced></math>, must be nonnegative. Since the right-hand side of this equation,&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"negative 9\"><mo>-</mo><mn>9</mn></math>, is negative, it follows that no value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> can make this equation true; therefore, the given equation has zero solutions.</p>\n<p style=\"text-align: left;\">Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p style=\"text-align: left;\">Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "5f4a4830-04bb-473f-ac93-a66d45672ea3",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:27.830276+00:00",
+    "modified_time": "2026-09-13T17:09:27.830276+00:00"
+  }
+}

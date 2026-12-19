@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "de059199",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Text Structure and Purpose",
+    "skill_code": "TSP",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "7fcf704b-eac5-4e39-ae33-35b67bc2f4d9",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=de059199&external_id=7fcf704b-eac5-4e39-ae33-35b67bc2f4d9&domain=Craft+and+Structure&domain_code=CAS&skill_code=TSP&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Typically, synthetic leather is petroleum based, but materials scientists searching for an ecologically sustainable alternative have used various bacteria that secrete linear chains of glucose, forming a dense mesh of cellulose called a pellicle, which is leatherlike except in color. The standard process for dyeing leather generates substantial wastewater and other undesirable byproducts, so <span aria-label=\"Referenced Content\" role=\"region\" style=\"text-decoration: underline;\">adopting such a regimen would run counter to the ecological promise of the pellicle approach.</span> To address this, Kenneth T. Walker and colleagues worked to modify <em>Komagataeibacter rhaeticus</em> bacteria to produce a pellicle with embedded pigmentation cells, thereby allowing the pellicle to “dye” itself from the inside.</p>",
+    "stem_html": "<p>Which choice best describes the function of the underlined portion in the text as a whole?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>To concede that the researchers’ main goal as described in the text will be challenging to achieve due to the standard coloring approach being impractical for use on a pellicle</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>To indicate the characteristic of conventional synthetic leathers that makes those leathers poorly suited to achieve the researchers’ main goal as presented in the text</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>To describe a consideration that led the researchers to employ an alternative approach to coloring a pellicle that allowed them to achieve their main goal as presented in the text</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>To illustrate how the researchers adapted the pellicle approach to overcome a potential impediment to their main goal as presented in the text</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it best describes the function of the underlined portion in the text as a whole. The text establishes that scientists developed a pellicle (a dense cellulose mesh) as an ecologically sustainable alternative to petroleum-based synthetic leather, noting that the pellicle is leatherlike except in color. The text then notes that the standard dyeing process for leather generates wastewater and other byproducts, and the underlined portion states that using such a process would be inconsistent with the ecological promise of the pellicle approach. The sentence that follows the underlined portion describes how Walker and colleagues addressed this problem by modifying bacteria to produce a pellicle with embedded pigmentation. Thus, the underlined portion describes a consideration—the incompatibility of standard dyeing methods with ecological aims—that led the researchers to employ an alternative coloring approach consistent with their goal of ecological sustainability.</p><p>Choice A is incorrect because the text presents the underlined portion not as a concession that the researchers’ main goal, developing an ecologically sustainable alternative to synthetic leather, will be difficult to achieve, but as a reason why adopting a particular method of dyeing would be inconsistent with that goal. Choice B is incorrect because the underlined portion addresses a problem with the standard process for dyeing leather, not a characteristic of conventional synthetic leathers themselves. The issue identified in the underlined portion concerns the environmental impact of the standard method used to dye leather, not the petroleum-based nature of conventional synthetics. Choice D is incorrect because the underlined portion identifies the problem that motivated the researchers’ search for an alternative method of coloring the pellicle, not the method of coloring itself. The method of modifying bacteria to embed pigmentation is described in the sentence that follows the underlined portion.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#CAS",
+    "questionId": "de059199",
+    "skill_cd": "TSP",
+    "child_name": "OSP-129-TSP-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Text Structure and Purpose",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "7fcf704b-eac5-4e39-ae33-35b67bc2f4d9",
+    "primary_class_cd": "CAS",
+    "uId": "c0996059-6927-4b48-b760-361fd0496511",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the function of the underlined portion in the text as a whole?</p>",
+    "stimulus": "<p>Typically, synthetic leather is petroleum based, but materials scientists searching for an ecologically sustainable alternative have used various bacteria that secrete linear chains of glucose, forming a dense mesh of cellulose called a pellicle, which is leatherlike except in color. The standard process for dyeing leather generates substantial wastewater and other undesirable byproducts, so <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">adopting such a regimen would run counter to the ecological promise of the pellicle approach.</span> To address this, Kenneth T. Walker and colleagues worked to modify <em>Komagataeibacter rhaeticus</em> bacteria to produce a pellicle with embedded pigmentation cells, thereby allowing the pellicle to &ldquo;dye&rdquo; itself from the inside.</p>",
+    "keys": [
+      "4b72d435-d44d-4c04-9d6b-47af6c97387f"
+    ],
+    "answerOptions": [
+      {
+        "id": "79df8dd4-ca56-4a12-8536-7544d2b72b3b",
+        "content": "<p>To concede that the researchers&rsquo; main goal as described in the text will be challenging to achieve due to the standard coloring approach being impractical for use on a pellicle</p>"
+      },
+      {
+        "id": "b06bccab-78a0-47b6-9599-4f593a3b16a0",
+        "content": "<p>To indicate the characteristic of conventional synthetic leathers that makes those leathers poorly suited to achieve the researchers&rsquo; main goal as presented in the text</p>"
+      },
+      {
+        "id": "4b72d435-d44d-4c04-9d6b-47af6c97387f",
+        "content": "<p>To describe a consideration that led the researchers to employ an alternative approach to coloring a pellicle that allowed them to achieve their main goal as presented in the text</p>"
+      },
+      {
+        "id": "8d12f8b4-33fd-4e84-af1b-301317e3c62e",
+        "content": "<p>To illustrate how the researchers adapted the pellicle approach to overcome a potential impediment to their main goal as presented in the text</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it best describes the function of the underlined portion in the text as a whole. The text establishes that scientists developed a pellicle (a dense cellulose mesh) as an ecologically sustainable alternative to petroleum-based synthetic leather, noting that the pellicle is leatherlike except in color. The text then notes that the standard dyeing process for leather generates wastewater and other byproducts, and the underlined portion states that using such a process would be inconsistent with the ecological promise of the pellicle approach. The sentence that follows the underlined portion describes how Walker and colleagues addressed this problem by modifying bacteria to produce a pellicle with embedded pigmentation. Thus, the underlined portion describes a consideration&mdash;the incompatibility of standard dyeing methods with ecological aims&mdash;that led the researchers to employ an alternative coloring approach consistent with their goal of ecological sustainability.</p><p>Choice A is incorrect because the text presents the underlined portion not as a concession that the researchers&rsquo; main goal, developing an ecologically sustainable alternative to synthetic leather, will be difficult to achieve, but as a reason why adopting a particular method of dyeing would be inconsistent with that goal. Choice B is incorrect because the underlined portion addresses a problem with the standard process for dyeing leather, not a characteristic of conventional synthetic leathers themselves. The issue identified in the underlined portion concerns the environmental impact of the standard method used to dye leather, not the petroleum-based nature of conventional synthetics. Choice D is incorrect because the underlined portion identifies the problem that motivated the researchers&rsquo; search for an alternative method of coloring the pellicle, not the method of coloring itself. The method of modifying bacteria to embed pigmentation is described in the sentence that follows the underlined portion.</p>",
+    "externalid": "7fcf704b-eac5-4e39-ae33-35b67bc2f4d9",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the function of the underlined portion in the text as a whole?</p>",
+    "stimulus": "<p>Typically, synthetic leather is petroleum based, but materials scientists searching for an ecologically sustainable alternative have used various bacteria that secrete linear chains of glucose, forming a dense mesh of cellulose called a pellicle, which is leatherlike except in color. The standard process for dyeing leather generates substantial wastewater and other undesirable byproducts, so <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">adopting such a regimen would run counter to the ecological promise of the pellicle approach.</span> To address this, Kenneth T. Walker and colleagues worked to modify <em>Komagataeibacter rhaeticus</em> bacteria to produce a pellicle with embedded pigmentation cells, thereby allowing the pellicle to &ldquo;dye&rdquo; itself from the inside.</p>",
+    "keys": [
+      "4b72d435-d44d-4c04-9d6b-47af6c97387f"
+    ],
+    "answerOptions": [
+      {
+        "id": "79df8dd4-ca56-4a12-8536-7544d2b72b3b",
+        "content": "<p>To concede that the researchers&rsquo; main goal as described in the text will be challenging to achieve due to the standard coloring approach being impractical for use on a pellicle</p>"
+      },
+      {
+        "id": "b06bccab-78a0-47b6-9599-4f593a3b16a0",
+        "content": "<p>To indicate the characteristic of conventional synthetic leathers that makes those leathers poorly suited to achieve the researchers&rsquo; main goal as presented in the text</p>"
+      },
+      {
+        "id": "4b72d435-d44d-4c04-9d6b-47af6c97387f",
+        "content": "<p>To describe a consideration that led the researchers to employ an alternative approach to coloring a pellicle that allowed them to achieve their main goal as presented in the text</p>"
+      },
+      {
+        "id": "8d12f8b4-33fd-4e84-af1b-301317e3c62e",
+        "content": "<p>To illustrate how the researchers adapted the pellicle approach to overcome a potential impediment to their main goal as presented in the text</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it best describes the function of the underlined portion in the text as a whole. The text establishes that scientists developed a pellicle (a dense cellulose mesh) as an ecologically sustainable alternative to petroleum-based synthetic leather, noting that the pellicle is leatherlike except in color. The text then notes that the standard dyeing process for leather generates wastewater and other byproducts, and the underlined portion states that using such a process would be inconsistent with the ecological promise of the pellicle approach. The sentence that follows the underlined portion describes how Walker and colleagues addressed this problem by modifying bacteria to produce a pellicle with embedded pigmentation. Thus, the underlined portion describes a consideration&mdash;the incompatibility of standard dyeing methods with ecological aims&mdash;that led the researchers to employ an alternative coloring approach consistent with their goal of ecological sustainability.</p><p>Choice A is incorrect because the text presents the underlined portion not as a concession that the researchers&rsquo; main goal, developing an ecologically sustainable alternative to synthetic leather, will be difficult to achieve, but as a reason why adopting a particular method of dyeing would be inconsistent with that goal. Choice B is incorrect because the underlined portion addresses a problem with the standard process for dyeing leather, not a characteristic of conventional synthetic leathers themselves. The issue identified in the underlined portion concerns the environmental impact of the standard method used to dye leather, not the petroleum-based nature of conventional synthetics. Choice D is incorrect because the underlined portion identifies the problem that motivated the researchers&rsquo; search for an alternative method of coloring the pellicle, not the method of coloring itself. The method of modifying bacteria to embed pigmentation is described in the sentence that follows the underlined portion.</p>",
+    "externalid": "7fcf704b-eac5-4e39-ae33-35b67bc2f4d9",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.328176+00:00",
+    "modified_time": "2026-09-13T17:10:06.328176+00:00"
+  }
+}

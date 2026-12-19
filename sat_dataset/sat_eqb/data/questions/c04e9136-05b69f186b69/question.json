@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "c04e9136",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "cea96fdd-ebbd-442a-8b87-1b4e0568d15c",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959359,
+    "update_date": 1691007959359,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=c04e9136&external_id=cea96fdd-ebbd-442a-8b87-1b4e0568d15c&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The 2022 Nobel Prize in Chemistry was awarded to three pioneers in the field of click chemistry: two-time Nobel laureate Barry Sharpless, who coined the term “click chemistry” in 1998; Carolyn Bertozzi, founder of the Bertozzi Group at <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> and Morten Meldal, a professor at the University of Copenhagen in Denmark. </p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Stanford</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Stanford,</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Stanford:</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Stanford;</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. This choice correctly uses a semicolon to punctuate a complex list (which is made up of items that have commas in them).</p><p>Choice A is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" What comes after the blank is a separate list item, so punctuation is needed after \"Stanford.\" Choice B is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" The items in this list have internal punctuation in the form of commas and must therefore be separated by semicolons to avoid confusion. Choice C is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" Colons aren’t used to separate items in a list.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959359,
+    "external_id": "cea96fdd-ebbd-442a-8b87-1b4e0568d15c",
+    "ibn": null,
+    "pPcc": "SAT#SEC",
+    "primary_class_cd": "SEC",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "program": "SAT",
+    "questionId": "c04e9136",
+    "score_band_range_cd": 7,
+    "skill_cd": "BOU",
+    "skill_desc": "Boundaries",
+    "updateDate": 1691007959359,
+    "uId": "e9e9b196-c46e-4046-ad0b-6043efa83ddb",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "e1f8d681-2422-44e0-b384-915d9a729d7a",
+    "keys": [
+      "b0bef182-5392-4168-b54f-3fdaf58fe755"
+    ],
+    "rationale": "<p>Choice D is the best answer. This choice correctly uses a semicolon to punctuate a complex list (which is made up of items that have commas in them).</p><p>Choice A is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" What comes after the blank is a separate list item, so punctuation is needed after \"Stanford.\" Choice B is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" The items in this list have internal punctuation in the form of commas and must therefore be separated by semicolons to avoid confusion. Choice C is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" Colons aren&rsquo;t used to separate items in a list.</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "cea96fdd-ebbd-442a-8b87-1b4e0568d15c",
+    "stimulus": "<p>The 2022 Nobel Prize in Chemistry was awarded to three pioneers in the field of click chemistry: two-time Nobel laureate Barry Sharpless, who coined the term &ldquo;click chemistry&rdquo; in 1998; Carolyn Bertozzi, founder of the Bertozzi Group at <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> and Morten Meldal, a professor at the University of Copenhagen in Denmark.&nbsp;</p>",
+    "templateclusterid": "60e5b2ab-e289-416e-89b6-c72d8fb273d5",
+    "parenttemplatename": "OSP-KA-BOU-M009",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "cbca0d43-3c10-49b8-bcfd-a816d20173c9",
+        "content": "<p>Stanford</p>"
+      },
+      {
+        "id": "877b8a89-faea-4a13-84ff-704dd022dc26",
+        "content": "<p>Stanford,</p>"
+      },
+      {
+        "id": "a5822f47-733f-4640-905a-f20d7c7a5965",
+        "content": "<p>Stanford:</p>"
+      },
+      {
+        "id": "b0bef182-5392-4168-b54f-3fdaf58fe755",
+        "content": "<p>Stanford;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "e1f8d681-2422-44e0-b384-915d9a729d7a",
+    "keys": [
+      "b0bef182-5392-4168-b54f-3fdaf58fe755"
+    ],
+    "rationale": "<p>Choice D is the best answer. This choice correctly uses a semicolon to punctuate a complex list (which is made up of items that have commas in them).</p><p>Choice A is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" What comes after the blank is a separate list item, so punctuation is needed after \"Stanford.\" Choice B is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" The items in this list have internal punctuation in the form of commas and must therefore be separated by semicolons to avoid confusion. Choice C is incorrect. This is a complex list, indicated by the semicolon between \"1998\" and \"Carolyn Bertozzi.\" Colons aren&rsquo;t used to separate items in a list.</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "cea96fdd-ebbd-442a-8b87-1b4e0568d15c",
+    "stimulus": "<p>The 2022 Nobel Prize in Chemistry was awarded to three pioneers in the field of click chemistry: two-time Nobel laureate Barry Sharpless, who coined the term &ldquo;click chemistry&rdquo; in 1998; Carolyn Bertozzi, founder of the Bertozzi Group at <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> and Morten Meldal, a professor at the University of Copenhagen in Denmark.&nbsp;</p>",
+    "templateclusterid": "60e5b2ab-e289-416e-89b6-c72d8fb273d5",
+    "parenttemplatename": "OSP-KA-BOU-M009",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "cbca0d43-3c10-49b8-bcfd-a816d20173c9",
+        "content": "<p>Stanford</p>"
+      },
+      {
+        "id": "877b8a89-faea-4a13-84ff-704dd022dc26",
+        "content": "<p>Stanford,</p>"
+      },
+      {
+        "id": "a5822f47-733f-4640-905a-f20d7c7a5965",
+        "content": "<p>Stanford:</p>"
+      },
+      {
+        "id": "b0bef182-5392-4168-b54f-3fdaf58fe755",
+        "content": "<p>Stanford;</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.939276+00:00",
+    "modified_time": "2026-09-13T17:10:07.939276+00:00"
+  }
+}

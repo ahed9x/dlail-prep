@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "b2e54b50",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "e53f5690-706d-4cca-b2f6-dbd34999ecbc",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959369,
+    "update_date": 1691007959369,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=b2e54b50&external_id=e53f5690-706d-4cca-b2f6-dbd34999ecbc&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Correlations Between Congestion Ratings and Features of the Crowd in Raters’ Immediate Vicinity</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Crowd feature</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Before obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">After obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Overall</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Density</th><td style=\"text-align: center;\">0.8592</td><td style=\"text-align: center;\">0.7308</td><td style=\"text-align: center;\">0.7447</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Velocity</th><td><span aria-hidden=\"true\">−0.9357</span><span class=\"sr-only\">negative 0.9357</span></td><td><span aria-hidden=\"true\">−0.9518</span><span class=\"sr-only\">negative 0.9518</span></td><td><span aria-hidden=\"true\">−0.8587</span><span class=\"sr-only\">negative 0.8587</span></td></tr></tbody></table></figure></p>\n<p>Researcher Xiaolu Jia and colleagues monitored individuals’ velocity and the surrounding crowd density as a group of study participants walked through a space and navigated around an obstacle. Participants rated how congested it seemed before the obstacle, after the obstacle, and overall, and the researchers correlated those ratings with velocity and density. (Correlations range from <span aria-hidden=\"true\">−1</span><span class=\"sr-only\">negative 1</span> to 1, with greater distance from 0 indicating greater strength). The researchers concluded that the correlations with velocity are stronger than those with density.</p>",
+    "stem_html": "<p>Which choice best describes data from the table that support the researchers’ conclusion?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The correlation between congestion ratings before the obstacle and density is further from 0 than the correlation between overall congestion rating and velocity is.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>The correlation between congestion ratings before the obstacle and velocity is further from 0 than the correlation between congestion overall and velocity is.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>For each of the three ratings, the correlation with velocity is negative while the correlation with density is positive.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>For each of the three ratings, correlations with velocity are further from 0 than the corresponding correlations with density are.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The text tells us that the farther the correlation is from 0, the “stronger” it is (doesn’t matter if it’s negative or positive). The table shows that the correlations with velocity are farther from zero than the correlations with density, which supports the conclusion that the correlations with velocity are stronger. </p><p>Choice A is incorrect. This choice doesn’t support the conclusion. It makes an “apples to oranges” comparison by comparing density and velocity correlations across features instead of comparing them for each feature. Choice B is incorrect. This choice doesn’t support the conclusion. It doesn’t include the density correlations for comparison. Choice C is incorrect. This choice doesn’t support the conclusion. The text tells us that the farther the correlation is from 0, the “stronger” it is: it doesn’t matter for “strength” whether it’s negative or positive. </p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959369,
+    "external_id": "e53f5690-706d-4cca-b2f6-dbd34999ecbc",
+    "ibn": null,
+    "pPcc": "SAT#INI",
+    "primary_class_cd": "INI",
+    "primary_class_cd_desc": "Information and Ideas",
+    "program": "SAT",
+    "questionId": "b2e54b50",
+    "score_band_range_cd": 6,
+    "skill_cd": "COE",
+    "skill_desc": "Command of Evidence",
+    "updateDate": 1691007959369,
+    "uId": "c0ae8a2a-34d6-453e-bdd2-a3c9c4b2170c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "30010246-db98-4b9e-b5f6-aa17dd899c0d",
+    "keys": [
+      "dfca7283-318c-4885-b13f-0b8657df19f6"
+    ],
+    "rationale": "<p>Choice D is the best answer. The text tells us that the farther the correlation is from 0, the &ldquo;stronger&rdquo; it is (doesn&rsquo;t matter if it&rsquo;s negative or positive). The table shows that the correlations with velocity are farther from zero than the correlations with density, which supports the conclusion that the correlations with velocity are stronger. </p><p>Choice A is incorrect. This choice doesn&rsquo;t support the conclusion. It makes an &ldquo;apples to oranges&rdquo; comparison by comparing density and velocity correlations across features instead of comparing them for each feature. Choice B is incorrect. This choice doesn&rsquo;t support the conclusion. It doesn&rsquo;t include the density correlations for comparison. Choice C is incorrect. This choice doesn&rsquo;t support the conclusion. The text tells us that the farther the correlation is from 0, the &ldquo;stronger&rdquo; it is: it doesn&rsquo;t matter for &ldquo;strength&rdquo; whether it&rsquo;s negative or positive. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice best describes data from the table that support the researchers&rsquo; conclusion?</p>",
+    "externalid": "e53f5690-706d-4cca-b2f6-dbd34999ecbc",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Correlations Between Congestion Ratings and Features of the Crowd in Raters&rsquo; Immediate Vicinity</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Crowd feature</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Before obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">After obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Overall</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Density</th><td style=\"text-align: center;\">0.8592</td><td style=\"text-align: center;\">0.7308</td><td style=\"text-align: center;\">0.7447</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Velocity</th><td><span aria-hidden=\"true\">&minus;0.9357</span><span class=\"sr-only\">negative 0.9357</span></td><td><span aria-hidden=\"true\">&minus;0.9518</span><span class=\"sr-only\">negative 0.9518</span></td><td><span aria-hidden=\"true\">&minus;0.8587</span><span class=\"sr-only\">negative 0.8587</span></td></tr></tbody></table></figure></p>\n<p>Researcher Xiaolu Jia and colleagues monitored individuals&rsquo; velocity and the surrounding crowd density as a group of study participants walked through a space and navigated around an obstacle. Participants rated how congested it seemed before the obstacle, after the obstacle, and overall, and the researchers correlated those ratings with velocity and density. (Correlations range from <span aria-hidden=\"true\">&minus;1</span><span class=\"sr-only\">negative 1</span> to 1, with greater distance from 0 indicating greater strength). The researchers concluded that the correlations with velocity are stronger than those with density.</p>",
+    "templateclusterid": "2b36267c-9ec2-409e-b92d-1e857f6bf126",
+    "parenttemplatename": "OSP-KA-QUA-H003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "c9ca6439-483d-4090-ae65-215ad864390a",
+        "content": "<p>The correlation between congestion ratings before the obstacle and density is further from 0 than the correlation between overall congestion rating and velocity is.</p>"
+      },
+      {
+        "id": "80c98eed-d6f3-4cf3-ab96-6f0b30023b49",
+        "content": "<p>The correlation between congestion ratings before the obstacle and velocity is further from 0 than the correlation between congestion overall and velocity is.</p>"
+      },
+      {
+        "id": "3dee9d34-4567-4816-96eb-18322da8ab12",
+        "content": "<p>For each of the three ratings, the correlation with velocity is negative while the correlation with density is positive.</p>"
+      },
+      {
+        "id": "dfca7283-318c-4885-b13f-0b8657df19f6",
+        "content": "<p>For each of the three ratings, correlations with velocity are further from 0 than the corresponding correlations with density are.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "30010246-db98-4b9e-b5f6-aa17dd899c0d",
+    "keys": [
+      "dfca7283-318c-4885-b13f-0b8657df19f6"
+    ],
+    "rationale": "<p>Choice D is the best answer. The text tells us that the farther the correlation is from 0, the &ldquo;stronger&rdquo; it is (doesn&rsquo;t matter if it&rsquo;s negative or positive). The table shows that the correlations with velocity are farther from zero than the correlations with density, which supports the conclusion that the correlations with velocity are stronger. </p><p>Choice A is incorrect. This choice doesn&rsquo;t support the conclusion. It makes an &ldquo;apples to oranges&rdquo; comparison by comparing density and velocity correlations across features instead of comparing them for each feature. Choice B is incorrect. This choice doesn&rsquo;t support the conclusion. It doesn&rsquo;t include the density correlations for comparison. Choice C is incorrect. This choice doesn&rsquo;t support the conclusion. The text tells us that the farther the correlation is from 0, the &ldquo;stronger&rdquo; it is: it doesn&rsquo;t matter for &ldquo;strength&rdquo; whether it&rsquo;s negative or positive. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice best describes data from the table that support the researchers&rsquo; conclusion?</p>",
+    "externalid": "e53f5690-706d-4cca-b2f6-dbd34999ecbc",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Correlations Between Congestion Ratings and Features of the Crowd in Raters&rsquo; Immediate Vicinity</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Crowd feature</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Before obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">After obstacle</th><th scope=\"col\" style=\"text-align: center; vertical-align: bottom;\">Overall</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Density</th><td style=\"text-align: center;\">0.8592</td><td style=\"text-align: center;\">0.7308</td><td style=\"text-align: center;\">0.7447</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Velocity</th><td><span aria-hidden=\"true\">&minus;0.9357</span><span class=\"sr-only\">negative 0.9357</span></td><td><span aria-hidden=\"true\">&minus;0.9518</span><span class=\"sr-only\">negative 0.9518</span></td><td><span aria-hidden=\"true\">&minus;0.8587</span><span class=\"sr-only\">negative 0.8587</span></td></tr></tbody></table></figure></p>\n<p>Researcher Xiaolu Jia and colleagues monitored individuals&rsquo; velocity and the surrounding crowd density as a group of study participants walked through a space and navigated around an obstacle. Participants rated how congested it seemed before the obstacle, after the obstacle, and overall, and the researchers correlated those ratings with velocity and density. (Correlations range from <span aria-hidden=\"true\">&minus;1</span><span class=\"sr-only\">negative 1</span> to 1, with greater distance from 0 indicating greater strength). The researchers concluded that the correlations with velocity are stronger than those with density.</p>",
+    "templateclusterid": "2b36267c-9ec2-409e-b92d-1e857f6bf126",
+    "parenttemplatename": "OSP-KA-QUA-H003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "c9ca6439-483d-4090-ae65-215ad864390a",
+        "content": "<p>The correlation between congestion ratings before the obstacle and density is further from 0 than the correlation between overall congestion rating and velocity is.</p>"
+      },
+      {
+        "id": "80c98eed-d6f3-4cf3-ab96-6f0b30023b49",
+        "content": "<p>The correlation between congestion ratings before the obstacle and velocity is further from 0 than the correlation between congestion overall and velocity is.</p>"
+      },
+      {
+        "id": "3dee9d34-4567-4816-96eb-18322da8ab12",
+        "content": "<p>For each of the three ratings, the correlation with velocity is negative while the correlation with density is positive.</p>"
+      },
+      {
+        "id": "dfca7283-318c-4885-b13f-0b8657df19f6",
+        "content": "<p>For each of the three ratings, correlations with velocity are further from 0 than the corresponding correlations with density are.</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.460814+00:00",
+    "modified_time": "2026-09-13T17:10:05.460814+00:00"
+  }
+}

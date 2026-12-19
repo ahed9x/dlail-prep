@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "81430e26",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "11ca9379-821f-4d74-ac38-8830e1fc7d08",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1786995570032,
+    "update_date": 1786995570032,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=81430e26&external_id=11ca9379-821f-4d74-ac38-8830e1fc7d08&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Declining fishing technology costs and overexploitation of near-shore fishing grounds have made isolated oceanic reefs, which often lack regulatory protections, increasingly attractive to commercial and sport fishers. A team led by Octavio Aburto-Oropeza surveyed the biomass density and species composition of two isolated reefs: Alacranes, a protected (fishing prohibited) reef 135 kilometers from the Yucatan Peninsula, and Bajos del Norte, an unprotected reef 25 kilometers farther out to sea. Species at the highest level of the trophic pyramid constituted 34% of the biomass at Alacranes and 10% of the biomass at Bajos del Norte. Aburto-Oropeza and colleagues attribute this difference to the two reefs’ difference in regulatory status.</p>",
+    "stem_html": "<p>Which finding, if true, would most directly support Aburto-Oropeza and colleagues’ explanation?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Total biomass at Alacranes is much greater than total biomass at Bajos del Norte, though the reefs’ biomass densities are similar. </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Some of the species that compose the highest trophic level at Bajos del Norte are not found at Alacranes. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It is somewhat more expensive for commercial and sport fishers to reach Bajos del Norte than it is to reach Alacranes. </p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Commercial and sport fishers tend to disproportionately remove species at the highest trophic level. </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it provides the finding that, if true, would most directly support Aburto-Oropeza and colleagues’ explanation that species composition differs between Alacranes and Bajos del Norte because of a difference in the regulation of fishing at the two reefs. The text explains that isolated oceanic reefs are often unprotected and are increasingly attracting commercial and sport fishing activity. According to the text, when Aburto-Oropeza and colleagues surveyed Alacranes, an isolated reef where fishing is prohibited, and Bajos del Norte, an isolated reef that is unprotected, they found that species at the highest trophic level (that is, top predators) make up a smaller proportion of the total mass of all living organisms at Bajos del Norte (10%) than they do at Alacranes (34%). If it were true that commercial and sport fishers tend to disproportionately remove top predators—that is, that they catch them at a higher rate than they catch other species—this would support the explanation that the allowance of fishing at Bajos del Norte and the prohibition of fishing at Alacranes has led to a lower proportion of top predator species remaining in the total biomass at Bajos del Norte.</p><p>Choice A is incorrect. To support the researchers’ claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular; the finding that the two reefs have similar biomass densities (that is, about the same mass of living organisms per unit) and that Alacranes has a much greater total biomass (total mass of living organisms) wouldn’t reveal anything about the species composition at each reef or help explain why the <em>proportion</em> of top predators in the total biomass at each reef differs. This finding might simply suggest that Alacranes is a larger reef, with more units at that density. Choice B is incorrect because the finding that there are species at the highest trophic level (top predators) at Bajos del Norte that aren’t found at Alacranes would reveal only that there are some different species in the reefs’ total biomasses (total mass of living organisms) but wouldn’t explain why that’s the case; this finding wouldn’t be clearly connected to the role of fishing regulations, which is what, according to the researchers, accounts for the reefs having different proportions of top predators in their total masses. Choice C is incorrect. To support the researchers’ claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular, but different costs of reaching the two reefs wouldn’t affect fishing behavior at all because fishing isn’t even allowed on one of the reefs.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1786995570032,
+    "pPcc": "SAT#INI",
+    "questionId": "81430e26",
+    "skill_cd": "COE",
+    "score_band_range_cd": 6,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1786995570032,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "11ca9379-821f-4d74-ac38-8830e1fc7d08",
+    "primary_class_cd": "INI",
+    "uId": "31d3ae21-3b1a-4633-a1ae-131563b85a1e",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which finding, if true, would most directly support Aburto-Oropeza and colleagues&rsquo; explanation?</p>",
+    "stimulus": "<p>Declining fishing technology costs and overexploitation of near-shore fishing grounds have made isolated oceanic reefs, which often lack regulatory protections, increasingly attractive to commercial and sport fishers. A team led by Octavio Aburto-Oropeza surveyed the biomass density and species composition of two isolated reefs: Alacranes, a protected (fishing prohibited) reef 135 kilometers from the Yucatan Peninsula, and Bajos del Norte, an unprotected reef 25 kilometers farther out to sea. Species at the highest level of the trophic pyramid constituted 34% of the biomass at Alacranes and 10% of the biomass at Bajos del Norte. Aburto-Oropeza and colleagues attribute this difference to the two reefs&rsquo; difference in regulatory status.</p>",
+    "keys": [
+      "2f880bc7-869a-4327-9f62-2ce5b8c9d660"
+    ],
+    "answerOptions": [
+      {
+        "id": "08ab950b-66ff-47ec-9ddd-6e9b38e79568",
+        "content": "<p>Total biomass at Alacranes is much greater than total biomass at Bajos del Norte, though the reefs&rsquo; biomass densities are similar.&nbsp;</p>"
+      },
+      {
+        "id": "abaccfc7-9e7b-45c6-9e8d-4fb01b32a45b",
+        "content": "<p>Some of the species that compose the highest trophic level at Bajos del Norte are not found at Alacranes.&nbsp;</p>"
+      },
+      {
+        "id": "6186c5a7-845e-4cac-ae28-274ae7b6f043",
+        "content": "<p>It is somewhat more expensive for commercial and sport fishers to reach Bajos del Norte than it is to reach Alacranes.&nbsp;</p>"
+      },
+      {
+        "id": "2f880bc7-869a-4327-9f62-2ce5b8c9d660",
+        "content": "<p>Commercial and sport fishers tend to disproportionately remove species at the highest trophic level.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it provides the finding that, if true, would most directly support Aburto-Oropeza and colleagues&rsquo; explanation that species composition differs between Alacranes and Bajos del Norte because of a difference in the regulation of fishing at the two reefs. The text explains that isolated oceanic reefs are often unprotected and are increasingly attracting commercial and sport fishing activity. According to the text, when Aburto-Oropeza and colleagues surveyed Alacranes, an isolated reef where fishing is prohibited, and Bajos del Norte, an isolated reef that is unprotected, they found that species at the highest trophic level (that is, top predators) make up a smaller proportion of the total mass of all living organisms at Bajos del Norte (10%) than they do at Alacranes (34%). If it were true that commercial and sport fishers tend to disproportionately remove top predators&mdash;that is, that they catch them at a higher rate than they catch other species&mdash;this would support the explanation that the allowance of fishing at Bajos del Norte and the prohibition of fishing at Alacranes has led to a lower proportion of top predator species remaining in the total biomass at Bajos del Norte.</p><p>Choice A is incorrect. To support the researchers&rsquo; claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular; the finding that the two reefs have similar biomass densities (that is, about the same mass of living organisms per unit) and that Alacranes has a much greater total biomass (total mass of living organisms) wouldn&rsquo;t reveal anything about the species composition at each reef or help explain why the <em>proportion</em> of top predators in the total biomass at each reef differs. This finding might simply suggest that Alacranes is a larger reef, with more units at that density. Choice B is incorrect because the finding that there are species at the highest trophic level (top predators) at Bajos del Norte that aren&rsquo;t found at Alacranes would reveal only that there are some different species in the reefs&rsquo; total biomasses (total mass of living organisms) but wouldn&rsquo;t explain why that&rsquo;s the case; this finding wouldn&rsquo;t be clearly connected to the role of fishing regulations, which is what, according to the researchers, accounts for the reefs having different proportions of top predators in their total masses. Choice C is incorrect. To support the researchers&rsquo; claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular, but different costs of reaching the two reefs wouldn&rsquo;t affect fishing behavior at all because fishing isn&rsquo;t even allowed on one of the reefs.</p>",
+    "externalid": "11ca9379-821f-4d74-ac38-8830e1fc7d08",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which finding, if true, would most directly support Aburto-Oropeza and colleagues&rsquo; explanation?</p>",
+    "stimulus": "<p>Declining fishing technology costs and overexploitation of near-shore fishing grounds have made isolated oceanic reefs, which often lack regulatory protections, increasingly attractive to commercial and sport fishers. A team led by Octavio Aburto-Oropeza surveyed the biomass density and species composition of two isolated reefs: Alacranes, a protected (fishing prohibited) reef 135 kilometers from the Yucatan Peninsula, and Bajos del Norte, an unprotected reef 25 kilometers farther out to sea. Species at the highest level of the trophic pyramid constituted 34% of the biomass at Alacranes and 10% of the biomass at Bajos del Norte. Aburto-Oropeza and colleagues attribute this difference to the two reefs&rsquo; difference in regulatory status.</p>",
+    "keys": [
+      "2f880bc7-869a-4327-9f62-2ce5b8c9d660"
+    ],
+    "answerOptions": [
+      {
+        "id": "08ab950b-66ff-47ec-9ddd-6e9b38e79568",
+        "content": "<p>Total biomass at Alacranes is much greater than total biomass at Bajos del Norte, though the reefs&rsquo; biomass densities are similar.&nbsp;</p>"
+      },
+      {
+        "id": "abaccfc7-9e7b-45c6-9e8d-4fb01b32a45b",
+        "content": "<p>Some of the species that compose the highest trophic level at Bajos del Norte are not found at Alacranes.&nbsp;</p>"
+      },
+      {
+        "id": "6186c5a7-845e-4cac-ae28-274ae7b6f043",
+        "content": "<p>It is somewhat more expensive for commercial and sport fishers to reach Bajos del Norte than it is to reach Alacranes.&nbsp;</p>"
+      },
+      {
+        "id": "2f880bc7-869a-4327-9f62-2ce5b8c9d660",
+        "content": "<p>Commercial and sport fishers tend to disproportionately remove species at the highest trophic level.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it provides the finding that, if true, would most directly support Aburto-Oropeza and colleagues&rsquo; explanation that species composition differs between Alacranes and Bajos del Norte because of a difference in the regulation of fishing at the two reefs. The text explains that isolated oceanic reefs are often unprotected and are increasingly attracting commercial and sport fishing activity. According to the text, when Aburto-Oropeza and colleagues surveyed Alacranes, an isolated reef where fishing is prohibited, and Bajos del Norte, an isolated reef that is unprotected, they found that species at the highest trophic level (that is, top predators) make up a smaller proportion of the total mass of all living organisms at Bajos del Norte (10%) than they do at Alacranes (34%). If it were true that commercial and sport fishers tend to disproportionately remove top predators&mdash;that is, that they catch them at a higher rate than they catch other species&mdash;this would support the explanation that the allowance of fishing at Bajos del Norte and the prohibition of fishing at Alacranes has led to a lower proportion of top predator species remaining in the total biomass at Bajos del Norte.</p><p>Choice A is incorrect. To support the researchers&rsquo; claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular; the finding that the two reefs have similar biomass densities (that is, about the same mass of living organisms per unit) and that Alacranes has a much greater total biomass (total mass of living organisms) wouldn&rsquo;t reveal anything about the species composition at each reef or help explain why the <em>proportion</em> of top predators in the total biomass at each reef differs. This finding might simply suggest that Alacranes is a larger reef, with more units at that density. Choice B is incorrect because the finding that there are species at the highest trophic level (top predators) at Bajos del Norte that aren&rsquo;t found at Alacranes would reveal only that there are some different species in the reefs&rsquo; total biomasses (total mass of living organisms) but wouldn&rsquo;t explain why that&rsquo;s the case; this finding wouldn&rsquo;t be clearly connected to the role of fishing regulations, which is what, according to the researchers, accounts for the reefs having different proportions of top predators in their total masses. Choice C is incorrect. To support the researchers&rsquo; claim that the role of fishing regulations accounts for Alacranes having a greater proportion of species at the highest trophic level (top predators) than Bajos del Norte does, a finding would need to help explain how fishing affects the presence of top predator species in particular, but different costs of reaching the two reefs wouldn&rsquo;t affect fishing behavior at all because fishing isn&rsquo;t even allowed on one of the reefs.</p>",
+    "externalid": "11ca9379-821f-4d74-ac38-8830e1fc7d08",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.449073+00:00",
+    "modified_time": "2026-09-13T17:10:04.449073+00:00"
+  }
+}

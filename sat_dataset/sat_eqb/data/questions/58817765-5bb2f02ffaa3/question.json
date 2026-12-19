@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "58817765",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "4155e97d-6e44-4e58-883c-017dd82b3e83",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=58817765&external_id=4155e97d-6e44-4e58-883c-017dd82b3e83&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Some geologists have proposed designating the period from <span data-ssml-say-as=\"date\">1950</span> to the present as a new geological epoch (the Anthropocene) characterized by human impact on Earth, but they have struggled to identify reliable stratigraphic markers of the epoch’s onset. Inta Dimante-Deimantovica and a research team investigated whether the initial appearance of primary microplastics—invented and mass-produced for industrial and other purposes, beginning around the middle of the twentieth century—in sedimentary layers could serve this role. The researchers analyzed European lake sediment profiles from the late eighteenth century to the present. Microplastics were present in all layers, likely because certain microplastic shapes enabled rapid downward migration. The researchers therefore concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>the lowest sedimentary layer in which microplastics are found cannot be treated as indicative of the chronological beginning of the Anthropocene. </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>the presence of microplastics in sediment dating to the late eighteenth century casts doubt on the appropriateness of designating <span data-ssml-say-as=\"date\">1950</span> as the onset of the Anthropocene. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>microplastics are not prevalent enough in sediment to serve as a reliable sign of the human impact characteristic of the Anthropocene. </p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>using the earliest presence of microplastics as a stratigraphic marker of the beginning of the Anthropocene is likely to be viable in some locations but is not viable in Europe.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it most logically completes the text’s discussion of microplastics as a proposed stratigraphic marker for the onset of the Anthropocene. The text indicates that although primary microplastics (used for industrial and other purposes) were invented and mass-produced beginning only around the mid-twentieth century, researchers found microplastics throughout European lake sediment profiles dating from the late eighteenth century to the present. According to the text, microplastics were in all layers of sediment likely because microplastics of certain shapes can rapidly migrate downward—that is, they can move into sedimentary layers that predate their manufacture. Since it can’t be assumed that the date of a layer in which microplastics are found indicates when the microplastics were first deposited, it follows that the lowest sedimentary layer containing microplastics can’t be treated as indicative of the chronological beginning of the Anthropocene.</p><p>Choice B is incorrect. The text explains that microplastics appeared in layers of sediment long predating 1950 likely because certain shapes allowed them to rapidly migrate downward—that is, the particles physically moved into older layers. This finding doesn’t cast doubt on the appropriateness of considering 1950 as the onset of the Anthropocene; it doesn’t suggest a flaw in thinking that humans’ impact on Earth shifted around 1950 but simply suggests that the position of microplastics in sediment isn’t useful as an indicator of such a shift. Choice C is incorrect because the issue presented in the text isn’t a lack of prevalence of microplastics (and though no quantity is indicated, microplastics were found across all the layers) but rather the inability to determine when microplastics were originally deposited, since the particles can migrate rapidly into older sediment layers. Choice D is incorrect because the text indicates that the likely cause of microplastics being present in all layers of the sediment profiles is a property of microplastic particles themselves (certain shapes allowing them to rapidly move downward into older layers), not a characteristic of European lake sediment or anything else specific to Europe. There’s no reason to think the issue of particle migration wouldn’t occur in other locations.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#INI",
+    "questionId": "58817765",
+    "skill_cd": "INF",
+    "child_name": "OSP-151-INF-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Inferences",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "4155e97d-6e44-4e58-883c-017dd82b3e83",
+    "primary_class_cd": "INI",
+    "uId": "17ce821b-605b-4dec-a4af-066f01b25d6f",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Some geologists have proposed designating the period from <span data-ssml-say-as=\"date\">1950</span> to the present as a new geological epoch (the Anthropocene) characterized by human impact on Earth, but they have struggled to identify reliable stratigraphic markers of the epoch&rsquo;s onset. Inta Dimante-Deimantovica and a research team investigated whether the initial appearance of primary microplastics&mdash;invented and mass-produced for industrial and other purposes, beginning around the middle of the twentieth century&mdash;in sedimentary layers could serve this role. The researchers analyzed European lake sediment profiles from the late eighteenth century to the present. Microplastics were present in all layers, likely because certain microplastic shapes enabled rapid downward migration. The researchers therefore concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "45591b6b-f2fd-4454-bdff-5429d027d0d6"
+    ],
+    "answerOptions": [
+      {
+        "id": "45591b6b-f2fd-4454-bdff-5429d027d0d6",
+        "content": "<p>the lowest sedimentary layer in which microplastics are found cannot be treated as indicative of the chronological beginning of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "b24479bb-05bc-4116-a64c-57d4ef4f4aee",
+        "content": "<p>the presence of microplastics in sediment dating to the late eighteenth century casts doubt on the appropriateness of designating <span data-ssml-say-as=\"date\">1950</span> as the onset of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "24660f88-0ade-409f-9c26-50ff8671a1c6",
+        "content": "<p>microplastics are not prevalent enough in sediment to serve as a reliable sign of the human impact characteristic of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "d70d3c07-15cc-4b06-82e0-87f43006f2b0",
+        "content": "<p>using the earliest presence of microplastics as a stratigraphic marker of the beginning of the Anthropocene is likely to be viable in some locations but is not viable in Europe.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of microplastics as a proposed stratigraphic marker for the onset of the Anthropocene. The text indicates that although primary microplastics (used for industrial and other purposes) were invented and mass-produced beginning only around the mid-twentieth century, researchers found microplastics throughout European lake sediment profiles dating from the late eighteenth century to the present. According to the text, microplastics were in all layers of sediment likely because microplastics of certain shapes can rapidly migrate downward&mdash;that is, they can move into sedimentary layers that predate their manufacture. Since it can&rsquo;t be assumed that the date of a layer in which microplastics are found indicates when the microplastics were first deposited, it follows that the lowest sedimentary layer containing microplastics can&rsquo;t be treated as indicative of the chronological beginning of the Anthropocene.</p><p>Choice B is incorrect. The text explains that microplastics appeared in layers of sediment long predating 1950 likely because certain shapes allowed them to rapidly migrate downward&mdash;that is, the particles physically moved into older layers. This finding doesn&rsquo;t cast doubt on the appropriateness of considering 1950 as the onset of the Anthropocene; it doesn&rsquo;t suggest a flaw in thinking that humans&rsquo; impact on Earth shifted around 1950 but simply suggests that the position of microplastics in sediment isn&rsquo;t useful as an indicator of such a shift. Choice C is incorrect because the issue presented in the text isn&rsquo;t a lack of prevalence of microplastics (and though no quantity is indicated, microplastics were found across all the layers) but rather the inability to determine when microplastics were originally deposited, since the particles can migrate rapidly into older sediment layers. Choice D is incorrect because the text indicates that the likely cause of microplastics being present in all layers of the sediment profiles is a property of microplastic particles themselves (certain shapes allowing them to rapidly move downward into older layers), not a characteristic of European lake sediment or anything else specific to Europe. There&rsquo;s no reason to think the issue of particle migration wouldn&rsquo;t occur in other locations.</p>",
+    "externalid": "4155e97d-6e44-4e58-883c-017dd82b3e83",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Some geologists have proposed designating the period from <span data-ssml-say-as=\"date\">1950</span> to the present as a new geological epoch (the Anthropocene) characterized by human impact on Earth, but they have struggled to identify reliable stratigraphic markers of the epoch&rsquo;s onset. Inta Dimante-Deimantovica and a research team investigated whether the initial appearance of primary microplastics&mdash;invented and mass-produced for industrial and other purposes, beginning around the middle of the twentieth century&mdash;in sedimentary layers could serve this role. The researchers analyzed European lake sediment profiles from the late eighteenth century to the present. Microplastics were present in all layers, likely because certain microplastic shapes enabled rapid downward migration. The researchers therefore concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "45591b6b-f2fd-4454-bdff-5429d027d0d6"
+    ],
+    "answerOptions": [
+      {
+        "id": "45591b6b-f2fd-4454-bdff-5429d027d0d6",
+        "content": "<p>the lowest sedimentary layer in which microplastics are found cannot be treated as indicative of the chronological beginning of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "b24479bb-05bc-4116-a64c-57d4ef4f4aee",
+        "content": "<p>the presence of microplastics in sediment dating to the late eighteenth century casts doubt on the appropriateness of designating <span data-ssml-say-as=\"date\">1950</span> as the onset of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "24660f88-0ade-409f-9c26-50ff8671a1c6",
+        "content": "<p>microplastics are not prevalent enough in sediment to serve as a reliable sign of the human impact characteristic of the Anthropocene.&nbsp;</p>"
+      },
+      {
+        "id": "d70d3c07-15cc-4b06-82e0-87f43006f2b0",
+        "content": "<p>using the earliest presence of microplastics as a stratigraphic marker of the beginning of the Anthropocene is likely to be viable in some locations but is not viable in Europe.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of microplastics as a proposed stratigraphic marker for the onset of the Anthropocene. The text indicates that although primary microplastics (used for industrial and other purposes) were invented and mass-produced beginning only around the mid-twentieth century, researchers found microplastics throughout European lake sediment profiles dating from the late eighteenth century to the present. According to the text, microplastics were in all layers of sediment likely because microplastics of certain shapes can rapidly migrate downward&mdash;that is, they can move into sedimentary layers that predate their manufacture. Since it can&rsquo;t be assumed that the date of a layer in which microplastics are found indicates when the microplastics were first deposited, it follows that the lowest sedimentary layer containing microplastics can&rsquo;t be treated as indicative of the chronological beginning of the Anthropocene.</p><p>Choice B is incorrect. The text explains that microplastics appeared in layers of sediment long predating 1950 likely because certain shapes allowed them to rapidly migrate downward&mdash;that is, the particles physically moved into older layers. This finding doesn&rsquo;t cast doubt on the appropriateness of considering 1950 as the onset of the Anthropocene; it doesn&rsquo;t suggest a flaw in thinking that humans&rsquo; impact on Earth shifted around 1950 but simply suggests that the position of microplastics in sediment isn&rsquo;t useful as an indicator of such a shift. Choice C is incorrect because the issue presented in the text isn&rsquo;t a lack of prevalence of microplastics (and though no quantity is indicated, microplastics were found across all the layers) but rather the inability to determine when microplastics were originally deposited, since the particles can migrate rapidly into older sediment layers. Choice D is incorrect because the text indicates that the likely cause of microplastics being present in all layers of the sediment profiles is a property of microplastic particles themselves (certain shapes allowing them to rapidly move downward into older layers), not a characteristic of European lake sediment or anything else specific to Europe. There&rsquo;s no reason to think the issue of particle migration wouldn&rsquo;t occur in other locations.</p>",
+    "externalid": "4155e97d-6e44-4e58-883c-017dd82b3e83",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.319339+00:00",
+    "modified_time": "2026-09-13T17:10:04.319339+00:00"
+  }
+}

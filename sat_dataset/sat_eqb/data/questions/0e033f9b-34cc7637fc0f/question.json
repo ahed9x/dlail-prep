@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "0e033f9b",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "a4859ba4-c5db-456d-9389-dadd92d8dfd3",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=0e033f9b&external_id=a4859ba4-c5db-456d-9389-dadd92d8dfd3&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Among stock-market investors, the practice of diversification, or distributing investment funds across many different companies in many different industries, is regarded as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> since it protects investors from major losses if the value of one particular company or industry sector falls. </p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>contentious</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>prudent</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>unworkable</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>optimistic</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of how stock-market investors regard diversification. In this context, “prudent” means showing sensible judgment. The text defines diversification as the practice of spreading investment funds across many different companies and industries and explains that this practice “protects investors from major losses” when a particular company or sector loses value. This context supports the idea that diversification is regarded as prudent—that is, as a sensible strategy because of the financial protection it provides.</p><p>Choice A is incorrect because describing diversification as “contentious,” or likely to cause disagreement, would contradict the text, which presents diversification as a practice valued by investors for its protective benefits, not as one that prompts dispute. Choice C is incorrect because describing diversification as “unworkable,” or unable to function effectively, would contradict the text, which indicates that diversification successfully protects investors from major losses. Choice D is incorrect because describing diversification as “optimistic,” or expressing confidence in a positive outcome, wouldn’t make sense in context. The text presents diversification as a defensive strategy designed to limit losses, not as one expressing confidence about future gains.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#CAS",
+    "questionId": "0e033f9b",
+    "skill_cd": "WIC",
+    "child_name": "OSP-132-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "a4859ba4-c5db-456d-9389-dadd92d8dfd3",
+    "primary_class_cd": "CAS",
+    "uId": "267385f9-c30a-4950-bb61-f142c3cbbae3",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Among stock-market investors, the practice of diversification, or distributing investment funds across many different companies in many different industries, is regarded as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> since it protects investors from major losses if the value of one particular company or industry sector falls.&nbsp;</p>",
+    "keys": [
+      "2089dcb2-0dd8-468f-963e-161e0c4b18e4"
+    ],
+    "answerOptions": [
+      {
+        "id": "f0b21937-a961-47f9-bd47-aa581acc351e",
+        "content": "<p>contentious</p>"
+      },
+      {
+        "id": "2089dcb2-0dd8-468f-963e-161e0c4b18e4",
+        "content": "<p>prudent</p>"
+      },
+      {
+        "id": "00e268a4-0709-4ada-893b-054c944dc4dd",
+        "content": "<p>unworkable</p>"
+      },
+      {
+        "id": "434695dd-e335-4d42-89ef-d515ea015280",
+        "content": "<p>optimistic</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of how stock-market investors regard diversification. In this context, &ldquo;prudent&rdquo; means showing sensible judgment. The text defines diversification as the practice of spreading investment funds across many different companies and industries and explains that this practice &ldquo;protects investors from major losses&rdquo; when a particular company or sector loses value. This context supports the idea that diversification is regarded as prudent&mdash;that is, as a sensible strategy because of the financial protection it provides.</p><p>Choice A is incorrect because describing diversification as &ldquo;contentious,&rdquo; or likely to cause disagreement, would contradict the text, which presents diversification as a practice valued by investors for its protective benefits, not as one that prompts dispute. Choice C is incorrect because describing diversification as &ldquo;unworkable,&rdquo; or unable to function effectively, would contradict the text, which indicates that diversification successfully protects investors from major losses. Choice D is incorrect because describing diversification as &ldquo;optimistic,&rdquo; or expressing confidence in a positive outcome, wouldn&rsquo;t make sense in context. The text presents diversification as a defensive strategy designed to limit losses, not as one expressing confidence about future gains.</p>",
+    "externalid": "a4859ba4-c5db-456d-9389-dadd92d8dfd3",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Among stock-market investors, the practice of diversification, or distributing investment funds across many different companies in many different industries, is regarded as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> since it protects investors from major losses if the value of one particular company or industry sector falls.&nbsp;</p>",
+    "keys": [
+      "2089dcb2-0dd8-468f-963e-161e0c4b18e4"
+    ],
+    "answerOptions": [
+      {
+        "id": "f0b21937-a961-47f9-bd47-aa581acc351e",
+        "content": "<p>contentious</p>"
+      },
+      {
+        "id": "2089dcb2-0dd8-468f-963e-161e0c4b18e4",
+        "content": "<p>prudent</p>"
+      },
+      {
+        "id": "00e268a4-0709-4ada-893b-054c944dc4dd",
+        "content": "<p>unworkable</p>"
+      },
+      {
+        "id": "434695dd-e335-4d42-89ef-d515ea015280",
+        "content": "<p>optimistic</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of how stock-market investors regard diversification. In this context, &ldquo;prudent&rdquo; means showing sensible judgment. The text defines diversification as the practice of spreading investment funds across many different companies and industries and explains that this practice &ldquo;protects investors from major losses&rdquo; when a particular company or sector loses value. This context supports the idea that diversification is regarded as prudent&mdash;that is, as a sensible strategy because of the financial protection it provides.</p><p>Choice A is incorrect because describing diversification as &ldquo;contentious,&rdquo; or likely to cause disagreement, would contradict the text, which presents diversification as a practice valued by investors for its protective benefits, not as one that prompts dispute. Choice C is incorrect because describing diversification as &ldquo;unworkable,&rdquo; or unable to function effectively, would contradict the text, which indicates that diversification successfully protects investors from major losses. Choice D is incorrect because describing diversification as &ldquo;optimistic,&rdquo; or expressing confidence in a positive outcome, wouldn&rsquo;t make sense in context. The text presents diversification as a defensive strategy designed to limit losses, not as one expressing confidence about future gains.</p>",
+    "externalid": "a4859ba4-c5db-456d-9389-dadd92d8dfd3",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.927694+00:00",
+    "modified_time": "2026-09-13T17:10:05.927694+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "c762ca58",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Text Structure and Purpose",
+    "skill_code": "TSP",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "beca0e27-e820-4e49-8647-adebf9c9adf0",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=c762ca58&external_id=beca0e27-e820-4e49-8647-adebf9c9adf0&domain=Craft+and+Structure&domain_code=CAS&skill_code=TSP&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Technological advances have prompted companies to increasingly rely on automation to streamline production. Armin Granulo and colleagues, however, found that for products with higher symbolic value (those viewed as contributing to individual self-expression), consumers prefer products made by humans rather than by robots, likely because human-made products are more strongly associated with uniqueness. <span aria-label=\"Referenced Content\" role=\"region\" style=\"text-decoration: underline;\">When considering automation, therefore, companies—especially those specializing in products of symbolic value—should weigh trade-offs between efficiency gains and consumer preferences.</span></p>",
+    "stem_html": "<p>Which choice best describes the function of the underlined sentence in the text as a whole?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>It presents evidence supporting the text’s argument that consumers prefer products with high symbolic value over products with low symbolic value.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>It refers to a finding presented in the previous sentence to recommend that companies that value product quality reconsider automating their production processes. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It illustrates the need for additional research to evaluate the claim in the previous sentence that automation affects how consumers rate product uniqueness.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>It emphasizes that a research finding discussed in the text has practical implications that are particularly relevant for businesses making a certain class of product.  </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it best describes the function of the underlined sentence in the text as a whole. The text begins by noting that companies increasingly depend on automation to improve production efficiency. The text then presents Granulo and colleagues’ finding that consumers think it’s preferable for one category of products (those “with higher symbolic value”) to be human made rather than machine made. The underlined sentence highlights a practical consequence of that finding: companies, especially those specializing in such products, should balance the efficiency of automation against consumer preferences. Thus, the underlined sentence emphasizes that the research finding has practical implications that are especially relevant for businesses making a certain class of product.</p><p>Choice A is incorrect. Although the text indicates that among products with high symbolic value, people prefer those made by humans over those made by machines, it doesn’t address whether products with high symbolic value are preferred over those with low symbolic value. Choice B is incorrect because rather than reiterate the finding in the previous sentence—that people tend to prefer “products with higher symbolic value” that are human made over those that are machine made—the underlined sentence instead makes a recommendation to companies that sell such products to carefully consider a potential drawback of making their products with machines. Choice C is incorrect because nothing in the underlined sentence or the text as a whole suggests that additional research is needed to evaluate Granulo and colleagues’ claim. Moreover, the researchers’ finding is that consumers prefer “products with higher symbolic value” to be human made, not that automation affects consumers’ ratings of how unique products are.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "c762ca58",
+    "skill_cd": "TSP",
+    "child_name": "OSP-156-TSP-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Text Structure and Purpose",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "beca0e27-e820-4e49-8647-adebf9c9adf0",
+    "primary_class_cd": "CAS",
+    "uId": "61e772e0-0f0f-43c1-8934-5a1b41be4639",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the function of the underlined sentence in the text as a whole?</p>",
+    "stimulus": "<p>Technological advances have prompted companies to increasingly rely on automation to streamline production. Armin Granulo and colleagues, however, found that for products with higher symbolic value (those viewed as contributing to individual self-expression), consumers prefer products made by humans rather than by robots, likely because human-made products are more strongly associated with uniqueness. <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">When considering automation, therefore, companies&mdash;especially those specializing in products of symbolic value&mdash;should weigh trade-offs between efficiency gains and consumer preferences.</span></p>",
+    "keys": [
+      "a9174c25-a653-4f66-a099-4562b564fe59"
+    ],
+    "answerOptions": [
+      {
+        "id": "036603ce-a522-4aec-a9d2-838642c4bef1",
+        "content": "<p>It presents evidence supporting the text&rsquo;s argument that consumers prefer products with high symbolic value over products with low symbolic value.</p>"
+      },
+      {
+        "id": "c509b83d-7c4e-4718-b712-cd6c86dec5f4",
+        "content": "<p>It refers to a finding presented in the previous sentence to recommend that companies that value product quality reconsider automating their production processes.&nbsp;</p>"
+      },
+      {
+        "id": "66e6cb06-06ba-4247-843f-82c27576b5c9",
+        "content": "<p>It illustrates the need for additional research to evaluate the claim in the previous sentence that automation affects how consumers rate product uniqueness.</p>"
+      },
+      {
+        "id": "a9174c25-a653-4f66-a099-4562b564fe59",
+        "content": "<p>It emphasizes that a research finding discussed in the text has practical implications that are particularly relevant for businesses making a certain class of product. &nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it best describes the function of the underlined sentence in the text as a whole. The text begins by noting that companies increasingly depend on automation to improve production efficiency. The text then presents Granulo and colleagues&rsquo; finding that consumers think it&rsquo;s preferable for one category of products (those &ldquo;with higher symbolic value&rdquo;) to be human made rather than machine made. The underlined sentence highlights a practical consequence of that finding: companies, especially those specializing in such products, should balance the efficiency of automation against consumer preferences. Thus, the underlined sentence emphasizes that the research finding has practical implications that are especially relevant for businesses making a certain class of product.</p><p>Choice A is incorrect. Although the text indicates that among products with high symbolic value, people prefer those made by humans over those made by machines, it doesn&rsquo;t address whether products with high symbolic value are preferred over those with low symbolic value. Choice B is incorrect because rather than reiterate the finding in the previous sentence&mdash;that people tend to prefer &ldquo;products with higher symbolic value&rdquo; that are human made over those that are machine made&mdash;the underlined sentence instead makes a recommendation to companies that sell such products to carefully consider a potential drawback of making their products with machines. Choice C is incorrect because nothing in the underlined sentence or the text as a whole suggests that additional research is needed to evaluate Granulo and colleagues&rsquo; claim. Moreover, the researchers&rsquo; finding is that consumers prefer &ldquo;products with higher symbolic value&rdquo; to be human made, not that automation affects consumers&rsquo; ratings of how unique products are.</p>",
+    "externalid": "beca0e27-e820-4e49-8647-adebf9c9adf0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the function of the underlined sentence in the text as a whole?</p>",
+    "stimulus": "<p>Technological advances have prompted companies to increasingly rely on automation to streamline production. Armin Granulo and colleagues, however, found that for products with higher symbolic value (those viewed as contributing to individual self-expression), consumers prefer products made by humans rather than by robots, likely because human-made products are more strongly associated with uniqueness. <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">When considering automation, therefore, companies&mdash;especially those specializing in products of symbolic value&mdash;should weigh trade-offs between efficiency gains and consumer preferences.</span></p>",
+    "keys": [
+      "a9174c25-a653-4f66-a099-4562b564fe59"
+    ],
+    "answerOptions": [
+      {
+        "id": "036603ce-a522-4aec-a9d2-838642c4bef1",
+        "content": "<p>It presents evidence supporting the text&rsquo;s argument that consumers prefer products with high symbolic value over products with low symbolic value.</p>"
+      },
+      {
+        "id": "c509b83d-7c4e-4718-b712-cd6c86dec5f4",
+        "content": "<p>It refers to a finding presented in the previous sentence to recommend that companies that value product quality reconsider automating their production processes.&nbsp;</p>"
+      },
+      {
+        "id": "66e6cb06-06ba-4247-843f-82c27576b5c9",
+        "content": "<p>It illustrates the need for additional research to evaluate the claim in the previous sentence that automation affects how consumers rate product uniqueness.</p>"
+      },
+      {
+        "id": "a9174c25-a653-4f66-a099-4562b564fe59",
+        "content": "<p>It emphasizes that a research finding discussed in the text has practical implications that are particularly relevant for businesses making a certain class of product. &nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it best describes the function of the underlined sentence in the text as a whole. The text begins by noting that companies increasingly depend on automation to improve production efficiency. The text then presents Granulo and colleagues&rsquo; finding that consumers think it&rsquo;s preferable for one category of products (those &ldquo;with higher symbolic value&rdquo;) to be human made rather than machine made. The underlined sentence highlights a practical consequence of that finding: companies, especially those specializing in such products, should balance the efficiency of automation against consumer preferences. Thus, the underlined sentence emphasizes that the research finding has practical implications that are especially relevant for businesses making a certain class of product.</p><p>Choice A is incorrect. Although the text indicates that among products with high symbolic value, people prefer those made by humans over those made by machines, it doesn&rsquo;t address whether products with high symbolic value are preferred over those with low symbolic value. Choice B is incorrect because rather than reiterate the finding in the previous sentence&mdash;that people tend to prefer &ldquo;products with higher symbolic value&rdquo; that are human made over those that are machine made&mdash;the underlined sentence instead makes a recommendation to companies that sell such products to carefully consider a potential drawback of making their products with machines. Choice C is incorrect because nothing in the underlined sentence or the text as a whole suggests that additional research is needed to evaluate Granulo and colleagues&rsquo; claim. Moreover, the researchers&rsquo; finding is that consumers prefer &ldquo;products with higher symbolic value&rdquo; to be human made, not that automation affects consumers&rsquo; ratings of how unique products are.</p>",
+    "externalid": "beca0e27-e820-4e49-8647-adebf9c9adf0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.101999+00:00",
+    "modified_time": "2026-09-13T17:10:06.101999+00:00"
+  }
+}

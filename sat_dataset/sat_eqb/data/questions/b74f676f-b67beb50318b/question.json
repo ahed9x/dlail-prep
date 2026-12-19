@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "b74f676f",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "97896a38-0f18-411b-9cdf-1f1767d325f2",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959367,
+    "update_date": 1691007959367,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=b74f676f&external_id=97896a38-0f18-411b-9cdf-1f1767d325f2&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Classical composer Florence Price’s 1927 move to Chicago marked a turning point in her career. It was there that Price premiered her First Symphony—a piece that was praised for blending traditional Romantic motifs with aspects of Black folk music—and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> supportive relationships with other Black artists.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>developing</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>developed</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>to develop</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>having developed</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p><p>Choice A is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice C is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice D is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959367,
+    "external_id": "97896a38-0f18-411b-9cdf-1f1767d325f2",
+    "ibn": null,
+    "pPcc": "SAT#SEC",
+    "primary_class_cd": "SEC",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "program": "SAT",
+    "questionId": "b74f676f",
+    "score_band_range_cd": 6,
+    "skill_cd": "FSS",
+    "skill_desc": "Form, Structure, and Sense",
+    "updateDate": 1691007959367,
+    "uId": "422e5078-9905-43c8-b38b-94104fb1a9c4",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "493227df-5c6d-4ea3-a8ae-94d7bd9ce834",
+    "keys": [
+      "95271b4e-353b-40ae-aeb0-1580b078b8f6"
+    ],
+    "rationale": "<p>Choice B is the best answer. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p><p>Choice A is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice C is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice D is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "97896a38-0f18-411b-9cdf-1f1767d325f2",
+    "stimulus": "<p>Classical composer Florence Price&rsquo;s 1927 move to Chicago marked a turning point in her career. It was there that Price premiered her First Symphony&mdash;a piece that was praised for blending traditional Romantic motifs with aspects of Black folk music&mdash;and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> supportive relationships with other Black artists.</p>",
+    "templateclusterid": "341820e4-d34d-4334-b295-92520d0dd1c6",
+    "parenttemplatename": "OSP-KA-FSS-M003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "2aad4bc4-3dd2-4af1-8fae-4fd1d0184b1b",
+        "content": "<p>developing</p>"
+      },
+      {
+        "id": "95271b4e-353b-40ae-aeb0-1580b078b8f6",
+        "content": "<p>developed</p>"
+      },
+      {
+        "id": "9100707c-ce2f-4443-95f2-163a1d948387",
+        "content": "<p>to develop</p>"
+      },
+      {
+        "id": "26d2689b-7fcb-472a-941c-d7fb761fa910",
+        "content": "<p>having developed</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "493227df-5c6d-4ea3-a8ae-94d7bd9ce834",
+    "keys": [
+      "95271b4e-353b-40ae-aeb0-1580b078b8f6"
+    ],
+    "rationale": "<p>Choice B is the best answer. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p><p>Choice A is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice C is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\" Choice D is incorrect. This choice creates a verb form error. The missing verb is part of the same clause as the verb \"premiered,\" and \"Price\" is the subject of both. So we need the past-tense form \"developed\" in order to match \"premiered.\"</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "97896a38-0f18-411b-9cdf-1f1767d325f2",
+    "stimulus": "<p>Classical composer Florence Price&rsquo;s 1927 move to Chicago marked a turning point in her career. It was there that Price premiered her First Symphony&mdash;a piece that was praised for blending traditional Romantic motifs with aspects of Black folk music&mdash;and <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> supportive relationships with other Black artists.</p>",
+    "templateclusterid": "341820e4-d34d-4334-b295-92520d0dd1c6",
+    "parenttemplatename": "OSP-KA-FSS-M003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "2aad4bc4-3dd2-4af1-8fae-4fd1d0184b1b",
+        "content": "<p>developing</p>"
+      },
+      {
+        "id": "95271b4e-353b-40ae-aeb0-1580b078b8f6",
+        "content": "<p>developed</p>"
+      },
+      {
+        "id": "9100707c-ce2f-4443-95f2-163a1d948387",
+        "content": "<p>to develop</p>"
+      },
+      {
+        "id": "26d2689b-7fcb-472a-941c-d7fb761fa910",
+        "content": "<p>having developed</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.145781+00:00",
+    "modified_time": "2026-09-13T17:10:07.145781+00:00"
+  }
+}

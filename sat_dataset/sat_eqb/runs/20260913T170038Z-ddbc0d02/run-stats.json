@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0.0",
+  "run": {
+    "run_id": "20260913T170038Z-ddbc0d02",
+    "run_label": null,
+    "profile_id": "7ae955d5656c7c22",
+    "root_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb",
+    "restart": false,
+    "save_output": true,
+    "download_assets": true,
+    "download_new": true,
+    "download_failed": true,
+    "continue_on_error": true
+  },
+  "timing": {
+    "started_at_utc": "2026-09-13T17:00:38.722202+00:00",
+    "query_seconds": 1.1488,
+    "state_standards_seconds": 0.0,
+    "digital_payload_prefetch_seconds": 0.406,
+    "processing_seconds": 0.1127,
+    "finished_at_utc": "2026-09-13T17:00:40.400974+00:00",
+    "total_seconds": 2.0418
+  },
+  "selection": {
+    "available_count": 287,
+    "requested_count": 10,
+    "candidate_count": 10,
+    "skipped_success_count": 0,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 10,
+    "processed_count": 10,
+    "success_count": 10,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "sources": {
+    "digital": 10,
+    "legacy": 0
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Information and Ideas": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 10
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Information and Ideas": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 10
+      },
+      "by_question_type": {
+        "mcq": 10
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 1,
+    "total_bytes": 12961,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0,
+      "inline_svg": 1
+    }
+  },
+  "bytes": {
+    "record_json_total": 161196,
+    "content_html_total": 34803,
+    "raw_table_row_total": 3911,
+    "raw_detail_payload_total": 54798,
+    "written_question_json_total": 170381,
+    "written_question_html_total": 63812,
+    "written_question_markdown_total": 44736
+  },
+  "dataset": {
+    "new_count": 10,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 20
+  },
+  "parsing": {
+    "warnings_count": 0
+  },
+  "todo": {
+    "total_items": 2,
+    "new_signatures": 1,
+    "unique_signatures_in_run": 1,
+    "by_category": {
+      "new_table_row_fields": 2
+    },
+    "by_severity": {
+      "info": 2
+    }
+  },
+  "progress": {
+    "checkpoints_written": 23
+  },
+  "requests": {
+    "max_requests_per_second": 3.0,
+    "min_request_interval_seconds": 0.3333333333333333,
+    "throttle_sleep_seconds": 0.0,
+    "total": 2,
+    "failed": 0,
+    "response_bytes_total": 773622,
+    "by_endpoint": {
+      "get_questions": {
+        "count": 1,
+        "failed": 0,
+        "total_seconds": 1.140254,
+        "response_bytes": 718813
+      },
+      "pdf_download": {
+        "count": 1,
+        "failed": 0,
+        "total_seconds": 0.405644,
+        "response_bytes": 54809
+      }
+    },
+    "status_codes": {
+      "200": 2
+    }
+  }
+}

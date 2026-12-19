@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "progress_version": "1.0.0",
+  "run_id": "20260913T170038Z-ddbc0d02",
+  "profile_id": "7ae955d5656c7c22",
+  "stage": "completed",
+  "updated_at_utc": "2026-09-13T17:00:40.415478+00:00",
+  "selection": {
+    "available_count": 287,
+    "requested_count": 10,
+    "candidate_count": 10,
+    "skipped_success_count": 0,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 10,
+    "processed_count": 10,
+    "success_count": 10,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Information and Ideas": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 10
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Information and Ideas": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 10
+      },
+      "by_question_type": {
+        "mcq": 10
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 1,
+    "total_bytes": 12961,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0,
+      "inline_svg": 1
+    }
+  },
+  "bytes": {
+    "record_json_total": 161196,
+    "content_html_total": 34803,
+    "raw_table_row_total": 3911,
+    "raw_detail_payload_total": 54798,
+    "written_question_json_total": 170381,
+    "written_question_html_total": 63812,
+    "written_question_markdown_total": 44736
+  },
+  "dataset": {
+    "new_count": 10,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 20
+  },
+  "todo": {
+    "total_items": 2,
+    "unique_signatures_in_run": 1
+  },
+  "current": {
+    "question_key": null,
+    "question_id": null,
+    "position": null,
+    "total_candidates": null
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "8e6a96f5",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "ef04c69f-74f8-42c4-8bb2-134c821a17f5",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=8e6a96f5&external_id=ef04c69f-74f8-42c4-8bb2-134c821a17f5&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Duckweed is a small freshwater plant that is often exposed to zinc pollution. Sofia Vámos and colleagues collected samples of four duckweed ecotypes (genetically and geographically distinct populations within a species), along with water from each ecotype’s habitat. Hypothesizing that each ecotype is adapted to its local conditions in ways that bolster its growth and resistance to pollutants, the researchers grew each ecotype in all four water samples and with three levels of zinc (none, low, high). (The researchers did not replicate local differences in light or temperature.) They found that the ecotypes grew equally well in all four water samples and that adding zinc consistently enhanced growth, regardless of concentration, suggesting that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>while the ecotypes are genetically and geographically distinct, those differences do not represent adaptations to local environmental conditions.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>there may not be significant differences in the water that each ecotype inhabits, but there are significant differences in each ecotype’s resistance to zinc pollution.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>if each ecotype is indeed locally adapted as the researchers hypothesized, those adaptations are to other environmental conditions than the water each ecotype inhabits.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>although the researchers’ hypothesis does not appear to be supported, this may be because the levels of zinc exposure the plants in the experiment received did not match their exposure in their natural environments.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it most logically completes the text’s discussion of Vámos and colleagues’ experiment with four duckweed ecotypes. According to the text, the researchers hypothesized that each ecotype is adapted to its local habitat in ways that help it grow more effectively and better tolerate pollutants. To test this, they grew each ecotype in water collected from all four habitats and exposed them to three different zinc levels. If the hypothesis were correct, each ecotype would be expected to thrive more in water from its own habitat than in the other waters and to respond to zinc levels differently depending on the level of zinc pollution in its home environment. However, the results showed that every ecotype grew just as well in every water sample, and that zinc boosted growth the same way across all ecotypes no matter the concentration. In other words, the experiment found no evidence that these ecotypes have specifically adapted to their local water or their local zinc exposure. It follows, then, that if each ecotype is actually locally adapted, it is adapted not to the water conditions in its habitat but to other environmental factors—such as local light or temperature levels, which the text notes the researchers didn’t account for in their experiment.</p><p>Choice A is incorrect because the findings presented in the text suggest only that the ecotypes’ genetic and geographic differences don’t represent adaptations to local water conditions and zinc levels, not that the differences don’t represent adaptations to <em>any</em> local environmental conditions. Indeed, the text notes that the researchers didn’t account for light or temperature levels in each habitat, suggesting the possibility that the ecotypes are adapted to those or other local environmental factors. Choice B is incorrect because it contradicts the findings presented in the text. The text states that zinc consistently enhanced growth regardless of concentration, meaning the ecotypes all responded similarly to zinc. This uniform response indicates there <em>aren’t</em> significant differences in their resistance to zinc pollution. Choice D is incorrect because the findings presented in the text don’t demonstrate that the researchers’ hypothesis of local adaptation isn’t supported. That the ecotypes grew equally well in all of the water samples and equally benefited from added zinc at all levels, regardless of zinc levels in their natural environments, suggests only that the ecotypes aren’t adapted to their local water conditions and zinc levels; these findings don’t rule out the possibility that the ecotypes are adapted to other local factors in their habitats, such as light or temperature (which the text notes the researchers didn’t examine).</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#INI",
+    "questionId": "8e6a96f5",
+    "skill_cd": "INF",
+    "child_name": "OSP-140-INF-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Inferences",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "ef04c69f-74f8-42c4-8bb2-134c821a17f5",
+    "primary_class_cd": "INI",
+    "uId": "25f2b53a-d0f5-4a52-a438-113a03632987",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Duckweed is a small freshwater plant that is often exposed to zinc pollution. Sofia V&aacute;mos and colleagues collected samples of four duckweed ecotypes (genetically and geographically distinct populations within a species), along with water from each ecotype&rsquo;s habitat. Hypothesizing that each ecotype is adapted to its local conditions in ways that bolster its growth and resistance to pollutants, the researchers grew each ecotype in all four water samples and with three levels of zinc (none, low, high). (The researchers did not replicate local differences in light or temperature.) They found that the ecotypes grew equally well in all four water samples and that adding zinc consistently enhanced growth, regardless of concentration, suggesting that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "c46c3762-506f-4d5f-a91a-ca9d972e06dc"
+    ],
+    "answerOptions": [
+      {
+        "id": "7dcf6e85-ad88-4ad2-a239-6a2afbd04871",
+        "content": "<p>while the ecotypes are genetically and geographically distinct, those differences do not represent adaptations to local environmental conditions.</p>"
+      },
+      {
+        "id": "61c88698-9a10-4310-995d-9078e2c24371",
+        "content": "<p>there may not be significant differences in the water that each ecotype inhabits, but there are significant differences in each ecotype&rsquo;s resistance to zinc pollution.</p>"
+      },
+      {
+        "id": "c46c3762-506f-4d5f-a91a-ca9d972e06dc",
+        "content": "<p>if each ecotype is indeed locally adapted as the researchers hypothesized, those adaptations are to other environmental conditions than the water each ecotype inhabits.</p>"
+      },
+      {
+        "id": "db249e5a-ea33-4d70-a948-36c1cd864717",
+        "content": "<p>although the researchers&rsquo; hypothesis does not appear to be supported, this may be because the levels of zinc exposure the plants in the experiment received did not match their exposure in their natural environments.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of V&aacute;mos and colleagues&rsquo; experiment with four duckweed ecotypes. According to the text, the researchers hypothesized that each ecotype is adapted to its local habitat in ways that help it grow more effectively and better tolerate pollutants. To test this, they grew each ecotype in water collected from all four habitats and exposed them to three different zinc levels. If the hypothesis were correct, each ecotype would be expected to thrive more in water from its own habitat than in the other waters and to respond to zinc levels differently depending on the level of zinc pollution in its home environment. However, the results showed that every ecotype grew just as well in every water sample, and that zinc boosted growth the same way across all ecotypes no matter the concentration. In other words, the experiment found no evidence that these ecotypes have specifically adapted to their local water or their local zinc exposure. It follows, then, that if each ecotype is actually locally adapted, it is adapted not to the water conditions in its habitat but to other environmental factors&mdash;such as local light or temperature levels, which the text notes the researchers didn&rsquo;t account for in their experiment.</p><p>Choice A is incorrect because the findings presented in the text suggest only that the ecotypes&rsquo; genetic and geographic differences don&rsquo;t represent adaptations to local water conditions and zinc levels, not that the differences don&rsquo;t represent adaptations to <em>any</em> local environmental conditions. Indeed, the text notes that the researchers didn&rsquo;t account for light or temperature levels in each habitat, suggesting the possibility that the ecotypes are adapted to those or other local environmental factors. Choice B is incorrect because it contradicts the findings presented in the text. The text states that zinc consistently enhanced growth regardless of concentration, meaning the ecotypes all responded similarly to zinc. This uniform response indicates there <em>aren&rsquo;t</em> significant differences in their resistance to zinc pollution. Choice D is incorrect because the findings presented in the text don&rsquo;t demonstrate that the researchers&rsquo; hypothesis of local adaptation isn&rsquo;t supported. That the ecotypes grew equally well in all of the water samples and equally benefited from added zinc at all levels, regardless of zinc levels in their natural environments, suggests only that the ecotypes aren&rsquo;t adapted to their local water conditions and zinc levels; these findings don&rsquo;t rule out the possibility that the ecotypes are adapted to other local factors in their habitats, such as light or temperature (which the text notes the researchers didn&rsquo;t examine).</p>",
+    "externalid": "ef04c69f-74f8-42c4-8bb2-134c821a17f5",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Duckweed is a small freshwater plant that is often exposed to zinc pollution. Sofia V&aacute;mos and colleagues collected samples of four duckweed ecotypes (genetically and geographically distinct populations within a species), along with water from each ecotype&rsquo;s habitat. Hypothesizing that each ecotype is adapted to its local conditions in ways that bolster its growth and resistance to pollutants, the researchers grew each ecotype in all four water samples and with three levels of zinc (none, low, high). (The researchers did not replicate local differences in light or temperature.) They found that the ecotypes grew equally well in all four water samples and that adding zinc consistently enhanced growth, regardless of concentration, suggesting that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "c46c3762-506f-4d5f-a91a-ca9d972e06dc"
+    ],
+    "answerOptions": [
+      {
+        "id": "7dcf6e85-ad88-4ad2-a239-6a2afbd04871",
+        "content": "<p>while the ecotypes are genetically and geographically distinct, those differences do not represent adaptations to local environmental conditions.</p>"
+      },
+      {
+        "id": "61c88698-9a10-4310-995d-9078e2c24371",
+        "content": "<p>there may not be significant differences in the water that each ecotype inhabits, but there are significant differences in each ecotype&rsquo;s resistance to zinc pollution.</p>"
+      },
+      {
+        "id": "c46c3762-506f-4d5f-a91a-ca9d972e06dc",
+        "content": "<p>if each ecotype is indeed locally adapted as the researchers hypothesized, those adaptations are to other environmental conditions than the water each ecotype inhabits.</p>"
+      },
+      {
+        "id": "db249e5a-ea33-4d70-a948-36c1cd864717",
+        "content": "<p>although the researchers&rsquo; hypothesis does not appear to be supported, this may be because the levels of zinc exposure the plants in the experiment received did not match their exposure in their natural environments.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of V&aacute;mos and colleagues&rsquo; experiment with four duckweed ecotypes. According to the text, the researchers hypothesized that each ecotype is adapted to its local habitat in ways that help it grow more effectively and better tolerate pollutants. To test this, they grew each ecotype in water collected from all four habitats and exposed them to three different zinc levels. If the hypothesis were correct, each ecotype would be expected to thrive more in water from its own habitat than in the other waters and to respond to zinc levels differently depending on the level of zinc pollution in its home environment. However, the results showed that every ecotype grew just as well in every water sample, and that zinc boosted growth the same way across all ecotypes no matter the concentration. In other words, the experiment found no evidence that these ecotypes have specifically adapted to their local water or their local zinc exposure. It follows, then, that if each ecotype is actually locally adapted, it is adapted not to the water conditions in its habitat but to other environmental factors&mdash;such as local light or temperature levels, which the text notes the researchers didn&rsquo;t account for in their experiment.</p><p>Choice A is incorrect because the findings presented in the text suggest only that the ecotypes&rsquo; genetic and geographic differences don&rsquo;t represent adaptations to local water conditions and zinc levels, not that the differences don&rsquo;t represent adaptations to <em>any</em> local environmental conditions. Indeed, the text notes that the researchers didn&rsquo;t account for light or temperature levels in each habitat, suggesting the possibility that the ecotypes are adapted to those or other local environmental factors. Choice B is incorrect because it contradicts the findings presented in the text. The text states that zinc consistently enhanced growth regardless of concentration, meaning the ecotypes all responded similarly to zinc. This uniform response indicates there <em>aren&rsquo;t</em> significant differences in their resistance to zinc pollution. Choice D is incorrect because the findings presented in the text don&rsquo;t demonstrate that the researchers&rsquo; hypothesis of local adaptation isn&rsquo;t supported. That the ecotypes grew equally well in all of the water samples and equally benefited from added zinc at all levels, regardless of zinc levels in their natural environments, suggests only that the ecotypes aren&rsquo;t adapted to their local water conditions and zinc levels; these findings don&rsquo;t rule out the possibility that the ecotypes are adapted to other local factors in their habitats, such as light or temperature (which the text notes the researchers didn&rsquo;t examine).</p>",
+    "externalid": "ef04c69f-74f8-42c4-8bb2-134c821a17f5",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.389446+00:00",
+    "modified_time": "2026-09-13T17:10:04.389446+00:00"
+  }
+}

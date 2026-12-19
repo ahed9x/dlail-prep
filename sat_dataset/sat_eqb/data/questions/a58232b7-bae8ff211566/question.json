@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "question_id": "a58232b7",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "5f865b4c-8ea2-42c5-aae5-8d455a024fd0",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117017718,
+    "update_date": 1755117017718,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=a58232b7&external_id=5f865b4c-8ea2-42c5-aae5-8d455a024fd0&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">The functions <math alttext=\"g\"><mi>g</mi>\n</math> and <math alttext=\"h\"><mi>h</mi>\n</math> are defined by the given equations, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>≥</mo><mn>0</mn></math>. Which of the following equations displays, as a constant or coefficient, the minimum value of the function it defines, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>≥</mo><mn>0</mn></math>?</p>\n<ol style=\"list-style-type: upper-roman;\">\n<li style=\"text-align: left;\"><math alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><mrow><mo>(</mo><mn>1.16</mn><mo>)</mo></mrow><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math></li>\n<li style=\"text-align: left;\"><math alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math></li>\n</ol>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> only</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">II</span> only</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> and <span data-ssml-say-as=\"characters\">II</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p style=\"text-align: left;\">Neither <span data-ssml-say-as=\"characters\">I</span> nor <span data-ssml-say-as=\"characters\">II</span></p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is correct. A function defined by an equation in the form <math alttext=\"f left parenthesis x right parenthesis equals a left parenthesis b right parenthesis Superscript x plus h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mi>a</mi><msup><mrow><mo>(</mo><mi>b</mi><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow></msup></math>, where <math alttext=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi></math>, <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math>, and <math alttext=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi></math> are positive constants and <math alttext=\"x greater than or equals 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>≥</mo><mn>0</mn></math>, has a minimum value of <math alttext=\"f left parenthesis 0 right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>f</mi><mo>(</mo><mn>0</mn><mo>)</mo></math>. It's given that function <math alttext=\"g\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi></math> is defined by <math alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><mrow><mo>(</mo><mn>1.16</mn><mo>)</mo></mrow><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>, which is equivalent to <math alttext=\"g left parenthesis x right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript x plus 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>20.88</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>. Substituting <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math> for <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> in this equation yields <math alttext=\"g left parenthesis 0 right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript 0 plus 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mn>20.88</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mn>0</mn><mo>+</mo><mn>2</mn></mrow></msup></math>, or <math alttext=\"g left parenthesis 0 right parenthesis equals 40.9248\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>40.9248</mn></math>. Therefore, the minimum value of <math alttext=\"g left parenthesis x right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math alttext=\"40.9248\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>40.9248</mn></math>, so <math alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>g</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><mrow><mo>(</mo><mn>1.16</mn><mo>)</mo></mrow><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. It's also given that function <math alttext=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi></math> is defined by <math alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math>. Substituting <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math> for <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> in this equation yields <math alttext=\"h left parenthesis 0 right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript 0 plus 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mo>=</mo><mn>18</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mn>0</mn><mo>+</mo><mn>4</mn></mrow></msup></math>, or <math alttext=\"h left parenthesis 0 right parenthesis equals 69.1488\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>69.1488</mn></math>. Therefore, the minimum value of <math alttext=\"h left parenthesis x right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math alttext=\"69.1488\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>69.1488</mn></math>, so <math alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mn>18</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. Therefore, neither I nor II displays, as a constant or coefficient, the minimum value of the function it defines, where <math alttext=\"x greater than or equals 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi><mo>≥</mo><mn>0</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117017718,
+    "pPcc": "SAT#P",
+    "questionId": "a58232b7",
+    "skill_cd": "P.C.",
+    "score_band_range_cd": 7,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1755117017718,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "5f865b4c-8ea2-42c5-aae5-8d455a024fd0",
+    "primary_class_cd": "P",
+    "uId": "f166253f-aa33-46e5-84fa-27e5e1de5714",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">The functions <math alttext=\"g\"><mi>g</mi>\n</math> and <math alttext=\"h\"><mi>h</mi>\n</math> are defined by the given equations, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>. Which of the following equations displays, as a constant or coefficient, the minimum value of the function it defines, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>?</p>\n<ol style=\"list-style-type: upper-roman;\">\n<li style=\"text-align: left;\"><math alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math></li>\n<li style=\"text-align: left;\"><math alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math></li>\n</ol>",
+    "keys": [
+      "a6615bbc-ab48-487f-9758-c5ae3d161670"
+    ],
+    "answerOptions": [
+      {
+        "id": "9931d2ac-64b3-4b02-ab50-f559c729fb6b",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> only</p>"
+      },
+      {
+        "id": "86142726-f005-43f8-9c57-d9dea37c3f85",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">II</span> only</p>"
+      },
+      {
+        "id": "64deaa0c-5586-4444-8258-4c147254b93e",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> and <span data-ssml-say-as=\"characters\">II</span></p>"
+      },
+      {
+        "id": "a6615bbc-ab48-487f-9758-c5ae3d161670",
+        "content": "<p style=\"text-align: left;\">Neither <span data-ssml-say-as=\"characters\">I</span> nor <span data-ssml-say-as=\"characters\">II</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice D is correct. A function defined by an equation in the form <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis equals a left parenthesis b right parenthesis Superscript x plus h\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mi>a</mi><msup><mfenced><mi>b</mi></mfenced><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow></msup></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> are positive constants and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>, has a minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mo>(</mo><mn>0</mn><mo>)</mo></math>. It's given that function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g\"><mi>g</mi></math> is defined by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>, which is equivalent to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>20.88</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis 0 right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript 0 plus 2\"><mi>g</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>20.88</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mn>0</mn><mo>+</mo><mn>2</mn></mrow></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis 0 right parenthesis equals 40.9248\"><mi>g</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>40.9248</mn></math>. Therefore, the minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis\"><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"40.9248\"><mn>40.9248</mn></math>, so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. It's also given that function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> is defined by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis 0 right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript 0 plus 4\"><mi>h</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mn>0</mn><mo>+</mo><mn>4</mn></mrow></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis 0 right parenthesis equals 69.1488\"><mi>h</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>69.1488</mn></math>. Therefore, the minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis\"><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"69.1488\"><mn>69.1488</mn></math>, so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. Therefore, neither I nor II displays, as a constant or coefficient, the minimum value of the function it defines, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "5f865b4c-8ea2-42c5-aae5-8d455a024fd0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">The functions <math alttext=\"g\"><mi>g</mi>\n</math> and <math alttext=\"h\"><mi>h</mi>\n</math> are defined by the given equations, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>. Which of the following equations displays, as a constant or coefficient, the minimum value of the function it defines, where <math alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>?</p>\n<ol style=\"list-style-type: upper-roman;\">\n<li style=\"text-align: left;\"><math alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math></li>\n<li style=\"text-align: left;\"><math alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math></li>\n</ol>",
+    "keys": [
+      "a6615bbc-ab48-487f-9758-c5ae3d161670"
+    ],
+    "answerOptions": [
+      {
+        "id": "9931d2ac-64b3-4b02-ab50-f559c729fb6b",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> only</p>"
+      },
+      {
+        "id": "86142726-f005-43f8-9c57-d9dea37c3f85",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">II</span> only</p>"
+      },
+      {
+        "id": "64deaa0c-5586-4444-8258-4c147254b93e",
+        "content": "<p style=\"text-align: left;\"><span data-ssml-say-as=\"characters\">I</span> and <span data-ssml-say-as=\"characters\">II</span></p>"
+      },
+      {
+        "id": "a6615bbc-ab48-487f-9758-c5ae3d161670",
+        "content": "<p style=\"text-align: left;\">Neither <span data-ssml-say-as=\"characters\">I</span> nor <span data-ssml-say-as=\"characters\">II</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice D is correct. A function defined by an equation in the form <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis x right parenthesis equals a left parenthesis b right parenthesis Superscript x plus h\"><mi>f</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mi>a</mi><msup><mfenced><mi>b</mi></mfenced><mrow><mi>x</mi><mo>+</mo><mi>h</mi></mrow></msup></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> are positive constants and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>, has a minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"f left parenthesis 0 right parenthesis\"><mi>f</mi><mo>(</mo><mn>0</mn><mo>)</mo></math>. It's given that function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g\"><mi>g</mi></math> is defined by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>, which is equivalent to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>20.88</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis 0 right parenthesis equals 20.88 left parenthesis 1.4 right parenthesis Superscript 0 plus 2\"><mi>g</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>20.88</mn><msup><mrow><mo>(</mo><mn>1.4</mn><mo>)</mo></mrow><mrow><mn>0</mn><mo>+</mo><mn>2</mn></mrow></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis 0 right parenthesis equals 40.9248\"><mi>g</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>40.9248</mn></math>. Therefore, the minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis\"><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"40.9248\"><mn>40.9248</mn></math>, so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"g left parenthesis x right parenthesis equals 18 left parenthesis 1.16 right parenthesis left parenthesis 1.4 right parenthesis Superscript x plus 2\"><mi>g</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><mfenced><mn>1.16</mn></mfenced><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>2</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. It's also given that function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> is defined by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis 0 right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript 0 plus 4\"><mi>h</mi><mfenced><mn>0</mn></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mn>0</mn><mo>+</mo><mn>4</mn></mrow></msup></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis 0 right parenthesis equals 69.1488\"><mi>h</mi><mo>(</mo><mn>0</mn><mo>)</mo><mo>=</mo><mn>69.1488</mn></math>. Therefore, the minimum value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis\"><mi>h</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"69.1488\"><mn>69.1488</mn></math>, so <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis x right parenthesis equals 18 left parenthesis 1.4 right parenthesis Superscript x plus 4\"><mi>h</mi><mfenced><mi>x</mi></mfenced><mo>=</mo><mn>18</mn><msup><mfenced><mn>1.4</mn></mfenced><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></msup></math> doesn't display its minimum value as a constant or coefficient. Therefore, neither I nor II displays, as a constant or coefficient, the minimum value of the function it defines, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x greater than or equals 0\"><mi>x</mi><mo>&#8805;</mo><mn>0</mn></math>.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice B is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>",
+    "externalid": "5f865b4c-8ea2-42c5-aae5-8d455a024fd0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:30.875578+00:00",
+    "modified_time": "2026-09-13T17:09:30.875578+00:00"
+  }
+}

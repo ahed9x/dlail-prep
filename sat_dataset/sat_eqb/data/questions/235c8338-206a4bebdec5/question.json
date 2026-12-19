@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "235c8338",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "d4b00003-4eaa-4d82-94d2-8be9b0ad4e83",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=235c8338&external_id=d4b00003-4eaa-4d82-94d2-8be9b0ad4e83&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>That the expansionist appetites of colonial European powers had their sights set on his country was evident to Siam’s King <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deterring those ambitions through international diplomacy and domestic reform was perhaps his foremost achievement. Though his reign ended roughly twenty years before Siam became known by its modern name of Thailand, King Chulalongkorn is often credited with ushering the nation into modernity.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">;</span></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Chulalongkorn that</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Chulalongkorn</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (“That...Chulalongkorn”) and the second main clause (“deterring...achievement”).</p><p>Choice B is incorrect. Using the conjunction “that” to introduce “deterring...achievement” as a subordinate element of the main clause (“That...Chulalongkorn”) results in a confusing and ungrammatical sentence. Choice C is incorrect because it results in a comma splice. Without a conjunction following it, a comma can’t be used in this way to join two main clauses. Choice D is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#SEC",
+    "questionId": "235c8338",
+    "skill_cd": "BOU",
+    "child_name": "OSP-034-SEC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Boundaries",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "d4b00003-4eaa-4d82-94d2-8be9b0ad4e83",
+    "primary_class_cd": "SEC",
+    "uId": "876ce2f6-e207-43fc-8bef-25503368dbb2",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>That the expansionist appetites of colonial European powers had their sights set on his country was evident to Siam&rsquo;s King <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deterring those ambitions through international diplomacy and domestic reform was perhaps his foremost achievement. Though his reign ended roughly twenty years before Siam became known by its modern name of Thailand, King Chulalongkorn is often credited with ushering the nation into modernity.</p>",
+    "keys": [
+      "b67ccd20-0c35-4a23-9b04-16da1d961c20"
+    ],
+    "answerOptions": [
+      {
+        "id": "b67ccd20-0c35-4a23-9b04-16da1d961c20",
+        "content": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">;</span></p>"
+      },
+      {
+        "id": "694c95ea-493b-42dc-8250-a7125781a4ff",
+        "content": "<p>Chulalongkorn that</p>"
+      },
+      {
+        "id": "27db80e1-d3af-46a6-920b-b1d4b404ca16",
+        "content": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ffee88d7-385c-4979-ba22-9dbe6fd64bae",
+        "content": "<p>Chulalongkorn</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (&ldquo;That...Chulalongkorn&rdquo;) and the second main clause (&ldquo;deterring...achievement&rdquo;).</p><p>Choice B is incorrect. Using the conjunction &ldquo;that&rdquo; to introduce &ldquo;deterring...achievement&rdquo; as a subordinate element of the main clause (&ldquo;That...Chulalongkorn&rdquo;) results in a confusing and ungrammatical sentence. Choice C is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "externalid": "d4b00003-4eaa-4d82-94d2-8be9b0ad4e83",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>That the expansionist appetites of colonial European powers had their sights set on his country was evident to Siam&rsquo;s King <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deterring those ambitions through international diplomacy and domestic reform was perhaps his foremost achievement. Though his reign ended roughly twenty years before Siam became known by its modern name of Thailand, King Chulalongkorn is often credited with ushering the nation into modernity.</p>",
+    "keys": [
+      "b67ccd20-0c35-4a23-9b04-16da1d961c20"
+    ],
+    "answerOptions": [
+      {
+        "id": "b67ccd20-0c35-4a23-9b04-16da1d961c20",
+        "content": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">;</span></p>"
+      },
+      {
+        "id": "694c95ea-493b-42dc-8250-a7125781a4ff",
+        "content": "<p>Chulalongkorn that</p>"
+      },
+      {
+        "id": "27db80e1-d3af-46a6-920b-b1d4b404ca16",
+        "content": "<p>Chulalongkorn<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ffee88d7-385c-4979-ba22-9dbe6fd64bae",
+        "content": "<p>Chulalongkorn</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. This choice uses a semicolon in a conventional way to join the first main clause (&ldquo;That...Chulalongkorn&rdquo;) and the second main clause (&ldquo;deterring...achievement&rdquo;).</p><p>Choice B is incorrect. Using the conjunction &ldquo;that&rdquo; to introduce &ldquo;deterring...achievement&rdquo; as a subordinate element of the main clause (&ldquo;That...Chulalongkorn&rdquo;) results in a confusing and ungrammatical sentence. Choice C is incorrect because it results in a comma splice. Without a conjunction following it, a comma can&rsquo;t be used in this way to join two main clauses. Choice D is incorrect because it results in a run-on sentence. The two main clauses are fused without punctuation and/or a conjunction.</p>",
+    "externalid": "d4b00003-4eaa-4d82-94d2-8be9b0ad4e83",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.548820+00:00",
+    "modified_time": "2026-09-13T17:10:07.548820+00:00"
+  }
+}

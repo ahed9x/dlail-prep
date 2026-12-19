@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "5ef9fc48",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "d3e0c118-8d35-4130-945e-74f9c2cf9b27",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=5ef9fc48&external_id=d3e0c118-8d35-4130-945e-74f9c2cf9b27&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In biology, many initially disordered systems will naturally move toward greater order according to the principle of self-organization, a conceptual framework for pattern <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> biologists believe can be used to explain a range of organic phenomena, from population dynamics to the sociality of bees and ants.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>formation<span data-ssml-say-as=\"characters\">,</span> that some</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>formation<span data-ssml-say-as=\"characters\">.</span> Some</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>formation that some</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>formation<span data-ssml-say-as=\"characters\">;</span> some</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The convention being tested is the use and punctuation of an integrated relative clause. In this choice, the relative pronoun “that” is used to create an integrated relative clause that modifies the preceding noun phrase “a conceptual framework for pattern formation.” No punctuation is necessary between the noun phrase and the relative clause because the relative clause is supplying essential information about the framework.</p><p>Choice A is incorrect because no punctuation is needed between the noun phrase (“a conceptual…formation”) and the integrated relative clause beginning with “that.” Choice B is incorrect because it results in a confusing and ungrammatical sentence. Choice D is incorrect because it results in an ungrammatical sentence. A semicolon is used to join two main clauses or items in a complex series, and what follows “formation” is neither of these.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#SEC",
+    "questionId": "5ef9fc48",
+    "skill_cd": "BOU",
+    "child_name": "OSP-904-SEC-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "d3e0c118-8d35-4130-945e-74f9c2cf9b27",
+    "primary_class_cd": "SEC",
+    "uId": "3340027a-16c6-4c49-b266-e3c98429666a",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In biology, many initially disordered systems will naturally move toward greater order according to the principle of self-organization, a conceptual framework for pattern <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> biologists believe can be used to explain a range of organic phenomena, from population dynamics to the sociality of bees and ants.</p>",
+    "keys": [
+      "2ec1a01d-f66f-4966-8deb-373593ab7389"
+    ],
+    "answerOptions": [
+      {
+        "id": "4012c17e-6212-4300-9e7a-f6f6f4e2c16a",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">,</span> that some</p>"
+      },
+      {
+        "id": "109517d8-e22e-4b5a-a5f8-71e19f9b166a",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">.</span> Some</p>"
+      },
+      {
+        "id": "2ec1a01d-f66f-4966-8deb-373593ab7389",
+        "content": "<p>formation that some</p>"
+      },
+      {
+        "id": "7b1fdc7a-3690-4ed0-bc5a-86ff49f6ef8c",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">;</span> some</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use and punctuation of an integrated relative clause. In this choice, the relative pronoun &ldquo;that&rdquo; is used to create an integrated relative clause that modifies the preceding noun phrase &ldquo;a conceptual framework for pattern formation.&rdquo; No punctuation is necessary between the noun phrase and the relative clause because the relative clause is supplying essential information about the framework.</p><p>Choice A is incorrect because no punctuation is needed between the noun phrase (&ldquo;a conceptual&hellip;formation&rdquo;) and the integrated relative clause beginning with &ldquo;that.&rdquo; Choice B is incorrect because it results in a confusing and ungrammatical sentence. Choice D is incorrect because it results in an ungrammatical sentence. A semicolon is used to join two main clauses or items in a complex series, and what follows &ldquo;formation&rdquo; is neither of these.</p>",
+    "externalid": "d3e0c118-8d35-4130-945e-74f9c2cf9b27",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In biology, many initially disordered systems will naturally move toward greater order according to the principle of self-organization, a conceptual framework for pattern <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> biologists believe can be used to explain a range of organic phenomena, from population dynamics to the sociality of bees and ants.</p>",
+    "keys": [
+      "2ec1a01d-f66f-4966-8deb-373593ab7389"
+    ],
+    "answerOptions": [
+      {
+        "id": "4012c17e-6212-4300-9e7a-f6f6f4e2c16a",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">,</span> that some</p>"
+      },
+      {
+        "id": "109517d8-e22e-4b5a-a5f8-71e19f9b166a",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">.</span> Some</p>"
+      },
+      {
+        "id": "2ec1a01d-f66f-4966-8deb-373593ab7389",
+        "content": "<p>formation that some</p>"
+      },
+      {
+        "id": "7b1fdc7a-3690-4ed0-bc5a-86ff49f6ef8c",
+        "content": "<p>formation<span data-ssml-say-as=\"characters\">;</span> some</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use and punctuation of an integrated relative clause. In this choice, the relative pronoun &ldquo;that&rdquo; is used to create an integrated relative clause that modifies the preceding noun phrase &ldquo;a conceptual framework for pattern formation.&rdquo; No punctuation is necessary between the noun phrase and the relative clause because the relative clause is supplying essential information about the framework.</p><p>Choice A is incorrect because no punctuation is needed between the noun phrase (&ldquo;a conceptual&hellip;formation&rdquo;) and the integrated relative clause beginning with &ldquo;that.&rdquo; Choice B is incorrect because it results in a confusing and ungrammatical sentence. Choice D is incorrect because it results in an ungrammatical sentence. A semicolon is used to join two main clauses or items in a complex series, and what follows &ldquo;formation&rdquo; is neither of these.</p>",
+    "externalid": "d3e0c118-8d35-4130-945e-74f9c2cf9b27",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.062123+00:00",
+    "modified_time": "2026-09-13T17:10:07.062123+00:00"
+  }
+}

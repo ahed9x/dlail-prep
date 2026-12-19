@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "progress_version": "1.0.0",
+  "run_id": "20260913T170032Z-adc055ef",
+  "profile_id": "cd935daee08c9186",
+  "stage": "completed",
+  "updated_at_utc": "2026-09-13T17:00:37.723955+00:00",
+  "selection": {
+    "available_count": 340,
+    "requested_count": 10,
+    "candidate_count": 10,
+    "skipped_success_count": 0,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 10,
+    "processed_count": 10,
+    "success_count": 10,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Algebra": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 6,
+        "legacy": 4
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Algebra": 10
+      },
+      "by_difficulty": {
+        "Hard": 10
+      },
+      "by_source": {
+        "digital": 6,
+        "legacy": 4
+      },
+      "by_question_type": {
+        "spr": 4,
+        "SPR": 1,
+        "mcq": 2,
+        "Multiple Choice": 3
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 35,
+    "total_bytes": 52869,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 34,
+      "inline_svg": 1
+    }
+  },
+  "bytes": {
+    "record_json_total": 353224,
+    "content_html_total": 54007,
+    "raw_table_row_total": 3734,
+    "raw_detail_payload_total": 123362,
+    "written_question_json_total": 361881,
+    "written_question_html_total": 80664,
+    "written_question_markdown_total": 28485
+  },
+  "dataset": {
+    "new_count": 10,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 10
+  },
+  "todo": {
+    "total_items": 0,
+    "unique_signatures_in_run": 0
+  },
+  "current": {
+    "question_key": null,
+    "question_id": null,
+    "position": null,
+    "total_candidates": null
+  }
+}

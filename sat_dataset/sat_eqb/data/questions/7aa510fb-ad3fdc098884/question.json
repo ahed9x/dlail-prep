@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "7aa510fb",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Central Ideas and Details",
+    "skill_code": "CID",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "90058464-79d7-422d-a91c-e84729445f02",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=7aa510fb&external_id=90058464-79d7-422d-a91c-e84729445f02&domain=Information+and+Ideas&domain_code=INI&skill_code=CID&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In their meta-analysis of research on advergames (video games developed to promote products or services), Zeph M.C. van Berlo et al. confirm that such games, though they can elicit player interest, may not facilitate subsequent recall of product and brand information. This phenomenon can be explained by the finite nature of cognitive capacity as it is articulated in Annie Lang’s limited capacity model of motivated mediated message processing. In this case, players’ cognitive resources are directed foremost toward the advergame’s mechanics, leaving little or no capacity for encoding and storing the information the advertiser intends to be salient.</p>",
+    "stem_html": "<p>Which choice best states the main idea of the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The limited capacity model of motivated mediated message processing developed by Lang provides a means of explaining the finding by van Berlo et al. that players may not readily recollect the brand and product information embedded in advergames.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Research by van Berlo et al. corroborates Lang’s conclusion that because people predominantly focus on game mechanics when playing video games, it is difficult for advergames to communicate brand and product information in ways that are highly memorable.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The meta-analysis by van Berlo et al. reveals that higher engagement in advergame mechanics is linked to lower effectiveness in persuading players to purchase particular brands and products.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Although the limited capacity model of motivated mediated message processing developed by Lang suggests otherwise, advergames can succeed as marketing tools, provided that they achieve a balance between game mechanics and the promotion of a brand or product.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it most accurately states the main idea of the text. The text begins by presenting van Berlo et al.’s finding that advergames—video games intended to promote a specific product or service—can be engaging to players but “may not facilitate subsequent recall of product and brand information,” ultimately limiting their effectiveness as advertisements. The text then suggests that Lang’s limited capacity model of motivated mediated message processing, which characterizes cognitive capacity as finite, can explain or account for van Berlo et al.’s finding: specifically, players’ attention is “directed foremost toward the advergame’s mechanics” instead of toward the advertising information. The main idea of the text is therefore that Lang’s model provides a means of explaining van Berlo et al.’s finding.</p><p>Choice B is incorrect because it mischaracterizes the relationship between Lang’s model and van Berlo et al.’s finding. The text presents Lang’s model as a broad theoretical framework about cognitive capacity that can explain van Berlo et al.’s finding. The text doesn’t indicate that Lang drew conclusions specific to video games that van Berlo et al. then corroborated. Choice C is incorrect because it mischaracterizes the findings of the meta-analysis by van Berlo et al. Although Lang’s model suggests that engagement in advergame mechanics occurs at the expense of recalling advertising information, the text doesn’t indicate that van Berlo et al. offered this explanation for their finding. The text merely states that van Berlo et al. found that advergames “can elicit player interest” but “may not facilitate subsequent recall of product and brand information.” In addition, the text doesn’t discuss whether players’ ability to recall advertising content ultimately affects their purchasing behavior. Choice D is incorrect. Although the text presents Lang’s model as an explanation of why advergames may not succeed in promoting recall of advertising information, the text doesn’t suggest that advergames can succeed as marketing tools if they balance mechanics and promotion. The text doesn’t propose a design solution to the limitations of advergames or suggest that these limitations can be overcome.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#INI",
+    "questionId": "7aa510fb",
+    "skill_cd": "CID",
+    "child_name": "OSP-134-CID-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Central Ideas and Details",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "90058464-79d7-422d-a91c-e84729445f02",
+    "primary_class_cd": "INI",
+    "uId": "a74e8208-66b2-42b7-87f4-e643cd61e6a9",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>In their meta-analysis of research on advergames (video games developed to promote products or services), Zeph M.C. van Berlo et al. confirm that such games, though they can elicit player interest, may not facilitate subsequent recall of product and brand information. This phenomenon can be explained by the finite nature of cognitive capacity as it is articulated in Annie Lang&rsquo;s limited capacity model of motivated mediated message processing. In this case, players&rsquo; cognitive resources are directed foremost toward the advergame&rsquo;s mechanics, leaving little or no capacity for encoding and storing the information the advertiser intends to be salient.</p>",
+    "keys": [
+      "b33cb300-636a-49f9-9473-57e5a55ea107"
+    ],
+    "answerOptions": [
+      {
+        "id": "b33cb300-636a-49f9-9473-57e5a55ea107",
+        "content": "<p>The limited capacity model of motivated mediated message processing developed by Lang provides a means of explaining the finding by van Berlo et al. that players may not readily recollect the brand and product information embedded in advergames.</p>"
+      },
+      {
+        "id": "0fa95363-c8ce-4366-bada-44e4be22dbae",
+        "content": "<p>Research by van Berlo et al. corroborates Lang&rsquo;s conclusion that because people predominantly focus on game mechanics when playing video games, it is difficult for advergames to communicate brand and product information in ways that are highly memorable.</p>"
+      },
+      {
+        "id": "b9af402d-fbc4-404f-8eb7-b1c1634730b7",
+        "content": "<p>The meta-analysis by van Berlo et al. reveals that higher engagement in advergame mechanics is linked to lower effectiveness in persuading players to purchase particular brands and products.</p>"
+      },
+      {
+        "id": "91c50220-f0bf-4715-b2bf-ff7065df32c7",
+        "content": "<p>Although the limited capacity model of motivated mediated message processing developed by Lang suggests otherwise, advergames can succeed as marketing tools, provided that they achieve a balance between game mechanics and the promotion of a brand or product.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most accurately states the main idea of the text. The text begins by presenting van Berlo et al.&rsquo;s finding that advergames&mdash;video games intended to promote a specific product or service&mdash;can be engaging to players but &ldquo;may not facilitate subsequent recall of product and brand information,&rdquo; ultimately limiting their effectiveness as advertisements. The text then suggests that Lang&rsquo;s limited capacity model of motivated mediated message processing, which characterizes cognitive capacity as finite, can explain or account for van Berlo et al.&rsquo;s finding: specifically, players&rsquo; attention is &ldquo;directed foremost toward the advergame&rsquo;s mechanics&rdquo; instead of toward the advertising information. The main idea of the text is therefore that Lang&rsquo;s model provides a means of explaining van Berlo et al.&rsquo;s finding.</p><p>Choice B is incorrect because it mischaracterizes the relationship between Lang&rsquo;s model and van Berlo et al.&rsquo;s finding. The text presents Lang&rsquo;s model as a broad theoretical framework about cognitive capacity that can explain van Berlo et al.&rsquo;s finding. The text doesn&rsquo;t indicate that Lang drew conclusions specific to video games that van Berlo et al. then corroborated. Choice C is incorrect because it mischaracterizes the findings of the meta-analysis by van Berlo et al. Although Lang&rsquo;s model suggests that engagement in advergame mechanics occurs at the expense of recalling advertising information, the text doesn&rsquo;t indicate that van Berlo et al. offered this explanation for their finding. The text merely states that van Berlo et al. found that advergames &ldquo;can elicit player interest&rdquo; but &ldquo;may not facilitate subsequent recall of product and brand information.&rdquo; In addition, the text doesn&rsquo;t discuss whether players&rsquo; ability to recall advertising content ultimately affects their purchasing behavior. Choice D is incorrect. Although the text presents Lang&rsquo;s model as an explanation of why advergames may not succeed in promoting recall of advertising information, the text doesn&rsquo;t suggest that advergames can succeed as marketing tools if they balance mechanics and promotion. The text doesn&rsquo;t propose a design solution to the limitations of advergames or suggest that these limitations can be overcome.</p>",
+    "externalid": "90058464-79d7-422d-a91c-e84729445f02",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best states the main idea of the text?</p>",
+    "stimulus": "<p>In their meta-analysis of research on advergames (video games developed to promote products or services), Zeph M.C. van Berlo et al. confirm that such games, though they can elicit player interest, may not facilitate subsequent recall of product and brand information. This phenomenon can be explained by the finite nature of cognitive capacity as it is articulated in Annie Lang&rsquo;s limited capacity model of motivated mediated message processing. In this case, players&rsquo; cognitive resources are directed foremost toward the advergame&rsquo;s mechanics, leaving little or no capacity for encoding and storing the information the advertiser intends to be salient.</p>",
+    "keys": [
+      "b33cb300-636a-49f9-9473-57e5a55ea107"
+    ],
+    "answerOptions": [
+      {
+        "id": "b33cb300-636a-49f9-9473-57e5a55ea107",
+        "content": "<p>The limited capacity model of motivated mediated message processing developed by Lang provides a means of explaining the finding by van Berlo et al. that players may not readily recollect the brand and product information embedded in advergames.</p>"
+      },
+      {
+        "id": "0fa95363-c8ce-4366-bada-44e4be22dbae",
+        "content": "<p>Research by van Berlo et al. corroborates Lang&rsquo;s conclusion that because people predominantly focus on game mechanics when playing video games, it is difficult for advergames to communicate brand and product information in ways that are highly memorable.</p>"
+      },
+      {
+        "id": "b9af402d-fbc4-404f-8eb7-b1c1634730b7",
+        "content": "<p>The meta-analysis by van Berlo et al. reveals that higher engagement in advergame mechanics is linked to lower effectiveness in persuading players to purchase particular brands and products.</p>"
+      },
+      {
+        "id": "91c50220-f0bf-4715-b2bf-ff7065df32c7",
+        "content": "<p>Although the limited capacity model of motivated mediated message processing developed by Lang suggests otherwise, advergames can succeed as marketing tools, provided that they achieve a balance between game mechanics and the promotion of a brand or product.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most accurately states the main idea of the text. The text begins by presenting van Berlo et al.&rsquo;s finding that advergames&mdash;video games intended to promote a specific product or service&mdash;can be engaging to players but &ldquo;may not facilitate subsequent recall of product and brand information,&rdquo; ultimately limiting their effectiveness as advertisements. The text then suggests that Lang&rsquo;s limited capacity model of motivated mediated message processing, which characterizes cognitive capacity as finite, can explain or account for van Berlo et al.&rsquo;s finding: specifically, players&rsquo; attention is &ldquo;directed foremost toward the advergame&rsquo;s mechanics&rdquo; instead of toward the advertising information. The main idea of the text is therefore that Lang&rsquo;s model provides a means of explaining van Berlo et al.&rsquo;s finding.</p><p>Choice B is incorrect because it mischaracterizes the relationship between Lang&rsquo;s model and van Berlo et al.&rsquo;s finding. The text presents Lang&rsquo;s model as a broad theoretical framework about cognitive capacity that can explain van Berlo et al.&rsquo;s finding. The text doesn&rsquo;t indicate that Lang drew conclusions specific to video games that van Berlo et al. then corroborated. Choice C is incorrect because it mischaracterizes the findings of the meta-analysis by van Berlo et al. Although Lang&rsquo;s model suggests that engagement in advergame mechanics occurs at the expense of recalling advertising information, the text doesn&rsquo;t indicate that van Berlo et al. offered this explanation for their finding. The text merely states that van Berlo et al. found that advergames &ldquo;can elicit player interest&rdquo; but &ldquo;may not facilitate subsequent recall of product and brand information.&rdquo; In addition, the text doesn&rsquo;t discuss whether players&rsquo; ability to recall advertising content ultimately affects their purchasing behavior. Choice D is incorrect. Although the text presents Lang&rsquo;s model as an explanation of why advergames may not succeed in promoting recall of advertising information, the text doesn&rsquo;t suggest that advergames can succeed as marketing tools if they balance mechanics and promotion. The text doesn&rsquo;t propose a design solution to the limitations of advergames or suggest that these limitations can be overcome.</p>",
+    "externalid": "90058464-79d7-422d-a91c-e84729445f02",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.388339+00:00",
+    "modified_time": "2026-09-13T17:10:05.388339+00:00"
+  }
+}

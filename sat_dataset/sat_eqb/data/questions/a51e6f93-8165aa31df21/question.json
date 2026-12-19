@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "question_id": "a51e6f93",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Percentages",
+    "skill_code": "Q.B.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "58739008-cda2-4703-9c33-924423c8a7d7",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1786995568436,
+    "update_date": 1786995568436,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=a51e6f93&external_id=58739008-cda2-4703-9c33-924423c8a7d7&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.B.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\"><math alttext=\"0.1152\"><mn>0.1152</mn>\n</math> is <math alttext=\"0.08 percent sign\"><mn>0.08</mn><mo>%</mo></math> of the number <math alttext=\"b\"><mi>b</mi>\n</math>. The number <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"25 percent sign\"><mn>25</mn><mo>%</mo></math> of the number <math alttext=\"c\"><mi>c</mi>\n</math>. What is the value of <math alttext=\"c\"><mi>c</mi>\n</math>?</p>",
+    "answer_options": [],
+    "rationale_html": "<p>The correct answer is <math alttext=\"576\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>576</mn></math>. It’s given that <math alttext=\"0.1152\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.1152</mn></math> is <math alttext=\"0.08 percent sign\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.08</mn><mo>%</mo></math> of the number <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math>. It follows that <math alttext=\"0.1152 equals StartFraction 0.08 Over 100 EndFraction b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.1152</mn><mo>=</mo><mfrac><mn>0.08</mn><mn>100</mn></mfrac><mi>b</mi></math>, or <math alttext=\"0.1152 equals 0.0008 b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.1152</mn><mo>=</mo><mn>0.0008</mn><mi>b</mi></math>. Dividing both sides of this equation by <math alttext=\"0.0008\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.0008</mn></math> yields <math alttext=\"144 equals b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>144</mn><mo>=</mo><mi>b</mi></math>. It’s also given that the number <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> is <math alttext=\"25 percent sign\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>25</mn><mo>%</mo></math> of the number <math alttext=\"c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>c</mi></math>. It follows that <math alttext=\"b equals StartFraction 25 Over 100 EndFraction c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac><mi>c</mi></math>, or <math alttext=\"b equals 0.25 c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Substituting <math alttext=\"144\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>144</mn></math> for <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> in this equation yields <math alttext=\"144 equals 0.25 c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>144</mn><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Dividing both sides of this equation by <math alttext=\"0.25\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0.25</mn></math> yields <math alttext=\"576 equals c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>576</mn><mo>=</mo><mi>c</mi></math>. Therefore, the value of <math alttext=\"c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>c</mi></math> is <math alttext=\"576\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>576</mn></math>.<br/><br/></p>",
+    "correct_answers": [
+      "576"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1786995568436,
+    "pPcc": "SAT#Q",
+    "questionId": "a51e6f93",
+    "skill_cd": "Q.B.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Percentages",
+    "createDate": 1786995568436,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "",
+    "external_id": "58739008-cda2-4703-9c33-924423c8a7d7",
+    "primary_class_cd": "Q",
+    "uId": "d90b4947-ebb9-4bf7-9234-5307b8ca2b87",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\"><math alttext=\"0.1152\"><mn>0.1152</mn>\n</math> is <math alttext=\"0.08 percent sign\"><mn>0.08</mn><mo>%</mo></math> of the number <math alttext=\"b\"><mi>b</mi>\n</math>. The number <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"25 percent sign\"><mn>25</mn><mo>%</mo></math> of the number <math alttext=\"c\"><mi>c</mi>\n</math>. What is the value of <math alttext=\"c\"><mi>c</mi>\n</math>?</p>",
+    "keys": [
+      "576"
+    ],
+    "rationale": "<p>The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576\"><mn>576</mn></math>. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152\"><mn>0.1152</mn></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.08 percent sign\"><mn>0.08</mn><mo>%</mo></math> of the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152 equals StartFraction 0.08 Over 100 EndFraction b\"><mn>0.1152</mn><mo>=</mo><mfrac><mn>0.08</mn><mn>100</mn></mfrac><mi>b</mi></math>, or&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152 equals 0.0008 b\"><mn>0.1152</mn><mo>=</mo><mn>0.0008</mn><mi>b</mi></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.0008\"><mn>0.0008</mn></math>&nbsp;yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144 equals b\"><mn>144</mn><mo>=</mo><mi>b</mi></math>. It&rsquo;s also given that the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25 percent sign\"><mn>25</mn><mo>%</mo></math> of the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals StartFraction 25 Over 100 EndFraction c\"><mi>b</mi><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac><mi>c</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals 0.25 c\"><mi>b</mi><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144\"><mn>144</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144 equals 0.25 c\"><mn>144</mn><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.25\"><mn>0.25</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576 equals c\"><mn>576</mn><mo>=</mo><mi>c</mi></math>. Therefore, the value of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576\"><mn>576</mn></math>.<br><br></p>",
+    "externalid": "58739008-cda2-4703-9c33-924423c8a7d7",
+    "correct_answer": [
+      "576"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\"><math alttext=\"0.1152\"><mn>0.1152</mn>\n</math> is <math alttext=\"0.08 percent sign\"><mn>0.08</mn><mo>%</mo></math> of the number <math alttext=\"b\"><mi>b</mi>\n</math>. The number <math alttext=\"b\"><mi>b</mi>\n</math> is <math alttext=\"25 percent sign\"><mn>25</mn><mo>%</mo></math> of the number <math alttext=\"c\"><mi>c</mi>\n</math>. What is the value of <math alttext=\"c\"><mi>c</mi>\n</math>?</p>",
+    "keys": [
+      "576"
+    ],
+    "rationale": "<p>The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576\"><mn>576</mn></math>. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152\"><mn>0.1152</mn></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.08 percent sign\"><mn>0.08</mn><mo>%</mo></math> of the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152 equals StartFraction 0.08 Over 100 EndFraction b\"><mn>0.1152</mn><mo>=</mo><mfrac><mn>0.08</mn><mn>100</mn></mfrac><mi>b</mi></math>, or&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.1152 equals 0.0008 b\"><mn>0.1152</mn><mo>=</mo><mn>0.0008</mn><mi>b</mi></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.0008\"><mn>0.0008</mn></math>&nbsp;yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144 equals b\"><mn>144</mn><mo>=</mo><mi>b</mi></math>. It&rsquo;s also given that the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"25 percent sign\"><mn>25</mn><mo>%</mo></math> of the number <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math>. It follows that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals StartFraction 25 Over 100 EndFraction c\"><mi>b</mi><mo>=</mo><mfrac><mn>25</mn><mn>100</mn></mfrac><mi>c</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b equals 0.25 c\"><mi>b</mi><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144\"><mn>144</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> in this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"144 equals 0.25 c\"><mn>144</mn><mo>=</mo><mn>0.25</mn><mi>c</mi></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0.25\"><mn>0.25</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576 equals c\"><mn>576</mn><mo>=</mo><mi>c</mi></math>. Therefore, the value of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"576\"><mn>576</mn></math>.<br><br></p>",
+    "externalid": "58739008-cda2-4703-9c33-924423c8a7d7",
+    "correct_answer": [
+      "576"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:41.563097+00:00",
+    "modified_time": "2026-09-13T17:09:41.563097+00:00"
+  }
+}

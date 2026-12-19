@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "8209f485",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "25e551b9-4e1d-4416-b32f-cefa4af839ea",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=8209f485&external_id=25e551b9-4e1d-4416-b32f-cefa4af839ea&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Across brown bears—omnivores with high dietary plasticity—there is wide variety in dietary mix, which may reflect genetics, local resource availability, or social learning (cubs stay with their mothers for two years or more). Evaluating these possibilities, Anne Hertel <span data-ssml-sub-alias=\"et al\">et al.</span> analyzed 30 years of data on trophic position (indicative of dietary mix) for female brown bears. After separation, daughters, who tended to settle near their mothers, occupied the same trophic positions as their mothers for two years, but the correlation disappeared by year five. Trophic correlation with unrelated individuals in similar habitats was modest, while habitat-independent correlation with nonmaternal relatives (<span data-ssml-sub-alias=\"e g\">e.g.</span>, cousins) was no different than with unrelated individuals. These findings suggest that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>growing dissimilarity between mothers and their daughters with regard to dietary mix may reflect changes in the resources available in maternal habitats, though social learning could also contribute to the trend.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>dietary mix among females may reflect a social learning effect that eventually diminishes, though environmental constraints cannot be ruled out as a contributing factor.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>female dietary mix is best understood as changeable and contingent on fluctuating environmental conditions rather than as the result of social learning or genetic factors.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>social learning and resource fluctuations may both play a role in dietary mix among females, at least temporarily, though genetic factors appear to make a significant contribution as well.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of Hertel et al.’s study of dietary mix variation among female brown bears. According to the text, the researchers evaluated genetics, local resource availability, and social learning as factors in female brown bears’ trophic position, or position in the food web. According to the text, daughters tended to settle near their mothers after separating and held the same trophic positions as the mothers for two years, but no longer did by the fifth year—a temporary similarity that may reflect a socially learned behavior that faded over time after separation. Additionally, the text states that the degree of similarity in trophic position between nonmaternal relatives (e.g., cousins) was the same as that between unrelated individuals, suggesting that genetics don’t significantly influence dietary mix, and the text also states that there was modest similarity in the trophic positions of unrelated individuals in similar habitats, suggesting that environmental conditions (which would include resource availability) may have some influence on dietary mix. Taken together, the findings suggest that while environmental constraints can’t be ruled out as a contributing factor, dietary mix among female brown bears may reflect a social learning effect that eventually diminishes.</p><p>Choice A is incorrect because the text notes that daughters tended to settle near their mothers after separating—that is, that they often didn’t leave the maternal habitat. Therefore, changes in resource availability in the mothers’ habitats would likely have affected the daughters similarly instead of causing their dietary mix to differ from that of their mothers. Further, the form of social learning addressed by the text is that between mothers and daughters; although the daughters no longer held the same trophic position as their mothers five years after separating from them, the text doesn’t address the possibility that the daughters’ divergence from the dietary behaviors of their mothers is the result of learning from other bears or suggest that the daughters even interacted with other adult bears in a substantive way. Choice C is incorrect. Instead of suggesting that environmental conditions are the most important factor in dietary mix variation and that social learning isn’t a factor, the findings discussed in the text suggest that environmental conditions may have some effect (since there was modest similarity in dietary mix between unrelated bears in similar habitats, or similar environmental conditions) and that social learning may be a factor (since daughters held the same trophic positions as their mothers for two years after separating but not for five years, which may reflect daughters maintaining dietary behaviors they learned from their mothers but changing their behaviors over time). Choice D is incorrect because the findings presented in the text argue against, not for, genetics as a significant factor in variation in dietary mix. The text indicates that independent of their habitats, the degree of similarity in dietary mix between nonmaternal relatives, like cousins, was the same as that between unrelated individuals. This means that genetic relatedness didn’t have a detectable effect on dietary mix independent of shared habitat.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#INI",
+    "questionId": "8209f485",
+    "skill_cd": "INF",
+    "child_name": "OSP-176-INF-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Inferences",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "25e551b9-4e1d-4416-b32f-cefa4af839ea",
+    "primary_class_cd": "INI",
+    "uId": "6ad2545d-a611-4cf9-8ed9-eb14dfbad8bf",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Across brown bears&mdash;omnivores with high dietary plasticity&mdash;there is wide variety in dietary mix, which may reflect genetics, local resource availability, or social learning (cubs stay with their mothers for two years or more). Evaluating these possibilities, Anne Hertel <span data-ssml-sub-alias=\"et al\">et al.</span> analyzed 30 years of data on trophic position (indicative of dietary mix) for female brown bears. After separation, daughters, who tended to settle near their mothers, occupied the same trophic positions as their mothers for two years, but the correlation disappeared by year five. Trophic correlation with unrelated individuals in similar habitats was modest, while habitat-independent correlation with nonmaternal relatives (<span data-ssml-sub-alias=\"e g\">e.g.</span>, cousins) was no different than with unrelated individuals. These findings suggest that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "9efddad2-849d-4b51-b636-a9c5c47f82f1"
+    ],
+    "answerOptions": [
+      {
+        "id": "529f1208-340e-490d-99c0-7e94f9b763a3",
+        "content": "<p>growing dissimilarity between mothers and their daughters with regard to dietary mix may reflect changes in the resources available in maternal habitats, though social learning could also contribute to the trend.</p>"
+      },
+      {
+        "id": "9efddad2-849d-4b51-b636-a9c5c47f82f1",
+        "content": "<p>dietary mix among females may reflect a social learning effect that eventually diminishes, though environmental constraints cannot be ruled out as a contributing factor.</p>"
+      },
+      {
+        "id": "0f255729-5b82-47e9-adf0-86433a72e8e9",
+        "content": "<p>female dietary mix is best understood as changeable and contingent on fluctuating environmental conditions rather than as the result of social learning or genetic factors.</p>"
+      },
+      {
+        "id": "14af7c40-ceb2-4552-85a5-694f22335def",
+        "content": "<p>social learning and resource fluctuations may both play a role in dietary mix among females, at least temporarily, though genetic factors appear to make a significant contribution as well.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Hertel et al.&rsquo;s study of dietary mix variation among female brown bears. According to the text, the researchers evaluated genetics, local resource availability, and social learning as factors in female brown bears&rsquo; trophic position, or position in the food web. According to the text, daughters tended to settle near their mothers after separating and held the same trophic positions as the mothers for two years, but no longer did by the fifth year&mdash;a temporary similarity that may reflect a socially learned behavior that faded over time after separation. Additionally, the text states that the degree of similarity in trophic position between nonmaternal relatives (e.g., cousins) was the same as that between unrelated individuals, suggesting that genetics don&rsquo;t significantly influence dietary mix, and the text also states that there was modest similarity in the trophic positions of unrelated individuals in similar habitats, suggesting that environmental conditions (which would include resource availability) may have some influence on dietary mix. Taken together, the findings suggest that while environmental constraints can&rsquo;t be ruled out as a contributing factor, dietary mix among female brown bears may reflect a social learning effect that eventually diminishes.</p><p>Choice A is incorrect because the text notes that daughters tended to settle near their mothers after separating&mdash;that is, that they often didn&rsquo;t leave the maternal habitat. Therefore, changes in resource availability in the mothers&rsquo; habitats would likely have affected the daughters similarly instead of causing their dietary mix to differ from that of their mothers. Further, the form of social learning addressed by the text is that between mothers and daughters; although the daughters no longer held the same trophic position as their mothers five years after separating from them, the text doesn&rsquo;t address the possibility that the daughters&rsquo; divergence from the dietary behaviors of their mothers is the result of learning from other bears or suggest that the daughters even interacted with other adult bears in a substantive way. Choice C is incorrect. Instead of suggesting that environmental conditions are the most important factor in dietary mix variation and that social learning isn&rsquo;t a factor, the findings discussed in the text suggest that environmental conditions may have some effect (since there was modest similarity in dietary mix between unrelated bears in similar habitats, or similar environmental conditions) and that social learning may be a factor (since daughters held the same trophic positions as their mothers for two years after separating but not for five years, which may reflect daughters maintaining dietary behaviors they learned from their mothers but changing their behaviors over time). Choice D is incorrect because the findings presented in the text argue against, not for, genetics as a significant factor in variation in dietary mix. The text indicates that independent of their habitats, the degree of similarity in dietary mix between nonmaternal relatives, like cousins, was the same as that between unrelated individuals. This means that genetic relatedness didn&rsquo;t have a detectable effect on dietary mix independent of shared habitat.</p>",
+    "externalid": "25e551b9-4e1d-4416-b32f-cefa4af839ea",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "stimulus": "<p>Across brown bears&mdash;omnivores with high dietary plasticity&mdash;there is wide variety in dietary mix, which may reflect genetics, local resource availability, or social learning (cubs stay with their mothers for two years or more). Evaluating these possibilities, Anne Hertel <span data-ssml-sub-alias=\"et al\">et al.</span> analyzed 30 years of data on trophic position (indicative of dietary mix) for female brown bears. After separation, daughters, who tended to settle near their mothers, occupied the same trophic positions as their mothers for two years, but the correlation disappeared by year five. Trophic correlation with unrelated individuals in similar habitats was modest, while habitat-independent correlation with nonmaternal relatives (<span data-ssml-sub-alias=\"e g\">e.g.</span>, cousins) was no different than with unrelated individuals. These findings suggest that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "9efddad2-849d-4b51-b636-a9c5c47f82f1"
+    ],
+    "answerOptions": [
+      {
+        "id": "529f1208-340e-490d-99c0-7e94f9b763a3",
+        "content": "<p>growing dissimilarity between mothers and their daughters with regard to dietary mix may reflect changes in the resources available in maternal habitats, though social learning could also contribute to the trend.</p>"
+      },
+      {
+        "id": "9efddad2-849d-4b51-b636-a9c5c47f82f1",
+        "content": "<p>dietary mix among females may reflect a social learning effect that eventually diminishes, though environmental constraints cannot be ruled out as a contributing factor.</p>"
+      },
+      {
+        "id": "0f255729-5b82-47e9-adf0-86433a72e8e9",
+        "content": "<p>female dietary mix is best understood as changeable and contingent on fluctuating environmental conditions rather than as the result of social learning or genetic factors.</p>"
+      },
+      {
+        "id": "14af7c40-ceb2-4552-85a5-694f22335def",
+        "content": "<p>social learning and resource fluctuations may both play a role in dietary mix among females, at least temporarily, though genetic factors appear to make a significant contribution as well.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of Hertel et al.&rsquo;s study of dietary mix variation among female brown bears. According to the text, the researchers evaluated genetics, local resource availability, and social learning as factors in female brown bears&rsquo; trophic position, or position in the food web. According to the text, daughters tended to settle near their mothers after separating and held the same trophic positions as the mothers for two years, but no longer did by the fifth year&mdash;a temporary similarity that may reflect a socially learned behavior that faded over time after separation. Additionally, the text states that the degree of similarity in trophic position between nonmaternal relatives (e.g., cousins) was the same as that between unrelated individuals, suggesting that genetics don&rsquo;t significantly influence dietary mix, and the text also states that there was modest similarity in the trophic positions of unrelated individuals in similar habitats, suggesting that environmental conditions (which would include resource availability) may have some influence on dietary mix. Taken together, the findings suggest that while environmental constraints can&rsquo;t be ruled out as a contributing factor, dietary mix among female brown bears may reflect a social learning effect that eventually diminishes.</p><p>Choice A is incorrect because the text notes that daughters tended to settle near their mothers after separating&mdash;that is, that they often didn&rsquo;t leave the maternal habitat. Therefore, changes in resource availability in the mothers&rsquo; habitats would likely have affected the daughters similarly instead of causing their dietary mix to differ from that of their mothers. Further, the form of social learning addressed by the text is that between mothers and daughters; although the daughters no longer held the same trophic position as their mothers five years after separating from them, the text doesn&rsquo;t address the possibility that the daughters&rsquo; divergence from the dietary behaviors of their mothers is the result of learning from other bears or suggest that the daughters even interacted with other adult bears in a substantive way. Choice C is incorrect. Instead of suggesting that environmental conditions are the most important factor in dietary mix variation and that social learning isn&rsquo;t a factor, the findings discussed in the text suggest that environmental conditions may have some effect (since there was modest similarity in dietary mix between unrelated bears in similar habitats, or similar environmental conditions) and that social learning may be a factor (since daughters held the same trophic positions as their mothers for two years after separating but not for five years, which may reflect daughters maintaining dietary behaviors they learned from their mothers but changing their behaviors over time). Choice D is incorrect because the findings presented in the text argue against, not for, genetics as a significant factor in variation in dietary mix. The text indicates that independent of their habitats, the degree of similarity in dietary mix between nonmaternal relatives, like cousins, was the same as that between unrelated individuals. This means that genetic relatedness didn&rsquo;t have a detectable effect on dietary mix independent of shared habitat.</p>",
+    "externalid": "25e551b9-4e1d-4416-b32f-cefa4af839ea",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.048448+00:00",
+    "modified_time": "2026-09-13T17:10:05.048448+00:00"
+  }
+}

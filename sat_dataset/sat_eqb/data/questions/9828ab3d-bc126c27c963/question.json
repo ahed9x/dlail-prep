@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "9828ab3d",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Cross-Text Connections",
+    "skill_code": "CTC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "5d2cf856-de60-4243-ab8a-5ab7a67f1dce",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=9828ab3d&external_id=5d2cf856-de60-4243-ab8a-5ab7a67f1dce&domain=Craft+and+Structure&domain_code=CAS&skill_code=CTC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Text 1 is adapted from <span data-ssml-sub-alias=\"E M\">E.M.</span> Forster’s 1910 novel <em>Howards End</em>. Text 2 discusses <em>Howards End</em>. King’s Cross and <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras are adjacent railway terminals in London from which trains travel to the countryside.</p>\n<p> </p>\n<p><span aria-level=\"2\" class=\"paired_passage\" role=\"heading\"><strong>Text 1</strong></span></p>\n<p>To Margaret the station of King’s Cross had always suggested Infinity. Its very situation—withdrawn a little behind the facile splendours of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras—implied a comment on the materialism of life. Those two great arches, colourless, indifferent, shouldering between them an unlovely clock, were fit portals for some eternal adventure, whose issue might be prosperous, but would certainly not be expressed in the ordinary language of prosperity.</p>\n<p> </p>\n<p><span aria-level=\"2\" class=\"paired_passage\" role=\"heading\"><strong>Text 2</strong></span></p>\n<p>The interplay between opposing ideological positions in <em>Howards End</em> is broadly articulated in the novel’s organization of geographic space. On the one hand, the modern metropolis of London represents capitalism’s emphasis on pragmatism and the accumulation of material wealth; on the other, the English countryside, accessible via King’s Cross, fosters an idealism that values tradition, authentic personal connection, and the aesthetic—what the novel calls “the infinite.”</p>",
+    "stem_html": "<p>Based on the texts, the author of Text 2 would most likely agree with which statement about King’s Cross, as it is depicted in Text 1?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>King’s Cross has a relatively unassuming appearance whose sharp contrast with the more aesthetically pleasing appearance of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras suggests to Margaret the ascendancy of the pragmatic capitalistic outlook among London’s inhabitants.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Because it is situated at the beginning of Margaret’s journey from the city to the country, King’s Cross emblematizes the intrusion of the forces of materialism and modernity into the rural spaces that the novel associates with idealism and tradition.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The austerity conveyed by King’s Cross’s appearance mirrors Margaret’s disillusionment with the prospect of having authentic connections with other people in a world that chiefly values more conventional forms of prosperity.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>As a point of connection between London and the countryside, King’s Cross suggests to Margaret the possibility of experiencing the intangible abundance promised by the kinds of authentic engagements that the novel’s rural spaces seem to offer.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it presents a statement about King’s Cross, as depicted in Text 1, that the author of Text 2 would most likely agree with. In Text 1, Margaret associates King’s Cross with “Infinity” and sees its arches as portals for an adventure whose value transcends London’s mundane materialism. The author of Text 2 provides an interpretation of the novel’s geography that is consistent with Margaret’s vision, explaining that London represents capitalist materialism while the countryside—“accessible via King’s Cross”—fosters idealism, authentic connection, and the aesthetic (“the infinite”). By characterizing King’s Cross as a “point of connection between London and the countryside” that offers access to the “intangible abundance” promised by “the novel’s rural spaces,” choice D provides a reading of the railway terminal that aligns with the interpretive framework set up by the author of Text 2.</p><p>Choice A is incorrect because Margaret views King’s Cross positively—as evoking infinity and eternal adventure—not as a sign of capitalism’s dominance. Text 1 characterizes St. Pancras’s splendors as “facile,” or superficial, so that the contrast elevates King’s Cross rather than signaling materialism’s ascendancy. Choice B is incorrect because the author of Text 2 positions King’s Cross as a gateway to the countryside’s idealism, not as a vehicle for materialism intruding into rural spaces. Margaret’s sense of wonder at the station arises from her sense that it offers access to the countryside’s idealism rather than to London’s materialism. Choice C is incorrect because nothing in Text 1 suggests Margaret is disillusioned; her perception of King’s Cross is defined by expansive possibility, not resignation. Moreover, Margaret finds the austerity of King’s Cross (relative to St. Pancras) appealing—its unpretentious appearance resonates with her attitude toward the “materialism of life.”</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#CAS",
+    "questionId": "9828ab3d",
+    "skill_cd": "CTC",
+    "child_name": "OSP-043-CTC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Cross-Text Connections",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "5d2cf856-de60-4243-ab8a-5ab7a67f1dce",
+    "primary_class_cd": "CAS",
+    "uId": "fba36b86-5a4c-49b6-a575-91b2144f2277",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the texts, the author of Text 2 would most likely agree with which statement about King&rsquo;s Cross, as it is depicted in Text 1?</p>",
+    "stimulus": "<p>Text 1 is adapted from <span data-ssml-sub-alias=\"E M\">E.M.</span> Forster&rsquo;s 1910 novel <em>Howards End</em>. Text 2 discusses <em>Howards End</em>. King&rsquo;s Cross and <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras are adjacent railway terminals in London from which trains travel to the countryside.</p>\n<p>&nbsp;</p>\n<p><span class=\"paired_passage\" role=\"heading\" aria-level=\"2\"><strong>Text 1</strong></span></p>\n<p>To Margaret the station of King&rsquo;s Cross had always suggested Infinity. Its very situation&mdash;withdrawn a little behind the facile splendours of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras&mdash;implied a comment on the materialism of life. Those two great arches, colourless, indifferent, shouldering between them an unlovely clock, were fit portals for some eternal adventure, whose issue might be prosperous, but would certainly not be expressed in the ordinary language of prosperity.</p>\n<p>&nbsp;</p>\n<p><span class=\"paired_passage\" role=\"heading\" aria-level=\"2\"><strong>Text 2</strong></span></p>\n<p>The interplay between opposing ideological positions in <em>Howards End</em> is broadly articulated in the novel&rsquo;s organization of geographic space. On the one hand, the modern metropolis of London represents capitalism&rsquo;s emphasis on pragmatism and the accumulation of material wealth; on the other, the English countryside, accessible via King&rsquo;s Cross, fosters an idealism that values tradition, authentic personal connection, and the aesthetic&mdash;what the novel calls &ldquo;the infinite.&rdquo;</p>",
+    "keys": [
+      "0d41d6fb-e4e7-43f4-9d24-fcac66911fc2"
+    ],
+    "answerOptions": [
+      {
+        "id": "13649f21-e081-420b-946e-aa0e83e5312c",
+        "content": "<p>King&rsquo;s Cross has a relatively unassuming appearance whose sharp contrast with the more aesthetically pleasing appearance of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras suggests to Margaret the ascendancy of the pragmatic capitalistic outlook among London&rsquo;s inhabitants.</p>"
+      },
+      {
+        "id": "f15e6fcf-ad2e-4165-a1a9-c33771b6567b",
+        "content": "<p>Because it is situated at the beginning of Margaret&rsquo;s journey from the city to the country, King&rsquo;s Cross emblematizes the intrusion of the forces of materialism and modernity into the rural spaces that the novel associates with idealism and tradition.</p>"
+      },
+      {
+        "id": "3bfc1661-9fae-422f-9cd0-32ff5436a18b",
+        "content": "<p>The austerity conveyed by King&rsquo;s Cross&rsquo;s appearance mirrors Margaret&rsquo;s disillusionment with the prospect of having authentic connections with other people in a world that chiefly values more conventional forms of prosperity.</p>"
+      },
+      {
+        "id": "0d41d6fb-e4e7-43f4-9d24-fcac66911fc2",
+        "content": "<p>As a point of connection between London and the countryside, King&rsquo;s Cross suggests to Margaret the possibility of experiencing the intangible abundance promised by the kinds of authentic engagements that the novel&rsquo;s rural spaces seem to offer.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it presents a statement about King&rsquo;s Cross, as depicted in Text 1, that the author of Text 2 would most likely agree with. In Text 1, Margaret associates King&rsquo;s Cross with &ldquo;Infinity&rdquo; and sees its arches as portals for an adventure whose value transcends London&rsquo;s mundane materialism. The author of Text 2 provides an interpretation of the novel&rsquo;s geography that is consistent with Margaret&rsquo;s vision, explaining that London represents capitalist materialism while the countryside&mdash;&ldquo;accessible via King&rsquo;s Cross&rdquo;&mdash;fosters idealism, authentic connection, and the aesthetic (&ldquo;the infinite&rdquo;). By characterizing King&rsquo;s Cross as a &ldquo;point of connection between London and the countryside&rdquo; that offers access to the &ldquo;intangible abundance&rdquo; promised by &ldquo;the novel&rsquo;s rural spaces,&rdquo; choice D provides a reading of the railway terminal that aligns with the interpretive framework set up by the author of Text 2.</p><p>Choice A is incorrect because Margaret views King&rsquo;s Cross positively&mdash;as evoking infinity and eternal adventure&mdash;not as a sign of capitalism&rsquo;s dominance. Text 1 characterizes St. Pancras&rsquo;s splendors as &ldquo;facile,&rdquo; or superficial, so that the contrast elevates King&rsquo;s Cross rather than signaling materialism&rsquo;s ascendancy. Choice B is incorrect because the author of Text 2 positions King&rsquo;s Cross as a gateway to the countryside&rsquo;s idealism, not as a vehicle for materialism intruding into rural spaces. Margaret&rsquo;s sense of wonder at the station arises from her sense that it offers access to the countryside&rsquo;s idealism rather than to London&rsquo;s materialism. Choice C is incorrect because nothing in Text 1 suggests Margaret is disillusioned; her perception of King&rsquo;s Cross is defined by expansive possibility, not resignation. Moreover, Margaret finds the austerity of King&rsquo;s Cross (relative to St. Pancras) appealing&mdash;its unpretentious appearance resonates with her attitude toward the &ldquo;materialism of life.&rdquo;</p>",
+    "externalid": "5d2cf856-de60-4243-ab8a-5ab7a67f1dce",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the texts, the author of Text 2 would most likely agree with which statement about King&rsquo;s Cross, as it is depicted in Text 1?</p>",
+    "stimulus": "<p>Text 1 is adapted from <span data-ssml-sub-alias=\"E M\">E.M.</span> Forster&rsquo;s 1910 novel <em>Howards End</em>. Text 2 discusses <em>Howards End</em>. King&rsquo;s Cross and <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras are adjacent railway terminals in London from which trains travel to the countryside.</p>\n<p>&nbsp;</p>\n<p><span class=\"paired_passage\" role=\"heading\" aria-level=\"2\"><strong>Text 1</strong></span></p>\n<p>To Margaret the station of King&rsquo;s Cross had always suggested Infinity. Its very situation&mdash;withdrawn a little behind the facile splendours of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras&mdash;implied a comment on the materialism of life. Those two great arches, colourless, indifferent, shouldering between them an unlovely clock, were fit portals for some eternal adventure, whose issue might be prosperous, but would certainly not be expressed in the ordinary language of prosperity.</p>\n<p>&nbsp;</p>\n<p><span class=\"paired_passage\" role=\"heading\" aria-level=\"2\"><strong>Text 2</strong></span></p>\n<p>The interplay between opposing ideological positions in <em>Howards End</em> is broadly articulated in the novel&rsquo;s organization of geographic space. On the one hand, the modern metropolis of London represents capitalism&rsquo;s emphasis on pragmatism and the accumulation of material wealth; on the other, the English countryside, accessible via King&rsquo;s Cross, fosters an idealism that values tradition, authentic personal connection, and the aesthetic&mdash;what the novel calls &ldquo;the infinite.&rdquo;</p>",
+    "keys": [
+      "0d41d6fb-e4e7-43f4-9d24-fcac66911fc2"
+    ],
+    "answerOptions": [
+      {
+        "id": "13649f21-e081-420b-946e-aa0e83e5312c",
+        "content": "<p>King&rsquo;s Cross has a relatively unassuming appearance whose sharp contrast with the more aesthetically pleasing appearance of <span data-ssml-sub-alias=\"Saint\">St.</span> Pancras suggests to Margaret the ascendancy of the pragmatic capitalistic outlook among London&rsquo;s inhabitants.</p>"
+      },
+      {
+        "id": "f15e6fcf-ad2e-4165-a1a9-c33771b6567b",
+        "content": "<p>Because it is situated at the beginning of Margaret&rsquo;s journey from the city to the country, King&rsquo;s Cross emblematizes the intrusion of the forces of materialism and modernity into the rural spaces that the novel associates with idealism and tradition.</p>"
+      },
+      {
+        "id": "3bfc1661-9fae-422f-9cd0-32ff5436a18b",
+        "content": "<p>The austerity conveyed by King&rsquo;s Cross&rsquo;s appearance mirrors Margaret&rsquo;s disillusionment with the prospect of having authentic connections with other people in a world that chiefly values more conventional forms of prosperity.</p>"
+      },
+      {
+        "id": "0d41d6fb-e4e7-43f4-9d24-fcac66911fc2",
+        "content": "<p>As a point of connection between London and the countryside, King&rsquo;s Cross suggests to Margaret the possibility of experiencing the intangible abundance promised by the kinds of authentic engagements that the novel&rsquo;s rural spaces seem to offer.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it presents a statement about King&rsquo;s Cross, as depicted in Text 1, that the author of Text 2 would most likely agree with. In Text 1, Margaret associates King&rsquo;s Cross with &ldquo;Infinity&rdquo; and sees its arches as portals for an adventure whose value transcends London&rsquo;s mundane materialism. The author of Text 2 provides an interpretation of the novel&rsquo;s geography that is consistent with Margaret&rsquo;s vision, explaining that London represents capitalist materialism while the countryside&mdash;&ldquo;accessible via King&rsquo;s Cross&rdquo;&mdash;fosters idealism, authentic connection, and the aesthetic (&ldquo;the infinite&rdquo;). By characterizing King&rsquo;s Cross as a &ldquo;point of connection between London and the countryside&rdquo; that offers access to the &ldquo;intangible abundance&rdquo; promised by &ldquo;the novel&rsquo;s rural spaces,&rdquo; choice D provides a reading of the railway terminal that aligns with the interpretive framework set up by the author of Text 2.</p><p>Choice A is incorrect because Margaret views King&rsquo;s Cross positively&mdash;as evoking infinity and eternal adventure&mdash;not as a sign of capitalism&rsquo;s dominance. Text 1 characterizes St. Pancras&rsquo;s splendors as &ldquo;facile,&rdquo; or superficial, so that the contrast elevates King&rsquo;s Cross rather than signaling materialism&rsquo;s ascendancy. Choice B is incorrect because the author of Text 2 positions King&rsquo;s Cross as a gateway to the countryside&rsquo;s idealism, not as a vehicle for materialism intruding into rural spaces. Margaret&rsquo;s sense of wonder at the station arises from her sense that it offers access to the countryside&rsquo;s idealism rather than to London&rsquo;s materialism. Choice C is incorrect because nothing in Text 1 suggests Margaret is disillusioned; her perception of King&rsquo;s Cross is defined by expansive possibility, not resignation. Moreover, Margaret finds the austerity of King&rsquo;s Cross (relative to St. Pancras) appealing&mdash;its unpretentious appearance resonates with her attitude toward the &ldquo;materialism of life.&rdquo;</p>",
+    "externalid": "5d2cf856-de60-4243-ab8a-5ab7a67f1dce",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.448900+00:00",
+    "modified_time": "2026-09-13T17:10:06.448900+00:00"
+  }
+}

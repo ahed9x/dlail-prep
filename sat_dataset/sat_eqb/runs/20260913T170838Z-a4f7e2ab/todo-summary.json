@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "20260913T170838Z-a4f7e2ab",
+  "profile_id": "cd935daee08c9186",
+  "total_items": 0,
+  "new_signatures": 0,
+  "unique_signatures_in_run": 0,
+  "global_open_signatures": 1,
+  "by_category": {},
+  "by_severity": {},
+  "run_todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170838Z-a4f7e2ab\\todo-items.jsonl",
+  "todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-items.jsonl",
+  "todo_index_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-index.json",
+  "todo_markdown_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\TODO.md",
+  "top_signatures": []
+}

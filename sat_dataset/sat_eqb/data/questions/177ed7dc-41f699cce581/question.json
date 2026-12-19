@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "177ed7dc",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "b0348820-df3e-4723-a525-ecfd608dc76d",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=177ed7dc&external_id=b0348820-df3e-4723-a525-ecfd608dc76d&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Though copies of <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, <span data-ssml-say-as=\"date\">1989</span></em>—an underground computer game that was created anonymously in <span data-ssml-say-as=\"date\">1989</span> as an act of political protest against the authoritarian regime of what was then Czechoslovakia—were originally distributed <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>, the game is now readily available online for anyone to play.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>succinctly</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>dispassionately</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>disingenuously</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>surreptitiously</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it most logically completes the text’s discussion of how <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, 1989</em> was originally distributed. In this context, “surreptitiously” means in a secret manner. The text describes the game as being underground and created anonymously as a way to oppose the regime of what was then Czechoslovakia. The text goes on to contrast the game’s original distribution with its current broader availability. This context supports the idea that copies were originally distributed surreptitiously—that is, secretly, as would be necessary for an act of protest against an authoritarian regime.</p><p>Choice A is incorrect because saying that copies of the game were originally distributed “succinctly,” or in a brief and concise manner, wouldn’t make sense in this context. “Succinctly” describes the manner in which something is expressed, not the manner in which physical copies of a game are circulated. Choice B is incorrect because saying that copies of the game were originally distributed “dispassionately,” or without emotion, wouldn’t make sense in this context. The text describes the game as an act of political protest, suggesting that its creation and distribution were motivated by strong feelings about the then Czechoslovakian regime. Moreover, the text establishes the contrast between secretive distribution and open availability, not between emotional and unemotional distribution. Choice C is incorrect because saying that copies of the game were originally distributed “disingenuously,” or in an insincere manner, wouldn’t make sense in this context. The text characterizes the game as a sincere act of political protest, and the contrast the text sets up concerns secrecy (“underground” and “anonymously”) versus openness (“readily available”).</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "177ed7dc",
+    "skill_cd": "WIC",
+    "child_name": "OSP-227-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "b0348820-df3e-4723-a525-ecfd608dc76d",
+    "primary_class_cd": "CAS",
+    "uId": "73992cc8-25ab-43bd-8d64-2d631d992bca",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Though copies of <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, <span data-ssml-say-as=\"date\">1989</span></em>&mdash;an underground computer game that was created anonymously in <span data-ssml-say-as=\"date\">1989</span> as an act of political protest against the authoritarian regime of what was then Czechoslovakia&mdash;were originally distributed <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>, the game is now readily available online for anyone to play.</p>",
+    "keys": [
+      "921ef027-e874-46d6-8aa7-1c7e9737ab67"
+    ],
+    "answerOptions": [
+      {
+        "id": "f9fa295a-9220-472a-a05a-b8500a3c5e51",
+        "content": "<p>succinctly</p>"
+      },
+      {
+        "id": "23fc86b9-68bd-464d-b4e2-a5d1553ab8b1",
+        "content": "<p>dispassionately</p>"
+      },
+      {
+        "id": "6493ff68-c2fc-4074-b161-cdddd662d7c3",
+        "content": "<p>disingenuously</p>"
+      },
+      {
+        "id": "921ef027-e874-46d6-8aa7-1c7e9737ab67",
+        "content": "<p>surreptitiously</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of how <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, 1989</em> was originally distributed. In this context, &ldquo;surreptitiously&rdquo; means in a secret manner. The text describes the game as being underground and created anonymously as a way to oppose the regime of what was then Czechoslovakia. The text goes on to contrast the game&rsquo;s original distribution with its current broader availability. This context supports the idea that copies were originally distributed surreptitiously&mdash;that is, secretly, as would be necessary for an act of protest against an authoritarian regime.</p><p>Choice A is incorrect because saying that copies of the game were originally distributed &ldquo;succinctly,&rdquo; or in a brief and concise manner, wouldn&rsquo;t make sense in this context. &ldquo;Succinctly&rdquo; describes the manner in which something is expressed, not the manner in which physical copies of a game are circulated. Choice B is incorrect because saying that copies of the game were originally distributed &ldquo;dispassionately,&rdquo; or without emotion, wouldn&rsquo;t make sense in this context. The text describes the game as an act of political protest, suggesting that its creation and distribution were motivated by strong feelings about the then Czechoslovakian regime. Moreover, the text establishes the contrast between secretive distribution and open availability, not between emotional and unemotional distribution. Choice C is incorrect because saying that copies of the game were originally distributed &ldquo;disingenuously,&rdquo; or in an insincere manner, wouldn&rsquo;t make sense in this context. The text characterizes the game as a sincere act of political protest, and the contrast the text sets up concerns secrecy (&ldquo;underground&rdquo; and &ldquo;anonymously&rdquo;) versus openness (&ldquo;readily available&rdquo;).</p>",
+    "externalid": "b0348820-df3e-4723-a525-ecfd608dc76d",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Though copies of <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, <span data-ssml-say-as=\"date\">1989</span></em>&mdash;an underground computer game that was created anonymously in <span data-ssml-say-as=\"date\">1989</span> as an act of political protest against the authoritarian regime of what was then Czechoslovakia&mdash;were originally distributed <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span>, the game is now readily available online for anyone to play.</p>",
+    "keys": [
+      "921ef027-e874-46d6-8aa7-1c7e9737ab67"
+    ],
+    "answerOptions": [
+      {
+        "id": "f9fa295a-9220-472a-a05a-b8500a3c5e51",
+        "content": "<p>succinctly</p>"
+      },
+      {
+        "id": "23fc86b9-68bd-464d-b4e2-a5d1553ab8b1",
+        "content": "<p>dispassionately</p>"
+      },
+      {
+        "id": "6493ff68-c2fc-4074-b161-cdddd662d7c3",
+        "content": "<p>disingenuously</p>"
+      },
+      {
+        "id": "921ef027-e874-46d6-8aa7-1c7e9737ab67",
+        "content": "<p>surreptitiously</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of how <em>The Adventures of Indiana Jones in Wenceslas Square in Prague on January 16, 1989</em> was originally distributed. In this context, &ldquo;surreptitiously&rdquo; means in a secret manner. The text describes the game as being underground and created anonymously as a way to oppose the regime of what was then Czechoslovakia. The text goes on to contrast the game&rsquo;s original distribution with its current broader availability. This context supports the idea that copies were originally distributed surreptitiously&mdash;that is, secretly, as would be necessary for an act of protest against an authoritarian regime.</p><p>Choice A is incorrect because saying that copies of the game were originally distributed &ldquo;succinctly,&rdquo; or in a brief and concise manner, wouldn&rsquo;t make sense in this context. &ldquo;Succinctly&rdquo; describes the manner in which something is expressed, not the manner in which physical copies of a game are circulated. Choice B is incorrect because saying that copies of the game were originally distributed &ldquo;dispassionately,&rdquo; or without emotion, wouldn&rsquo;t make sense in this context. The text describes the game as an act of political protest, suggesting that its creation and distribution were motivated by strong feelings about the then Czechoslovakian regime. Moreover, the text establishes the contrast between secretive distribution and open availability, not between emotional and unemotional distribution. Choice C is incorrect because saying that copies of the game were originally distributed &ldquo;disingenuously,&rdquo; or in an insincere manner, wouldn&rsquo;t make sense in this context. The text characterizes the game as a sincere act of political protest, and the contrast the text sets up concerns secrecy (&ldquo;underground&rdquo; and &ldquo;anonymously&rdquo;) versus openness (&ldquo;readily available&rdquo;).</p>",
+    "externalid": "b0348820-df3e-4723-a525-ecfd608dc76d",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.133759+00:00",
+    "modified_time": "2026-09-13T17:10:06.133759+00:00"
+  }
+}

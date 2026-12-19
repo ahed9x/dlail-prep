@@ -1,0 +1,74 @@
+{
+  "index_version": "1.0.0",
+  "created_at_utc": "2026-09-13T17:00:32.957245+00:00",
+  "updated_at_utc": "2026-09-13T17:10:07.983823+00:00",
+  "items": {
+    "96682e7cd67db7ec0865f320": {
+      "signature": "96682e7cd67db7ec0865f320",
+      "category": "new_table_row_fields",
+      "severity": "info",
+      "summary": "Unrecognized table-row fields detected",
+      "details": {
+        "source": "table_row",
+        "unknown_keys": [
+          "child_name"
+        ]
+      },
+      "recommended_action": "Review new row keys and extend normalized metadata schema/mapping.",
+      "status": "open",
+      "first_seen_at_utc": "2026-09-13T17:00:40.339232+00:00",
+      "last_seen_at_utc": "2026-09-13T17:10:07.959082+00:00",
+      "occurrences": 150,
+      "sample_run_ids": [
+        "20260913T170038Z-ddbc0d02",
+        "20260913T170854Z-bbd8c8ae",
+        "20260913T170955Z-6d48d122"
+      ],
+      "sample_question_keys": [
+        "external:47474852-6ff8-4b48-a279-fe85c6295046",
+        "external:d3e0c118-8d35-4130-945e-74f9c2cf9b27",
+        "external:6e2125bc-2edd-4413-a45d-c26fbe9f9fd9",
+        "external:7d391581-9063-440c-8056-91b148e5aceb",
+        "external:21fbde8c-e745-471a-9fa8-b2cee04b8ed2",
+        "external:fbb2333b-35cb-42c0-a8d9-51a3c5581770",
+        "external:d4b00003-4eaa-4d82-94d2-8be9b0ad4e83",
+        "external:2cb7d276-a3f1-44ba-8645-a326ee968120",
+        "external:96cf0b06-0499-4f2a-aaff-0b3a2fd248db",
+        "external:ff3424a0-9106-4da1-b420-7ad269abbc60",
+        "external:67d82340-9282-4c10-ae6b-1475a3e3002c",
+        "external:e904cc7f-71fb-43e2-92d1-6737d4fefaeb",
+        "external:215c6881-8e10-41de-acfd-9776297d808a",
+        "external:53ecfe5c-e6d8-4999-bf16-4666aa36acaf",
+        "external:b864dc55-e802-40d8-9448-12e32f81e910",
+        "external:ba35307b-0cc3-40fa-9bca-404dfe179803",
+        "external:73fd4674-246a-448a-a4b6-263c6268c33a",
+        "external:fca49aad-897e-4622-a5bc-d3293c26aa5b",
+        "external:8ac6a415-aa5d-4d08-bb25-372696f6ec4e",
+        "external:c45f8845-4c1e-45b6-a50b-2aef123bb12c"
+      ],
+      "sample_question_ids": [
+        "ee4aa2aa",
+        "5ef9fc48",
+        "e67f9967",
+        "e41018de",
+        "6181924a",
+        "c7cb5186",
+        "235c8338",
+        "b771d175",
+        "05a14e18",
+        "99dedf36",
+        "2cb1ee22",
+        "e7afd0a1",
+        "952fd392",
+        "aacddbd8",
+        "5cc69ee1",
+        "c9a677e9",
+        "8d00cd7c",
+        "505054e3",
+        "92f309b2",
+        "4b424102"
+      ],
+      "updated_at_utc": "2026-09-13T17:10:07.959082+00:00"
+    }
+  }
+}

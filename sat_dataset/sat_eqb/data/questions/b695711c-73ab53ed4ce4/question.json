@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "question_id": "b695711c",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Evaluating statistical claims: Observational studies and experiments ",
+    "skill_code": "Q.G.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "5d299984-b0c3-416d-b959-03fecfb8571e",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1786995568436,
+    "update_date": 1786995568436,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=b695711c&external_id=5d299984-b0c3-416d-b959-03fecfb8571e&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.G.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">A statistician conducted a study to investigate the relationship between the average number of minutes piano students practiced each week and the percentage of correct notes the students played during a recital. For the study, the statistician selected a sample of <math alttext=\"85\"><mn>85</mn>\n</math> piano students at random from all the piano students in a certain region who were in their second year with their conservatory. The table shows the information for <math alttext=\"75\"><mn>75</mn>\n</math> piano students in this sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week.</p>\n<figure class=\"table\"><table border=\"1\">\n<tbody>\n<tr style=\"height: 44.7917px;\">\n<td style=\"width: 19.9241%; height: 44.7917px;\"> </td>\n<th colspan=\"4\" scope=\"colgroup\" style=\"height: 44.7917px; width: 79.8598%; text-align: center;\">Percentage of correct notes the students played during a recital</th>\n</tr>\n<tr style=\"height: 89.5833px;\">\n<th scope=\"col\" style=\"width: 19.9241%; height: 89.5833px;\">Average number of minutes practiced each week</th>\n<th scope=\"col\" style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\">Less than <math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math></th>\n<th scope=\"col\" style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\"><math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math> to <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th scope=\"col\" style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\">Greater than <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th scope=\"col\" style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\">Total</th>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th scope=\"row\" style=\"width: 19.9241%; height: 22.3958px; text-align: left;\"><math alttext=\"50\"><mn>50</mn>\n</math> to <math alttext=\"150\"><mn>150</mn>\n</math></th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"7\"><mn>7</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"28\"><mn>28</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"5\"><mn>5</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"40\"><mn>40</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th scope=\"row\" style=\"width: 19.9241%; height: 22.3958px; text-align: left;\"><math alttext=\"151\"><mn>151</mn>\n</math> or more</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"3\"><mn>3</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"11\"><mn>11</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th scope=\"row\" style=\"width: 19.9241%; height: 22.3958px; text-align: center;\">Total</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"10\"><mn>10</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"39\"><mn>39</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"26\"><mn>26</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"75\"><mn>75</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">Which of the following is the largest population to which the results of the study can be generalized?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>All piano students who were in their second year with their conservatory</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p style=\"text-align: left;\">All piano students in the region</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p style=\"text-align: left;\">All piano students in the region who were in their second year with their conservatory</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p style=\"text-align: left;\">The <math alttext=\"75\"><mn>75</mn>\n</math> piano students in the sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is correct. It’s given that the statistician selected a sample of <math alttext=\"85\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>85</mn></math> piano students at random from all piano students in a certain region who were in their second year with their conservatory. It's also given that the table shows the information for <math alttext=\"75\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>75</mn></math> piano students in the sample who practiced at least <math alttext=\"50\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>50</mn></math> minutes on average each week. Selecting a sample at random from a population allows the results of the study to be generalized to that population, but not beyond it. Therefore, the largest population to which the results of the study can be generalized is the population of all piano students in the region who were in their second year with their conservatory.</p>\n<p>Choice A is incorrect. The results can't be generalized to all piano students who were in their second year with their conservatory since only students in a certain region were sampled.</p>\n<p>Choice B is incorrect. The results can't be generalized to all piano students in the region since only students in their second year with their conservatory were sampled.</p>\n<p>Choice D is incorrect. The results of the study can be generalized beyond the sample itself to the population from which it was drawn.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1786995568436,
+    "pPcc": "SAT#Q",
+    "questionId": "b695711c",
+    "skill_cd": "Q.G.",
+    "score_band_range_cd": 7,
+    "skill_desc": "Evaluating statistical claims: Observational studies and experiments ",
+    "createDate": 1786995568436,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "",
+    "external_id": "5d299984-b0c3-416d-b959-03fecfb8571e",
+    "primary_class_cd": "Q",
+    "uId": "a030bb55-4b11-40b5-8386-d4e8b0ff891d",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">A statistician conducted a study to investigate the relationship between the average number of minutes piano students practiced each week and the percentage of correct notes the students played during a recital. For the study, the statistician selected a sample of <math alttext=\"85\"><mn>85</mn>\n</math> piano students at random from all the piano students in a certain region who were in their second year with their conservatory. The table shows the information for <math alttext=\"75\"><mn>75</mn>\n</math> piano students in this sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week.</p>\n<figure class=\"table\"><table border=\"1\">\n<tbody>\n<tr style=\"height: 44.7917px;\">\n<td style=\"width: 19.9241%; height: 44.7917px;\">&nbsp;</td>\n<th style=\"height: 44.7917px; width: 79.8598%; text-align: center;\" colspan=\"4\" scope=\"colgroup\">Percentage of correct notes the students played during a recital</th>\n</tr>\n<tr style=\"height: 89.5833px;\">\n<th style=\"width: 19.9241%; height: 89.5833px;\" scope=\"col\">Average number of minutes practiced each week</th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Less than <math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\"><math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math> to <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Greater than <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Total</th>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: left;\" scope=\"row\"><math alttext=\"50\"><mn>50</mn>\n</math> to <math alttext=\"150\"><mn>150</mn>\n</math></th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"7\"><mn>7</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"28\"><mn>28</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"5\"><mn>5</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"40\"><mn>40</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: left;\" scope=\"row\"><math alttext=\"151\"><mn>151</mn>\n</math> or more</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"3\"><mn>3</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"11\"><mn>11</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: center;\" scope=\"row\">Total</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"10\"><mn>10</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"39\"><mn>39</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"26\"><mn>26</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"75\"><mn>75</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">Which of the following is the largest population to which the results of the study can be generalized?</p>",
+    "keys": [
+      "22efb381-e8fe-4a76-9dc3-0321b01073b1"
+    ],
+    "answerOptions": [
+      {
+        "id": "be2a375d-c2e8-427f-86f1-a092cc7e4ee6",
+        "content": "<p>All piano students who were in their second year with their conservatory</p>"
+      },
+      {
+        "id": "fed7f4a2-5283-4b10-9764-185e880a6192",
+        "content": "<p style=\"text-align: left;\">All piano students in the region</p>"
+      },
+      {
+        "id": "22efb381-e8fe-4a76-9dc3-0321b01073b1",
+        "content": "<p style=\"text-align: left;\">All piano students in the region who were in their second year with their conservatory</p>"
+      },
+      {
+        "id": "18dd1b19-f480-445d-9013-10c9bac8f91e",
+        "content": "<p style=\"text-align: left;\">The <math alttext=\"75\"><mn>75</mn>\n</math> piano students in the sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is correct. It&rsquo;s given that the statistician selected a sample of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"85\"><mn>85</mn></math> piano students at random from all piano students in a certain region who were in their second year with their conservatory. It's also given that the table shows the information for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"75\"><mn>75</mn></math> piano students in the sample who practiced at least <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"50\"><mn>50</mn></math> minutes on average each week. Selecting a sample at random from a population allows the results of the study to be generalized to that population, but not beyond it. Therefore, the largest population to which the results of the study can be generalized is the population of all piano students in the region who were in their second year with their conservatory.</p>\n<p>Choice A is incorrect. The results can't be generalized to all piano students who were in their second year with their conservatory since only students in a certain region were sampled.</p>\n<p>Choice B is incorrect. The results can't be generalized to all piano students in the region since only students in their second year with their conservatory were sampled.</p>\n<p>Choice D is incorrect. The results of the study can be generalized beyond the sample itself to the population from which it was drawn.</p>",
+    "externalid": "5d299984-b0c3-416d-b959-03fecfb8571e",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: left;\">A statistician conducted a study to investigate the relationship between the average number of minutes piano students practiced each week and the percentage of correct notes the students played during a recital. For the study, the statistician selected a sample of <math alttext=\"85\"><mn>85</mn>\n</math> piano students at random from all the piano students in a certain region who were in their second year with their conservatory. The table shows the information for <math alttext=\"75\"><mn>75</mn>\n</math> piano students in this sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week.</p>\n<figure class=\"table\"><table border=\"1\">\n<tbody>\n<tr style=\"height: 44.7917px;\">\n<td style=\"width: 19.9241%; height: 44.7917px;\">&nbsp;</td>\n<th style=\"height: 44.7917px; width: 79.8598%; text-align: center;\" colspan=\"4\" scope=\"colgroup\">Percentage of correct notes the students played during a recital</th>\n</tr>\n<tr style=\"height: 89.5833px;\">\n<th style=\"width: 19.9241%; height: 89.5833px;\" scope=\"col\">Average number of minutes practiced each week</th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Less than <math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\"><math alttext=\"50 percent sign\"><mn>50</mn><mo>%</mo></math> to <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Greater than <math alttext=\"80 percent sign\"><mn>80</mn><mo>%</mo></math></th>\n<th style=\"width: 14%; height: 89.5833px; text-align: center; vertical-align: middle;\" scope=\"col\">Total</th>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: left;\" scope=\"row\"><math alttext=\"50\"><mn>50</mn>\n</math> to <math alttext=\"150\"><mn>150</mn>\n</math></th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"7\"><mn>7</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"28\"><mn>28</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"5\"><mn>5</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"40\"><mn>40</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: left;\" scope=\"row\"><math alttext=\"151\"><mn>151</mn>\n</math> or more</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"3\"><mn>3</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"11\"><mn>11</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3958px;\">\n<th style=\"width: 19.9241%; height: 22.3958px; text-align: center;\" scope=\"row\">Total</th>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"10\"><mn>10</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"39\"><mn>39</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"26\"><mn>26</mn>\n</math></td>\n<td style=\"width: 14%; height: 22.3958px; text-align: center; vertical-align: middle;\"><math alttext=\"75\"><mn>75</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">Which of the following is the largest population to which the results of the study can be generalized?</p>",
+    "keys": [
+      "22efb381-e8fe-4a76-9dc3-0321b01073b1"
+    ],
+    "answerOptions": [
+      {
+        "id": "be2a375d-c2e8-427f-86f1-a092cc7e4ee6",
+        "content": "<p>All piano students who were in their second year with their conservatory</p>"
+      },
+      {
+        "id": "fed7f4a2-5283-4b10-9764-185e880a6192",
+        "content": "<p style=\"text-align: left;\">All piano students in the region</p>"
+      },
+      {
+        "id": "22efb381-e8fe-4a76-9dc3-0321b01073b1",
+        "content": "<p style=\"text-align: left;\">All piano students in the region who were in their second year with their conservatory</p>"
+      },
+      {
+        "id": "18dd1b19-f480-445d-9013-10c9bac8f91e",
+        "content": "<p style=\"text-align: left;\">The <math alttext=\"75\"><mn>75</mn>\n</math> piano students in the sample who practiced at least <math alttext=\"50\"><mn>50</mn>\n</math> minutes on average each week</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is correct. It&rsquo;s given that the statistician selected a sample of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"85\"><mn>85</mn></math> piano students at random from all piano students in a certain region who were in their second year with their conservatory. It's also given that the table shows the information for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"75\"><mn>75</mn></math> piano students in the sample who practiced at least <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"50\"><mn>50</mn></math> minutes on average each week. Selecting a sample at random from a population allows the results of the study to be generalized to that population, but not beyond it. Therefore, the largest population to which the results of the study can be generalized is the population of all piano students in the region who were in their second year with their conservatory.</p>\n<p>Choice A is incorrect. The results can't be generalized to all piano students who were in their second year with their conservatory since only students in a certain region were sampled.</p>\n<p>Choice B is incorrect. The results can't be generalized to all piano students in the region since only students in their second year with their conservatory were sampled.</p>\n<p>Choice D is incorrect. The results of the study can be generalized beyond the sample itself to the population from which it was drawn.</p>",
+    "externalid": "5d299984-b0c3-416d-b959-03fecfb8571e",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:38.600992+00:00",
+    "modified_time": "2026-09-13T17:09:38.600992+00:00"
+  }
+}

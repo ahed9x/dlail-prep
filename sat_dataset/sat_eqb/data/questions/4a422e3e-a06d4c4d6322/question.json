@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "question_id": "4a422e3e",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Evaluating statistical claims: Observational studies and experiments ",
+    "skill_code": "Q.G.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": null,
+    "ibn": "11044-DC",
+    "program": "SAT",
+    "create_date": 1691007959638,
+    "update_date": 1691007959638,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/results?assessment=SAT&test=Math&question_id=4a422e3e&ibn=11044-DC&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.G.&difficulty=Hard"
+  },
+  "source": "legacy",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p class=\"stem_paragraph\">To determine the mean number of children per household in a community, Tabitha surveyed 20 families at a playground. For the 20 families surveyed, the mean number of children per household was 2.4. Which of the following statements must be true?</p>\n",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The mean number of children per household in the community is 2.4.</p>\n"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>A determination about the mean number of children per household in the community should not be made because the sample size is too small.</p>\n"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The sampling method is flawed and may produce a biased estimate of the mean number of children per household in the community.</p>\n"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>The sampling method is not flawed and is likely to produce an unbiased estimate of the mean number of children per household in the community.</p>\n"
+      }
+    ],
+    "rationale_html": "<p>Choice C is correct. In order to use a sample mean to estimate the mean for a population, the sample must be representative of the population (for example, a simple random sample). In this case, Tabitha surveyed 20 families in a playground. Families in the playground are more likely to have children than other households in the community. Therefore, the sample isn’t representative of the population. Hence, the sampling method is flawed and may produce a biased estimate.<p>Choices A and D are incorrect because they incorrectly assume the sampling method is unbiased. Choice B is incorrect because a sample of size 20 could be large enough to make an estimate if the sample had been representative of all the families in the community.</p></p>\n",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "Multiple Choice"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959638,
+    "pPcc": "SAT#Q",
+    "questionId": "4a422e3e",
+    "skill_cd": "Q.G.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Evaluating statistical claims: Observational studies and experiments ",
+    "createDate": 1691007959638,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "11044-DC",
+    "external_id": null,
+    "primary_class_cd": "Q",
+    "uId": "be1dc607-89e8-4b5d-80c6-7a6be81870c1",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "item_id": "11044-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">To determine the mean number of children per household in a community, Tabitha surveyed 20&nbsp;families at a playground. For the 20 families surveyed, the mean number of children per household was 2.4. Which of the following statements must be true?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p>The mean number of children per household in the community is 2.4.</p>\n"
+        },
+        "b": {
+          "body": "<p>A determination about the mean number of children per household in the community should not be made because the sample size is too small.</p>\n"
+        },
+        "c": {
+          "body": "<p>The sampling method is flawed and may produce a biased estimate of the mean number of children per household in the community.</p>\n"
+        },
+        "d": {
+          "body": "<p>The sampling method is not flawed and is likely to produce an unbiased estimate of the mean number of children per household in the community.</p>\n"
+        }
+      },
+      "correct_choice": "c",
+      "rationale": "<p>Choice C is correct. In order to use a sample mean to estimate the mean for a population, the sample must be representative of the population (for example, a simple random sample). In this case, Tabitha surveyed 20 families in a playground. Families in the playground are more likely to have children than other households in the community. Therefore, the sample isn&rsquo;t representative of the population. Hence, the sampling method is flawed and may produce a biased estimate.<p>Choices A and D are incorrect because they incorrectly assume the sampling method is unbiased. Choice B is incorrect because a sample of size 20 could be large enough to make an estimate if the sample had been representative of all the families in the community.</p></p>\n"
+    }
+  },
+  "raw_payload": {
+    "item_id": "11044-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">To determine the mean number of children per household in a community, Tabitha surveyed 20&nbsp;families at a playground. For the 20 families surveyed, the mean number of children per household was 2.4. Which of the following statements must be true?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p>The mean number of children per household in the community is 2.4.</p>\n"
+        },
+        "b": {
+          "body": "<p>A determination about the mean number of children per household in the community should not be made because the sample size is too small.</p>\n"
+        },
+        "c": {
+          "body": "<p>The sampling method is flawed and may produce a biased estimate of the mean number of children per household in the community.</p>\n"
+        },
+        "d": {
+          "body": "<p>The sampling method is not flawed and is likely to produce an unbiased estimate of the mean number of children per household in the community.</p>\n"
+        }
+      },
+      "correct_choice": "c",
+      "rationale": "<p>Choice C is correct. In order to use a sample mean to estimate the mean for a population, the sample must be representative of the population (for example, a simple random sample). In this case, Tabitha surveyed 20 families in a playground. Families in the playground are more likely to have children than other households in the community. Therefore, the sample isn&rsquo;t representative of the population. Hence, the sampling method is flawed and may produce a biased estimate.<p>Choices A and D are incorrect because they incorrectly assume the sampling method is unbiased. Choice B is incorrect because a sample of size 20 could be large enough to make an estimate if the sample had been representative of all the families in the community.</p></p>\n"
+    }
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:39.446727+00:00",
+    "modified_time": "2026-09-13T17:09:39.446727+00:00"
+  }
+}

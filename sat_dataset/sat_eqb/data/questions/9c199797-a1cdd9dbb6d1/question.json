@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "9c199797",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "44750441-b8b2-4b69-989c-dd7200101899",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=9c199797&external_id=44750441-b8b2-4b69-989c-dd7200101899&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The presence of other individuals of the same species has been observed to mitigate stress in highly social mammals. To investigate whether this phenomenon, known as social buffering, also occurs in reptiles, researchers led by Chelsea <span data-ssml-sub-alias=\"E\">E.</span> Martin monitored stress responses in wild southern Pacific rattlesnakes (<em>Crotalus helleri</em>) in three experimental treatments: when alone, with a rope, and with a companion <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>. The researchers compared the percent change between baseline and peak heart rate in response to a (harmless) disturbance, with higher values indicating higher stress levels.</p>",
+    "stem_html": "<p>Which finding, if true, would most directly support the idea that social buffering occurs among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The average percent change in heart rate was lower among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion than among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Average peak heart rates were highest among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>, but no differences were observed in average peak heart rates between <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p><em><span data-ssml-sub-alias=\"C\">C.</span> helleri </em>with a companion displayed a lower average baseline heart rate and lower average peak heart rate than did solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> or <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Solitary<em> <span data-ssml-sub-alias=\"C\">C.</span> helleri</em> had higher average baseline heart rates than did <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> in the other treatments, but the average percent change in heart rate was smaller among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> than among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it presents a finding that, if true, would most directly support the idea that social buffering—the mitigation of stress by the presence of other animals of the same species—occurs among <em>C. helleri</em>. According to the text, the researchers quantified the amount of stress in <em>C. helleri</em> as the percent change between baseline and peak heart rate, with higher values indicating greater stress. The text also describes the researchers’ three treatments: snakes alone, snakes with a rope, and snakes with a companion <em>C. helleri</em>. If the average percent change in heart rate was lower among snakes with a companion than among either solitary snakes or snakes with a rope, that would indicate two things: snakes accompanied by a companion experienced less stress than they did when alone, and the reduction wasn’t simply the result of any object being present, since the rope didn’t produce the same effect. Together, these results would directly support the conclusion that the companion’s presence mitigated stress, as the social buffering hypothesis predicts.</p><p>Choice B is incorrect because the finding compares peak heart rates among the three treatments rather than the percent change in heart rates among those treatments. The finding also indicates that snakes with a companion and snakes with a rope showed no differences in peak heart rates. If a rope produced the same effect as a companion did, that would suggest that the effect, whatever its extent, isn’t caused specifically by the presence of another individual of the same species and so wouldn’t support the social buffering hypothesis. Choice C is incorrect because the finding addresses absolute baseline and peak heart rates rather than the percent change between them, which is the measure of stress response the researchers used. Lower absolute heart rates in companion-present snakes could reflect a generally calmer state but wouldn’t show that the stress response to the disturbance was reduced and so wouldn’t directly demonstrate social buffering as defined in the study. Choice D is incorrect because the finding states that the percent change in heart rate was smaller among solitary snakes than among snakes with a companion, which would indicate a smaller stress response when alone. This pattern would directly contradict the social buffering hypothesis rather than support it. Furthermore, a comparison of baseline heart rates would be immaterial for determining whether social buffering occurs among <em>C. helleri</em> because the text indicates that a change in heart rate, not average baseline heart rate, indicates a stress response.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#INI",
+    "questionId": "9c199797",
+    "skill_cd": "COE",
+    "child_name": "OSP-436-TXT-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "44750441-b8b2-4b69-989c-dd7200101899",
+    "primary_class_cd": "INI",
+    "uId": "f7eecd55-c57c-4826-95f0-3c3c6e6c60d6",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which finding, if true, would most directly support the idea that social buffering occurs among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>?</p>",
+    "stimulus": "<p>The presence of other individuals of the same species has been observed to mitigate stress in highly social mammals. To investigate whether this phenomenon, known as social buffering, also occurs in reptiles, researchers led by Chelsea <span data-ssml-sub-alias=\"E\">E.</span> Martin monitored stress responses in wild southern Pacific rattlesnakes (<em>Crotalus helleri</em>) in three experimental treatments: when alone, with a rope, and with a companion <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>. The researchers compared the percent change between baseline and peak heart rate in response to a (harmless) disturbance, with higher values indicating higher stress levels.</p>",
+    "keys": [
+      "8934c57c-aa7b-4e3f-81dd-126bc2c30fe2"
+    ],
+    "answerOptions": [
+      {
+        "id": "8934c57c-aa7b-4e3f-81dd-126bc2c30fe2",
+        "content": "<p>The average percent change in heart rate was lower among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion than among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "7769136f-4146-42e1-b28d-616c3050696c",
+        "content": "<p>Average peak heart rates were highest among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>, but no differences were observed in average peak heart rates between <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "b2c7821e-5c6d-4ae6-a1c8-2cad90ceb92a",
+        "content": "<p><em><span data-ssml-sub-alias=\"C\">C.</span> helleri </em>with a companion displayed a lower average baseline heart rate and lower average peak heart rate than did solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> or <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "9c416d89-38e0-47b3-870d-f9b7f906273e",
+        "content": "<p>Solitary<em> <span data-ssml-sub-alias=\"C\">C.</span> helleri</em> had higher average baseline heart rates than did <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> in the other treatments, but the average percent change in heart rate was smaller among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>&nbsp;than among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a finding that, if true, would most directly support the idea that social buffering&mdash;the mitigation of stress by the presence of other animals of the same species&mdash;occurs among <em>C. helleri</em>. According to the text, the researchers quantified the amount of stress in <em>C. helleri</em> as the percent change between baseline and peak heart rate, with higher values indicating greater stress. The text also describes the researchers&rsquo; three treatments: snakes alone, snakes with a rope, and snakes with a companion <em>C. helleri</em>. If the average percent change in heart rate was lower among snakes with a companion than among either solitary snakes or snakes with a rope, that would indicate two things: snakes accompanied by a companion experienced less stress than they did when alone, and the reduction wasn&rsquo;t simply the result of any object being present, since the rope didn&rsquo;t produce the same effect. Together, these results would directly support the conclusion that the companion&rsquo;s presence mitigated stress, as the social buffering hypothesis predicts.</p><p>Choice B is incorrect because the finding compares peak heart rates among the three treatments rather than the percent change in heart rates among those treatments. The finding also indicates that snakes with a companion and snakes with a rope showed no differences in peak heart rates. If a rope produced the same effect as a companion did, that would suggest that the effect, whatever its extent, isn&rsquo;t caused specifically by the presence of another individual of the same species and so wouldn&rsquo;t support the social buffering hypothesis. Choice C is incorrect because the finding addresses absolute baseline and peak heart rates rather than the percent change between them, which is the measure of stress response the researchers used. Lower absolute heart rates in companion-present snakes could reflect a generally calmer state but wouldn&rsquo;t show that the stress response to the disturbance was reduced and so wouldn&rsquo;t directly demonstrate social buffering as defined in the study. Choice D is incorrect because the finding states that the percent change in heart rate was smaller among solitary snakes than among snakes with a companion, which would indicate a smaller stress response when alone. This pattern would directly contradict the social buffering hypothesis rather than support it. Furthermore, a comparison of baseline heart rates would be immaterial for determining whether social buffering occurs among <em>C. helleri</em> because the text indicates that a change in heart rate, not average baseline heart rate, indicates a stress response.</p>",
+    "externalid": "44750441-b8b2-4b69-989c-dd7200101899",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which finding, if true, would most directly support the idea that social buffering occurs among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>?</p>",
+    "stimulus": "<p>The presence of other individuals of the same species has been observed to mitigate stress in highly social mammals. To investigate whether this phenomenon, known as social buffering, also occurs in reptiles, researchers led by Chelsea <span data-ssml-sub-alias=\"E\">E.</span> Martin monitored stress responses in wild southern Pacific rattlesnakes (<em>Crotalus helleri</em>) in three experimental treatments: when alone, with a rope, and with a companion <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>. The researchers compared the percent change between baseline and peak heart rate in response to a (harmless) disturbance, with higher values indicating higher stress levels.</p>",
+    "keys": [
+      "8934c57c-aa7b-4e3f-81dd-126bc2c30fe2"
+    ],
+    "answerOptions": [
+      {
+        "id": "8934c57c-aa7b-4e3f-81dd-126bc2c30fe2",
+        "content": "<p>The average percent change in heart rate was lower among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion than among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "7769136f-4146-42e1-b28d-616c3050696c",
+        "content": "<p>Average peak heart rates were highest among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>, but no differences were observed in average peak heart rates between <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion and <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "b2c7821e-5c6d-4ae6-a1c8-2cad90ceb92a",
+        "content": "<p><em><span data-ssml-sub-alias=\"C\">C.</span> helleri </em>with a companion displayed a lower average baseline heart rate and lower average peak heart rate than did solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> or <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a rope.</p>"
+      },
+      {
+        "id": "9c416d89-38e0-47b3-870d-f9b7f906273e",
+        "content": "<p>Solitary<em> <span data-ssml-sub-alias=\"C\">C.</span> helleri</em> had higher average baseline heart rates than did <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> in the other treatments, but the average percent change in heart rate was smaller among solitary <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em>&nbsp;than among <em><span data-ssml-sub-alias=\"C\">C.</span> helleri</em> with a companion.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a finding that, if true, would most directly support the idea that social buffering&mdash;the mitigation of stress by the presence of other animals of the same species&mdash;occurs among <em>C. helleri</em>. According to the text, the researchers quantified the amount of stress in <em>C. helleri</em> as the percent change between baseline and peak heart rate, with higher values indicating greater stress. The text also describes the researchers&rsquo; three treatments: snakes alone, snakes with a rope, and snakes with a companion <em>C. helleri</em>. If the average percent change in heart rate was lower among snakes with a companion than among either solitary snakes or snakes with a rope, that would indicate two things: snakes accompanied by a companion experienced less stress than they did when alone, and the reduction wasn&rsquo;t simply the result of any object being present, since the rope didn&rsquo;t produce the same effect. Together, these results would directly support the conclusion that the companion&rsquo;s presence mitigated stress, as the social buffering hypothesis predicts.</p><p>Choice B is incorrect because the finding compares peak heart rates among the three treatments rather than the percent change in heart rates among those treatments. The finding also indicates that snakes with a companion and snakes with a rope showed no differences in peak heart rates. If a rope produced the same effect as a companion did, that would suggest that the effect, whatever its extent, isn&rsquo;t caused specifically by the presence of another individual of the same species and so wouldn&rsquo;t support the social buffering hypothesis. Choice C is incorrect because the finding addresses absolute baseline and peak heart rates rather than the percent change between them, which is the measure of stress response the researchers used. Lower absolute heart rates in companion-present snakes could reflect a generally calmer state but wouldn&rsquo;t show that the stress response to the disturbance was reduced and so wouldn&rsquo;t directly demonstrate social buffering as defined in the study. Choice D is incorrect because the finding states that the percent change in heart rate was smaller among solitary snakes than among snakes with a companion, which would indicate a smaller stress response when alone. This pattern would directly contradict the social buffering hypothesis rather than support it. Furthermore, a comparison of baseline heart rates would be immaterial for determining whether social buffering occurs among <em>C. helleri</em> because the text indicates that a change in heart rate, not average baseline heart rate, indicates a stress response.</p>",
+    "externalid": "44750441-b8b2-4b69-989c-dd7200101899",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.731348+00:00",
+    "modified_time": "2026-09-13T17:10:05.731348+00:00"
+  }
+}

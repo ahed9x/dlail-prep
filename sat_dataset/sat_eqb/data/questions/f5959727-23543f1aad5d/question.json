@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "f5959727",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Transitions",
+    "skill_code": "TRA",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "950fb78f-3d1d-481f-8939-613de6443c4c",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061190,
+    "update_date": 1755117061190,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=f5959727&external_id=950fb78f-3d1d-481f-8939-613de6443c4c&domain=Expression+of+Ideas&domain_code=EOI&skill_code=TRA&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Modernista architects championed nature in their designs. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the wavy staircase and ornate floral tilework of Hospital de Sant Pau, a Modernista hospital designed by Lluís Domènech i Montaner, couldn’t exactly grow in a forest. Still, one sees natural influences in Domènech i Montaner’s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical transition?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Furthermore,</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Similarly,</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Of course,</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Thus,</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. \"Of course\" logically signals that the information in this sentence—that \"the wavy staircase and ornate floral tilework\" of the Modernista hospital couldn’t actually grow in a forest—acknowledges an obvious limitation of, or qualification to, the previous claim that Modernista architects championed nature in their designs.</p><p>Choice A is incorrect because \"furthermore\" illogically signals that the information in this sentence merely adds to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital’s features. Choice B is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital’s features. Choice D is incorrect because \"thus\" illogically signals that the information in this sentence is a result of the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital’s features.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061190,
+    "pPcc": "SAT#EOI",
+    "questionId": "f5959727",
+    "skill_cd": "TRA",
+    "score_band_range_cd": 6,
+    "skill_desc": "Transitions",
+    "createDate": 1755117061190,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "950fb78f-3d1d-481f-8939-613de6443c4c",
+    "primary_class_cd": "EOI",
+    "uId": "46e4b0de-57a4-43ea-8ada-1695936ac5ec",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Modernista architects championed nature in their designs. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the wavy staircase and ornate floral tilework of Hospital de Sant Pau, a Modernista hospital designed by Llu&iacute;s Dom&egrave;nech i Montaner, couldn&rsquo;t exactly grow in a forest. Still, one sees natural influences in Dom&egrave;nech i Montaner&rsquo;s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.</p>",
+    "keys": [
+      "7c45aabc-c06c-44d0-9c72-e538200ab618"
+    ],
+    "answerOptions": [
+      {
+        "id": "1f9bc054-8f5a-4012-a43c-385b7fe90775",
+        "content": "<p>Furthermore,</p>"
+      },
+      {
+        "id": "8ec93498-1def-470f-bb47-0d2469b473d1",
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "id": "7c45aabc-c06c-44d0-9c72-e538200ab618",
+        "content": "<p>Of course,</p>"
+      },
+      {
+        "id": "634ebb7d-d345-4c25-821e-e621e4d5fb14",
+        "content": "<p>Thus,</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. \"Of course\" logically signals that the information in this sentence&mdash;that \"the wavy staircase and ornate floral tilework\" of the Modernista hospital couldn&rsquo;t actually grow in a forest&mdash;acknowledges an obvious limitation of, or qualification to, the previous claim that Modernista architects championed nature in their designs.</p><p>Choice A is incorrect because \"furthermore\" illogically signals that the information in this sentence merely adds to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features. Choice B is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features. Choice D is incorrect because \"thus\" illogically signals that the information in this sentence is a result of the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features.</p>",
+    "externalid": "950fb78f-3d1d-481f-8939-613de6443c4c",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Modernista architects championed nature in their designs. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the wavy staircase and ornate floral tilework of Hospital de Sant Pau, a Modernista hospital designed by Llu&iacute;s Dom&egrave;nech i Montaner, couldn&rsquo;t exactly grow in a forest. Still, one sees natural influences in Dom&egrave;nech i Montaner&rsquo;s penchant for curves (rather than right angles) and plant- and animal-inspired flourishes.</p>",
+    "keys": [
+      "7c45aabc-c06c-44d0-9c72-e538200ab618"
+    ],
+    "answerOptions": [
+      {
+        "id": "1f9bc054-8f5a-4012-a43c-385b7fe90775",
+        "content": "<p>Furthermore,</p>"
+      },
+      {
+        "id": "8ec93498-1def-470f-bb47-0d2469b473d1",
+        "content": "<p>Similarly,</p>"
+      },
+      {
+        "id": "7c45aabc-c06c-44d0-9c72-e538200ab618",
+        "content": "<p>Of course,</p>"
+      },
+      {
+        "id": "634ebb7d-d345-4c25-821e-e621e4d5fb14",
+        "content": "<p>Thus,</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. \"Of course\" logically signals that the information in this sentence&mdash;that \"the wavy staircase and ornate floral tilework\" of the Modernista hospital couldn&rsquo;t actually grow in a forest&mdash;acknowledges an obvious limitation of, or qualification to, the previous claim that Modernista architects championed nature in their designs.</p><p>Choice A is incorrect because \"furthermore\" illogically signals that the information in this sentence merely adds to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features. Choice B is incorrect because \"similarly\" illogically signals that the information in this sentence is similar to the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features. Choice D is incorrect because \"thus\" illogically signals that the information in this sentence is a result of the previous claim that Modernista architects championed nature in their designs. Instead, the sentence acknowledges an obvious limitation in how literally that natural influence was expressed in the hospital&rsquo;s features.</p>",
+    "externalid": "950fb78f-3d1d-481f-8939-613de6443c4c",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.544574+00:00",
+    "modified_time": "2026-09-13T17:10:06.544574+00:00"
+  }
+}

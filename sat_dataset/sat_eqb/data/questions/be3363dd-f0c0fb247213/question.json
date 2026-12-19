@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "be3363dd",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Rhetorical Synthesis",
+    "skill_code": "SYN",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "42442008-1f03-4709-8ee5-daab0e253184",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=be3363dd&external_id=42442008-1f03-4709-8ee5-daab0e253184&domain=Expression+of+Ideas&domain_code=EOI&skill_code=SYN&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Suzanne <span data-ssml-sub-alias=\"K\">K.</span> Birner led a study analyzing rocks on the seafloor to better understand the history of Earth’s mantle.</li>\n<li>Rock samples were collected from two seafloor ridges.</li>\n<li>The researchers determined the samples’ period of formation (the Archean eon) and oxidation level (extremely low).</li>\n<li>High temperatures in the Archean likely caused the rocks’ low oxidation.</li>\n<li>Birner’s team suggests the oxidation of Earth’s mantle has remained stable over time, contrary to previous theories.</li>\n<li>The findings help explain the unique conditions that allowed life to develop on Earth.</li>\n</ul></p>",
+    "stem_html": "<p>The student wants to present the study’s research methods. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Birner led a study to better understand the history of Earth’s mantle and explain the conditions that allowed life to develop.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>To further analyze the origins of Earth’s unique conditions, researchers focused on rocks from the Archean eon, when Earth’s temperatures were extremely high.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>By studying these ancient rocks, the team aimed to challenge previous theories about changes in Earth’s mantle over time.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Birner’s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The sentence presents the study’s research methods, explaining that Birner’s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p><p>Choice A is incorrect. The sentence describes the purpose of the study (to understand the history of Earth’s mantle and explain conditions for life); it doesn’t present the study’s research methods. Choice B is incorrect. The sentence notes the study’s focus on rocks from the Archean eon and a characteristic of the eon; it doesn’t present the study’s research methods. Choice C is incorrect. The sentence indicates the goal of the study (to challenge previous theories); it doesn’t present the study’s research methods.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#EOI",
+    "questionId": "be3363dd",
+    "skill_cd": "SYN",
+    "child_name": "OSP-152-SYN-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Rhetorical Synthesis",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "42442008-1f03-4709-8ee5-daab0e253184",
+    "primary_class_cd": "EOI",
+    "uId": "63b9fb71-1e62-4de7-82f2-db62a751426a",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to present the study&rsquo;s research methods. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Suzanne <span data-ssml-sub-alias=\"K\">K.</span> Birner led a study analyzing rocks on the seafloor to better understand the history of Earth&rsquo;s mantle.</li>\n<li>Rock samples were collected from two seafloor ridges.</li>\n<li>The researchers determined the samples&rsquo; period of formation (the Archean eon) and oxidation level (extremely low).</li>\n<li>High temperatures in the Archean likely caused the rocks&rsquo; low oxidation.</li>\n<li>Birner&rsquo;s team suggests the oxidation of Earth&rsquo;s mantle has remained stable over time, contrary to previous theories.</li>\n<li>The findings help explain the unique conditions that allowed life to develop on Earth.</li>\n</ul></p>",
+    "keys": [
+      "a8a73ed2-3f7c-4261-af7c-d8f0a65046d7"
+    ],
+    "answerOptions": [
+      {
+        "id": "3a92c1f3-c8b6-4bcd-afb3-a65d18faad36",
+        "content": "<p>Birner led a study to better understand the history of Earth&rsquo;s mantle and explain the conditions that allowed life to develop.</p>"
+      },
+      {
+        "id": "c331bc29-63ec-497a-8d8d-09adf53287b2",
+        "content": "<p>To further analyze the origins of Earth&rsquo;s unique conditions, researchers focused on rocks from the Archean eon, when Earth&rsquo;s temperatures were extremely high.</p>"
+      },
+      {
+        "id": "982e3438-e7b4-4cef-b09e-b94d68fd2f68",
+        "content": "<p>By studying these ancient rocks, the team aimed to challenge previous theories about changes in Earth&rsquo;s mantle over time.</p>"
+      },
+      {
+        "id": "a8a73ed2-3f7c-4261-af7c-d8f0a65046d7",
+        "content": "<p>Birner&rsquo;s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence presents the study&rsquo;s research methods, explaining that Birner&rsquo;s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p><p>Choice A is incorrect. The sentence describes the purpose of the study (to understand the history of Earth&rsquo;s mantle and explain conditions for life); it doesn&rsquo;t present the study&rsquo;s research methods. Choice B is incorrect. The sentence notes the study&rsquo;s focus on rocks from the Archean eon and a characteristic of the eon; it doesn&rsquo;t present the study&rsquo;s research methods. Choice C is incorrect. The sentence indicates the goal of the study (to challenge previous theories); it doesn&rsquo;t present the study&rsquo;s research methods.</p>",
+    "externalid": "42442008-1f03-4709-8ee5-daab0e253184",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to present the study&rsquo;s research methods. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Suzanne <span data-ssml-sub-alias=\"K\">K.</span> Birner led a study analyzing rocks on the seafloor to better understand the history of Earth&rsquo;s mantle.</li>\n<li>Rock samples were collected from two seafloor ridges.</li>\n<li>The researchers determined the samples&rsquo; period of formation (the Archean eon) and oxidation level (extremely low).</li>\n<li>High temperatures in the Archean likely caused the rocks&rsquo; low oxidation.</li>\n<li>Birner&rsquo;s team suggests the oxidation of Earth&rsquo;s mantle has remained stable over time, contrary to previous theories.</li>\n<li>The findings help explain the unique conditions that allowed life to develop on Earth.</li>\n</ul></p>",
+    "keys": [
+      "a8a73ed2-3f7c-4261-af7c-d8f0a65046d7"
+    ],
+    "answerOptions": [
+      {
+        "id": "3a92c1f3-c8b6-4bcd-afb3-a65d18faad36",
+        "content": "<p>Birner led a study to better understand the history of Earth&rsquo;s mantle and explain the conditions that allowed life to develop.</p>"
+      },
+      {
+        "id": "c331bc29-63ec-497a-8d8d-09adf53287b2",
+        "content": "<p>To further analyze the origins of Earth&rsquo;s unique conditions, researchers focused on rocks from the Archean eon, when Earth&rsquo;s temperatures were extremely high.</p>"
+      },
+      {
+        "id": "982e3438-e7b4-4cef-b09e-b94d68fd2f68",
+        "content": "<p>By studying these ancient rocks, the team aimed to challenge previous theories about changes in Earth&rsquo;s mantle over time.</p>"
+      },
+      {
+        "id": "a8a73ed2-3f7c-4261-af7c-d8f0a65046d7",
+        "content": "<p>Birner&rsquo;s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence presents the study&rsquo;s research methods, explaining that Birner&rsquo;s team analyzed the age and oxidation levels of rock samples collected from two seafloor ridges.</p><p>Choice A is incorrect. The sentence describes the purpose of the study (to understand the history of Earth&rsquo;s mantle and explain conditions for life); it doesn&rsquo;t present the study&rsquo;s research methods. Choice B is incorrect. The sentence notes the study&rsquo;s focus on rocks from the Archean eon and a characteristic of the eon; it doesn&rsquo;t present the study&rsquo;s research methods. Choice C is incorrect. The sentence indicates the goal of the study (to challenge previous theories); it doesn&rsquo;t present the study&rsquo;s research methods.</p>",
+    "externalid": "42442008-1f03-4709-8ee5-daab0e253184",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.579827+00:00",
+    "modified_time": "2026-09-13T17:10:06.579827+00:00"
+  }
+}

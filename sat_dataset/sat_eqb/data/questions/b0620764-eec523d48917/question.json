@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "b0620764",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Rhetorical Synthesis",
+    "skill_code": "SYN",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "f44c0976-8eea-4f60-9365-e7684274c4d9",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061193,
+    "update_date": 1755117061193,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=b0620764&external_id=f44c0976-8eea-4f60-9365-e7684274c4d9&domain=Expression+of+Ideas&domain_code=EOI&skill_code=SYN&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Phobetor, a name drawn from Greek mythology, is an exoplanet that orbits the star PSR B1257+12, also known as Lich.</li>\n<li>Phobetor’s mass is 0.01 times that of Jupiter, or 0.01 Jupiter masses.</li>\n<li>Mastika, which means “gem” or “jewel” in Malay, is an exoplanet that orbits the star HD 179949, also known as Gumala.</li>\n<li>Mastika’s mass is 0.92 Jupiter masses.</li>\n</ul>",
+    "stem_html": "<p>The student wants to make and support a generalization about exoplanets. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Exoplanets that are named Phobetor orbit Lich, and those that are named Mastika orbit Gumala.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Even though Phobetor and Mastika are both exoplanets, their masses are different: Phobetor’s mass is 0.01 Jupiter masses, and Mastika’s is 0.92 Jupiter masses.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Many stars have both a designation and a proper name; for instance, PSR B1257+12 is also known as Lich, and HD 179949 is also known as Gumala.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Exoplanet names have diverse origins, a fact that can be seen in the cases of Phobetor, a name drawn from Greek mythology, and Mastika, which means “gem” or “jewel” in Malay.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The sentence makes and supports a generalization about exoplanets, noting that the names of exoplanets have diverse origins and supporting this with the examples of the origins of \"Phobetor\" and \"Mastika.\"</p><p>Choice A is incorrect. The sentence misrepresents information from the notes, implying that there are multiple exoplanets with the same names. Additionally, the sentence provides no support for its generalization. Choice B is incorrect. The sentence contrasts the masses of two specific exoplanets; it doesn’t make and support a generalization about exoplanets. Choice C is incorrect. The sentence makes and supports a generalization about stars, not exoplanets.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061193,
+    "pPcc": "SAT#EOI",
+    "questionId": "b0620764",
+    "skill_cd": "SYN",
+    "score_band_range_cd": 6,
+    "skill_desc": "Rhetorical Synthesis",
+    "createDate": 1755117061193,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "f44c0976-8eea-4f60-9365-e7684274c4d9",
+    "primary_class_cd": "EOI",
+    "uId": "df907c0b-cb60-48b0-af40-e2cfb0c53f7c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to make and support a generalization about exoplanets. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Phobetor, a name drawn from Greek mythology, is an exoplanet that orbits the star PSR B1257+12, also known as Lich.</li>\n<li>Phobetor&rsquo;s mass is 0.01 times that of Jupiter, or 0.01 Jupiter masses.</li>\n<li>Mastika, which means &ldquo;gem&rdquo; or &ldquo;jewel&rdquo; in Malay, is an exoplanet that orbits the star HD 179949, also known as Gumala.</li>\n<li>Mastika&rsquo;s mass is 0.92 Jupiter masses.</li>\n</ul>",
+    "keys": [
+      "f47233a9-0e93-409d-bf55-5943f39d2555"
+    ],
+    "answerOptions": [
+      {
+        "id": "2e9c3762-0a97-4d03-946e-3f6431c67ae8",
+        "content": "<p>Exoplanets that are named Phobetor orbit Lich, and those that are named Mastika orbit Gumala.</p>"
+      },
+      {
+        "id": "cd05ff86-021c-435f-be1d-cc28b3056641",
+        "content": "<p>Even though Phobetor and Mastika are both exoplanets, their masses are different: Phobetor&rsquo;s mass is 0.01 Jupiter masses, and Mastika&rsquo;s is 0.92 Jupiter masses.</p>"
+      },
+      {
+        "id": "d63a3622-e2e5-4db5-a016-ca26563ef48f",
+        "content": "<p>Many stars have both a designation and a proper name; for instance, PSR B1257+12 is also known as Lich, and HD 179949 is also known as Gumala.</p>"
+      },
+      {
+        "id": "f47233a9-0e93-409d-bf55-5943f39d2555",
+        "content": "<p>Exoplanet names have diverse origins, a fact that can be seen in the cases of Phobetor, a name drawn from Greek mythology, and Mastika, which means &ldquo;gem&rdquo; or &ldquo;jewel&rdquo; in Malay.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence makes and supports a generalization about exoplanets, noting that the names of exoplanets have diverse origins and supporting this with the examples of the origins of \"Phobetor\" and \"Mastika.\"</p><p>Choice A is incorrect. The sentence misrepresents information from the notes, implying that there are multiple exoplanets with the same names. Additionally, the sentence provides no support for its generalization. Choice B is incorrect. The sentence contrasts the masses of two specific exoplanets; it doesn&rsquo;t make and support a generalization about exoplanets. Choice C is incorrect. The sentence makes and supports a generalization about stars, not exoplanets.</p>",
+    "externalid": "f44c0976-8eea-4f60-9365-e7684274c4d9",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to make and support a generalization about exoplanets. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Phobetor, a name drawn from Greek mythology, is an exoplanet that orbits the star PSR B1257+12, also known as Lich.</li>\n<li>Phobetor&rsquo;s mass is 0.01 times that of Jupiter, or 0.01 Jupiter masses.</li>\n<li>Mastika, which means &ldquo;gem&rdquo; or &ldquo;jewel&rdquo; in Malay, is an exoplanet that orbits the star HD 179949, also known as Gumala.</li>\n<li>Mastika&rsquo;s mass is 0.92 Jupiter masses.</li>\n</ul>",
+    "keys": [
+      "f47233a9-0e93-409d-bf55-5943f39d2555"
+    ],
+    "answerOptions": [
+      {
+        "id": "2e9c3762-0a97-4d03-946e-3f6431c67ae8",
+        "content": "<p>Exoplanets that are named Phobetor orbit Lich, and those that are named Mastika orbit Gumala.</p>"
+      },
+      {
+        "id": "cd05ff86-021c-435f-be1d-cc28b3056641",
+        "content": "<p>Even though Phobetor and Mastika are both exoplanets, their masses are different: Phobetor&rsquo;s mass is 0.01 Jupiter masses, and Mastika&rsquo;s is 0.92 Jupiter masses.</p>"
+      },
+      {
+        "id": "d63a3622-e2e5-4db5-a016-ca26563ef48f",
+        "content": "<p>Many stars have both a designation and a proper name; for instance, PSR B1257+12 is also known as Lich, and HD 179949 is also known as Gumala.</p>"
+      },
+      {
+        "id": "f47233a9-0e93-409d-bf55-5943f39d2555",
+        "content": "<p>Exoplanet names have diverse origins, a fact that can be seen in the cases of Phobetor, a name drawn from Greek mythology, and Mastika, which means &ldquo;gem&rdquo; or &ldquo;jewel&rdquo; in Malay.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence makes and supports a generalization about exoplanets, noting that the names of exoplanets have diverse origins and supporting this with the examples of the origins of \"Phobetor\" and \"Mastika.\"</p><p>Choice A is incorrect. The sentence misrepresents information from the notes, implying that there are multiple exoplanets with the same names. Additionally, the sentence provides no support for its generalization. Choice B is incorrect. The sentence contrasts the masses of two specific exoplanets; it doesn&rsquo;t make and support a generalization about exoplanets. Choice C is incorrect. The sentence makes and supports a generalization about stars, not exoplanets.</p>",
+    "externalid": "f44c0976-8eea-4f60-9365-e7684274c4d9",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.808812+00:00",
+    "modified_time": "2026-09-13T17:10:06.808812+00:00"
+  }
+}

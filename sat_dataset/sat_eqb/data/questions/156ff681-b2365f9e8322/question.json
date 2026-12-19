@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "156ff681",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "f88c0e77-479a-4c8d-996f-c9b7d9e730d3",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959376,
+    "update_date": 1691007959376,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=156ff681&external_id=f88c0e77-479a-4c8d-996f-c9b7d9e730d3&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Many governments that regularly transfer money to individuals—to provide supplemental incomes for senior citizens, for example—have long done so electronically, but other countries typically have distributed physical money and have only recently developed electronic transfer infrastructure. Researchers studied the introduction of an electronic transfer system in one such location and found that recipients of electronic transfers consumed a different array of foods than recipients of physical transfers of the same amount did. One potential explanation for this result is that individuals conceive of and allocate funds in physical money differently than they conceive of and allocate funds in electronic form. </p>",
+    "stem_html": "<p>Which finding from the study, if true, would most directly weaken the potential explanation?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Recipients of electronic transfers typically spent their funds at a slower rate than recipients of physical transfers did. </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Nearly every recipient of an electronic transfer withdrew the entire amount in physical money shortly after receiving the transfer.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Recipients of physical transfers tended to purchase food about as frequently as recipients of electronic transfers did. </p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Some recipients of physical transfers received small amounts of money relatively frequently, while others received large amounts relatively infrequently.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. This would weaken the explanation. If the recipients of electronic money immediately withdrew it all as physical money, then both kinds of recipients ended up spending physical money on food. So there must be some other explanation why those who initially received electronic money ate different kinds of food. </p><p>Choice A is incorrect. This wouldn’t weaken the explanation. If anything, it actually supports it: it demonstrates that recipients of electronic money and recipients of physical money have different spending habits. Choice C is incorrect. This wouldn’t weaken the explanation. The explanation we’re testing this choice against is about the way that people might “conceive of and allocate” physical and electronic funds differently. This choice only focuses on the timing, not what they spend the money on. Choice D is incorrect. This would have no impact on the explanation. It doesn’t tell us anything about possible differences between the spending habits of those who spend physical money and those who spend money electronically. </p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959376,
+    "pPcc": "SAT#INI",
+    "questionId": "156ff681",
+    "skill_cd": "COE",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1691007959376,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": null,
+    "external_id": "f88c0e77-479a-4c8d-996f-c9b7d9e730d3",
+    "primary_class_cd": "INI",
+    "uId": "528bee5c-eda6-4ee5-89c4-767405256b1f",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "9426a738-9d8c-47c7-a9a2-4c6b05562b8e",
+    "keys": [
+      "3b7b5e46-cdef-4f6f-aa14-68b02bff86b4"
+    ],
+    "rationale": "<p>Choice B is the best answer. This would weaken the explanation. If the recipients of electronic money immediately withdrew it all as physical money, then both kinds of recipients ended up spending physical money on food. So there must be some other explanation why those who initially received electronic money ate different kinds of food. </p><p>Choice A is incorrect. This wouldn&rsquo;t weaken the explanation. If anything, it actually supports it: it demonstrates that recipients of electronic money and recipients of physical money have different spending habits. Choice C is incorrect. This wouldn&rsquo;t weaken the explanation. The explanation we&rsquo;re testing this choice against is about the way that people might &ldquo;conceive of and allocate&rdquo; physical and electronic funds differently. This choice only focuses on the timing, not what they spend the money on. Choice D is incorrect. This would have no impact on the explanation. It doesn&rsquo;t tell us anything about possible differences between the spending habits of those who spend physical money and those who spend money electronically. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding from the study, if true, would most directly weaken the potential explanation?</p>",
+    "externalid": "f88c0e77-479a-4c8d-996f-c9b7d9e730d3",
+    "stimulus": "<p>Many governments that regularly transfer money to individuals&mdash;to provide supplemental incomes for senior citizens, for example&mdash;have long done so electronically, but other countries typically have distributed physical money and have only recently developed electronic transfer infrastructure. Researchers studied the introduction of an electronic transfer system in one such location and found that recipients of electronic transfers consumed a different array of foods than recipients of physical transfers of the same amount did. One potential explanation for this result is that individuals conceive of and allocate funds in physical money differently than they conceive of and allocate funds in electronic form.&nbsp;</p>",
+    "templateclusterid": "97b87aa2-ca19-417b-9ec2-24713880dbd6",
+    "parenttemplatename": "OSP-KA-TXT-H003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "663d1545-60f7-44a0-b9fa-070a976eaf9a",
+        "content": "<p>Recipients of electronic transfers typically spent their funds at a slower rate than recipients of physical transfers did.&nbsp;</p>"
+      },
+      {
+        "id": "3b7b5e46-cdef-4f6f-aa14-68b02bff86b4",
+        "content": "<p>Nearly every recipient of an electronic transfer withdrew the entire amount in physical money shortly after receiving the transfer.</p>"
+      },
+      {
+        "id": "b46d4d63-1f63-4619-9d59-bd4f12ac3005",
+        "content": "<p>Recipients of physical transfers tended to purchase food about as frequently as recipients of electronic transfers did.&nbsp;</p>"
+      },
+      {
+        "id": "ac7906a4-7c2a-4500-a9eb-f4161e07db75",
+        "content": "<p>Some recipients of physical transfers received small amounts of money relatively frequently, while others received large amounts relatively infrequently.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "9426a738-9d8c-47c7-a9a2-4c6b05562b8e",
+    "keys": [
+      "3b7b5e46-cdef-4f6f-aa14-68b02bff86b4"
+    ],
+    "rationale": "<p>Choice B is the best answer. This would weaken the explanation. If the recipients of electronic money immediately withdrew it all as physical money, then both kinds of recipients ended up spending physical money on food. So there must be some other explanation why those who initially received electronic money ate different kinds of food. </p><p>Choice A is incorrect. This wouldn&rsquo;t weaken the explanation. If anything, it actually supports it: it demonstrates that recipients of electronic money and recipients of physical money have different spending habits. Choice C is incorrect. This wouldn&rsquo;t weaken the explanation. The explanation we&rsquo;re testing this choice against is about the way that people might &ldquo;conceive of and allocate&rdquo; physical and electronic funds differently. This choice only focuses on the timing, not what they spend the money on. Choice D is incorrect. This would have no impact on the explanation. It doesn&rsquo;t tell us anything about possible differences between the spending habits of those who spend physical money and those who spend money electronically. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding from the study, if true, would most directly weaken the potential explanation?</p>",
+    "externalid": "f88c0e77-479a-4c8d-996f-c9b7d9e730d3",
+    "stimulus": "<p>Many governments that regularly transfer money to individuals&mdash;to provide supplemental incomes for senior citizens, for example&mdash;have long done so electronically, but other countries typically have distributed physical money and have only recently developed electronic transfer infrastructure. Researchers studied the introduction of an electronic transfer system in one such location and found that recipients of electronic transfers consumed a different array of foods than recipients of physical transfers of the same amount did. One potential explanation for this result is that individuals conceive of and allocate funds in physical money differently than they conceive of and allocate funds in electronic form.&nbsp;</p>",
+    "templateclusterid": "97b87aa2-ca19-417b-9ec2-24713880dbd6",
+    "parenttemplatename": "OSP-KA-TXT-H003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "663d1545-60f7-44a0-b9fa-070a976eaf9a",
+        "content": "<p>Recipients of electronic transfers typically spent their funds at a slower rate than recipients of physical transfers did.&nbsp;</p>"
+      },
+      {
+        "id": "3b7b5e46-cdef-4f6f-aa14-68b02bff86b4",
+        "content": "<p>Nearly every recipient of an electronic transfer withdrew the entire amount in physical money shortly after receiving the transfer.</p>"
+      },
+      {
+        "id": "b46d4d63-1f63-4619-9d59-bd4f12ac3005",
+        "content": "<p>Recipients of physical transfers tended to purchase food about as frequently as recipients of electronic transfers did.&nbsp;</p>"
+      },
+      {
+        "id": "ac7906a4-7c2a-4500-a9eb-f4161e07db75",
+        "content": "<p>Some recipients of physical transfers received small amounts of money relatively frequently, while others received large amounts relatively infrequently.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.940021+00:00",
+    "modified_time": "2026-09-13T17:10:04.940021+00:00"
+  }
+}

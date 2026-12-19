@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "question_id": "c95686e9",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "4fbe07d0-3558-4621-b4b3-5d8c574429ee",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603430,
+    "update_date": 1785434603430,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=c95686e9&external_id=4fbe07d0-3558-4621-b4b3-5d8c574429ee&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: center;\"><math alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\"><mi>h</mi><mrow><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">The function <math alttext=\"h\"><mi>h</mi>\n</math> estimates a ball's height, in feet, above a floor <math alttext=\"t\"><mi>t</mi>\n</math> seconds after the ball is released, where <math alttext=\"b\"><mi>b</mi>\n</math> is a constant. The function estimates that the ball is <math alttext=\"19.36\"><mn>19.36</mn>\n</math> feet above the floor when it is released at <math alttext=\"t equals 0\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. How many seconds after being released does the function estimate the ball will reach the floor?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"1.1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1.1</mn></math>. It’s given that <math alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math> estimates a ball’s height, in feet, above a floor <math alttext=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>t</mi></math> seconds after the ball is released, where <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> is a constant. It's also given that the function estimates that the ball is <math alttext=\"19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>19.36</mn></math> feet above the floor when it is released at <math alttext=\"t equals 0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. Substituting <math alttext=\"19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>19.36</mn></math> for <math alttext=\"h left parenthesis t right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> and <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math> for <math alttext=\"t\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>t</mi></math> in the given function yields <math alttext=\"19.36 equals minus 16 left parenthesis 0 right parenthesis squared plus b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>19.36</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>b</mi></math>, or <math alttext=\"19.36 equals b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>19.36</mn><mo>=</mo><mi>b</mi></math>. Substituting <math alttext=\"19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>19.36</mn></math> for <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> in function <math alttext=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi></math> yields <math alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus 19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. When the ball reaches the floor, its height is <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math> feet above the floor. Substituting <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math> for <math alttext=\"h left parenthesis t right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> yields <math alttext=\"0 equals minus 16 t squared plus 19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. Adding <math alttext=\"16 t squared\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup></math> to both sides of this equation yields <math alttext=\"16 t squared equals 19.36\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>19.36</mn></math>. Dividing both sides of this equation by <math alttext=\"16\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>16</mn></math> yields <math alttext=\"t squared equals 1.21\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>1.21</mn></math>. Taking the positive square root of both sides of this equation yields <math alttext=\"t equals 1.1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>t</mi><mo>=</mo><mn>1.1</mn></math>. Therefore, the function estimates that the ball will reach the floor <math alttext=\"1.1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1.1</mn></math> seconds after being released. Note that 1.1 and 11/10 are examples of ways to enter a correct answer.</p>",
+    "correct_answers": [
+      "1.1",
+      "11/10"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603430,
+    "pPcc": "SAT#P",
+    "questionId": "c95686e9",
+    "skill_cd": "P.C.",
+    "child_name": "P.C.1XP118.R23CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1785434603430,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "4fbe07d0-3558-4621-b4b3-5d8c574429ee",
+    "primary_class_cd": "P",
+    "uId": "6c7bc59a-b43f-4efb-b142-3d200bdd68af",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\"><mi>h</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">The function <math alttext=\"h\"><mi>h</mi>\n</math> estimates a ball's height, in feet, above a floor <math alttext=\"t\"><mi>t</mi>\n</math> seconds after the ball is released, where <math alttext=\"b\"><mi>b</mi>\n</math> is a constant. The function estimates that the ball is <math alttext=\"19.36\"><mn>19.36</mn>\n</math> feet above the floor when it is released at <math alttext=\"t equals 0\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. How many seconds after being released does the function estimate the ball will reach the floor?</p>",
+    "keys": [
+      "1.1",
+      "11/10"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.1\"><mn>1.1</mn></math>. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math> estimates a ball&rsquo;s height, in feet, above a floor <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> seconds after the ball is released, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is a constant. It's also given that the function estimates that the ball is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> feet above the floor when it is released at <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t equals 0\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> in the given function yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36 equals minus 16 left parenthesis 0 right parenthesis squared plus b\"><mn>19.36</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>b</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36 equals b\"><mn>19.36</mn><mo>=</mo><mi>b</mi></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> in function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus 19.36\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. When the ball reaches the floor, its height is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> feet above the floor. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0 equals minus 16 t squared plus 19.36\"><mn>0</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. Adding <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16 t squared\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16 t squared equals 19.36\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>19.36</mn></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t squared equals 1.21\"><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>1.21</mn></math>. Taking the positive square root of both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t equals 1.1\"><mi>t</mi><mo>=</mo><mn>1.1</mn></math>. Therefore, the function estimates that the ball will reach the floor <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.1\"><mn>1.1</mn></math> seconds after being released. Note that 1.1 and 11/10 are examples of ways to enter a correct answer.</p>",
+    "externalid": "4fbe07d0-3558-4621-b4b3-5d8c574429ee",
+    "correct_answer": [
+      "1.1",
+      "11/10"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\"><mi>h</mi><mfenced><mi>t</mi></mfenced><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">The function <math alttext=\"h\"><mi>h</mi>\n</math> estimates a ball's height, in feet, above a floor <math alttext=\"t\"><mi>t</mi>\n</math> seconds after the ball is released, where <math alttext=\"b\"><mi>b</mi>\n</math> is a constant. The function estimates that the ball is <math alttext=\"19.36\"><mn>19.36</mn>\n</math> feet above the floor when it is released at <math alttext=\"t equals 0\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. How many seconds after being released does the function estimate the ball will reach the floor?</p>",
+    "keys": [
+      "1.1",
+      "11/10"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.1\"><mn>1.1</mn></math>. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus b\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mi>b</mi></math> estimates a ball&rsquo;s height, in feet, above a floor <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> seconds after the ball is released, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is a constant. It's also given that the function estimates that the ball is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> feet above the floor when it is released at <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t equals 0\"><mi>t</mi><mo>=</mo><mn>0</mn></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t\"><mi>t</mi></math> in the given function yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36 equals minus 16 left parenthesis 0 right parenthesis squared plus b\"><mn>19.36</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mrow><mo>(</mo><mn>0</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>+</mo><mi>b</mi></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36 equals b\"><mn>19.36</mn><mo>=</mo><mi>b</mi></math>. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"19.36\"><mn>19.36</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> in function <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis equals minus 16 t squared plus 19.36\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. When the ball reaches the floor, its height is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> feet above the floor. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h left parenthesis t right parenthesis\"><mi>h</mi><mo>(</mo><mi>t</mi><mo>)</mo></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0 equals minus 16 t squared plus 19.36\"><mn>0</mn><mo>=</mo><mo>-</mo><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>+</mo><mn>19.36</mn></math>. Adding <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16 t squared\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup></math> to both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16 t squared equals 19.36\"><mn>16</mn><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>19.36</mn></math>. Dividing both sides of this equation by <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"16\"><mn>16</mn></math> yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t squared equals 1.21\"><msup><mi>t</mi><mn>2</mn></msup><mo>=</mo><mn>1.21</mn></math>. Taking the positive square root of both sides of this equation yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"t equals 1.1\"><mi>t</mi><mo>=</mo><mn>1.1</mn></math>. Therefore, the function estimates that the ball will reach the floor <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1.1\"><mn>1.1</mn></math> seconds after being released. Note that 1.1 and 11/10 are examples of ways to enter a correct answer.</p>",
+    "externalid": "4fbe07d0-3558-4621-b4b3-5d8c574429ee",
+    "correct_answer": [
+      "1.1",
+      "11/10"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:23.790436+00:00",
+    "modified_time": "2026-09-13T17:09:23.790436+00:00"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "question_id": "179edb12",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Geometry and Trigonometry",
+    "domain_code": "S",
+    "skill": "Area and volume",
+    "skill_code": "S.A.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "adc9a053-ace5-4475-8499-b52461f5f6e1",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603431,
+    "update_date": 1785434603431,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=179edb12&external_id=adc9a053-ace5-4475-8499-b52461f5f6e1&domain=Geometry+and+Trigonometry&domain_code=S&skill_code=S.A.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">A right circular cone has a height of <math alttext=\"22 centimeters left parenthesis cm right parenthesis\"><mrow><mn>22</mn></mrow><mo> </mo><mtext>centimeters</mtext><mo> </mo><mrow><mo>(</mo><mtext>cm</mtext><mo>)</mo></mrow></math> and a base with a diameter of <math alttext=\"18 cm\"><mrow><mn>18</mn></mrow><mo> </mo><mtext>cm</mtext></math>. The volume of this cone is <math alttext=\"n pi cm cubed\"><mi>n</mi><mi>π</mi><mo> </mo><msup><mtext>cm</mtext><mn>3</mn></msup></math>. What is the value of <math alttext=\"n\"><mi>n</mi>\n</math>?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"594\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>594</mn></math>. It’s given that the right circular cone has a height of <math alttext=\"22 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>22</mn><mo> </mo><mi>cm</mi></math> and a base with a diameter of <math alttext=\"18 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>18</mn><mo> </mo><mi>cm</mi></math>. Since the diameter of the base of the cone is <math alttext=\"18 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>18</mn><mo> </mo><mi>cm</mi></math>, the radius of the base is <math alttext=\"9 c m\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>9</mn><mo> </mo><mi>cm</mi></math>. The volume <math alttext=\"upper V\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>V</mi></math>, in <math alttext=\"c m cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><msup><mi>cm</mi><mn>3</mn></msup></math>, of a right circular cone can be found using the formula <math alttext=\"upper V equals one third pi r squared h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">π</mo><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>, where <math alttext=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi></math> is the height, in <math alttext=\"cm\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtext>cm</mtext></math>, of the cone and <math alttext=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>r</mi></math> is the radius, in <math alttext=\"cm\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mtext>cm</mtext></math>, of the base of the cone. Substituting <math alttext=\"22\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>22</mn></math> for <math alttext=\"h\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>h</mi></math> and <math alttext=\"9\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>9</mn></math> for <math alttext=\"r\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>r</mi></math> in this formula yields <math alttext=\"upper V equals one third pi left parenthesis 9 right parenthesis squared left parenthesis 22 right parenthesis\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">π</mo><msup><mrow><mo>(</mo><mn>9</mn><mo>)</mo></mrow><mn>2</mn></msup><mo>(</mo><mn>22</mn><mo>)</mo></math>, or <math alttext=\"upper V equals 594 pi\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>V</mi><mo>=</mo><mn>594</mn><mo mathvariant=\"italic\">π</mo></math>. Therefore, the volume of the cone is <math alttext=\"594 pi italic c m cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>594</mn><mo mathvariant=\"italic\">π</mo><mo mathvariant=\"italic\"> </mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It’s given that the volume of the cone is <math alttext=\"n pi italic c m cubed\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi><mo mathvariant=\"italic\">π</mo><mo mathvariant=\"italic\"> </mo><msup><mi>cm</mi><mn>3</mn></msup></math>. Therefore, the value of <math alttext=\"n\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>n</mi></math> is <math alttext=\"594\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>594</mn></math>.</p>",
+    "correct_answers": [
+      "594"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603431,
+    "pPcc": "SAT#S",
+    "questionId": "179edb12",
+    "skill_cd": "S.A.",
+    "child_name": "S.A.3BP015CH006",
+    "score_band_range_cd": 6,
+    "skill_desc": "Area and volume",
+    "createDate": 1785434603431,
+    "program": "SAT",
+    "primary_class_cd_desc": "Geometry and Trigonometry",
+    "ibn": "",
+    "external_id": "adc9a053-ace5-4475-8499-b52461f5f6e1",
+    "primary_class_cd": "S",
+    "uId": "5d6f7463-e8e5-4b18-b3b9-24245ec66fcf",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">A right circular cone has a height of <math alttext=\"22 centimeters left parenthesis cm right parenthesis\"><mrow><mn>22</mn></mrow><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math> and a base with a diameter of <math alttext=\"18 cm\"><mrow><mn>18</mn></mrow><mo>&#160;</mo><mtext>cm</mtext></math>. The volume of this cone is <math alttext=\"n pi cm cubed\"><mi>n</mi><mi>&#960;</mi><mo>&#160;</mo><msup><mtext>cm</mtext><mn>3</mn></msup></math>. What is the value of <math alttext=\"n\"><mi>n</mi>\n</math>?</p>",
+    "keys": [
+      "594"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594\"><mn>594</mn></math>. It&rsquo;s given that the right circular cone has a height of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"22 c m\"><mn>22</mn><mo>&#160;</mo><mi>cm</mi></math> and a base with a diameter of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18 c m\"><mn>18</mn><mo>&#160;</mo><mi>cm</mi></math>. Since the diameter of the base of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18 c m\"><mn>18</mn><mo>&#160;</mo><mi>cm</mi></math>, the radius of the base is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9 c m\"><mn>9</mn><mo>&#160;</mo><mi>cm</mi></math>. The volume <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V\"><mi>V</mi></math>, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c m cubed\"><msup><mi>cm</mi><mn>3</mn></msup></math>, of a right circular cone can be found using the formula <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals one third pi r squared h\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">&#960;</mo><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> is the height, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"cm\"><mtext>cm</mtext></math>, of the cone and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> is the radius, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"cm\"><mtext>cm</mtext></math>, of the base of the cone. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"22\"><mn>22</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9\"><mn>9</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> in this formula yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals one third pi left parenthesis 9 right parenthesis squared left parenthesis 22 right parenthesis\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">&#960;</mo><msup><mfenced><mn>9</mn></mfenced><mn>2</mn></msup><mo>(</mo><mn>22</mn><mo>)</mo></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals 594 pi\"><mi>V</mi><mo>=</mo><mn>594</mn><mo mathvariant=\"italic\">&#960;</mo></math>. Therefore, the volume of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594 pi italic c m cubed\"><mn>594</mn><mo mathvariant=\"italic\">&#960;</mo><mo mathvariant=\"italic\">&#160;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It&rsquo;s given that the volume of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n pi italic c m cubed\"><mi>n</mi><mo mathvariant=\"italic\">&#960;</mo><mo mathvariant=\"italic\">&#160;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. Therefore, the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594\"><mn>594</mn></math>.</p>",
+    "externalid": "adc9a053-ace5-4475-8499-b52461f5f6e1",
+    "correct_answer": [
+      "594"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">A right circular cone has a height of <math alttext=\"22 centimeters left parenthesis cm right parenthesis\"><mrow><mn>22</mn></mrow><mo>&#160;</mo><mtext>centimeters</mtext><mo>&#160;</mo><mfenced><mtext>cm</mtext></mfenced></math> and a base with a diameter of <math alttext=\"18 cm\"><mrow><mn>18</mn></mrow><mo>&#160;</mo><mtext>cm</mtext></math>. The volume of this cone is <math alttext=\"n pi cm cubed\"><mi>n</mi><mi>&#960;</mi><mo>&#160;</mo><msup><mtext>cm</mtext><mn>3</mn></msup></math>. What is the value of <math alttext=\"n\"><mi>n</mi>\n</math>?</p>",
+    "keys": [
+      "594"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594\"><mn>594</mn></math>. It&rsquo;s given that the right circular cone has a height of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"22 c m\"><mn>22</mn><mo>&#160;</mo><mi>cm</mi></math> and a base with a diameter of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18 c m\"><mn>18</mn><mo>&#160;</mo><mi>cm</mi></math>. Since the diameter of the base of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"18 c m\"><mn>18</mn><mo>&#160;</mo><mi>cm</mi></math>, the radius of the base is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9 c m\"><mn>9</mn><mo>&#160;</mo><mi>cm</mi></math>. The volume <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V\"><mi>V</mi></math>, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c m cubed\"><msup><mi>cm</mi><mn>3</mn></msup></math>, of a right circular cone can be found using the formula <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals one third pi r squared h\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">&#960;</mo><msup><mi>r</mi><mn>2</mn></msup><mi>h</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> is the height, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"cm\"><mtext>cm</mtext></math>, of the cone and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> is the radius, in <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"cm\"><mtext>cm</mtext></math>, of the base of the cone. Substituting <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"22\"><mn>22</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"h\"><mi>h</mi></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9\"><mn>9</mn></math> for <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"r\"><mi>r</mi></math> in this formula yields <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals one third pi left parenthesis 9 right parenthesis squared left parenthesis 22 right parenthesis\"><mi>V</mi><mo>=</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo mathvariant=\"italic\">&#960;</mo><msup><mfenced><mn>9</mn></mfenced><mn>2</mn></msup><mo>(</mo><mn>22</mn><mo>)</mo></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"upper V equals 594 pi\"><mi>V</mi><mo>=</mo><mn>594</mn><mo mathvariant=\"italic\">&#960;</mo></math>. Therefore, the volume of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594 pi italic c m cubed\"><mn>594</mn><mo mathvariant=\"italic\">&#960;</mo><mo mathvariant=\"italic\">&#160;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. It&rsquo;s given that the volume of the cone is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n pi italic c m cubed\"><mi>n</mi><mo mathvariant=\"italic\">&#960;</mo><mo mathvariant=\"italic\">&#160;</mo><msup><mi>cm</mi><mn>3</mn></msup></math>. Therefore, the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"n\"><mi>n</mi></math> is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"594\"><mn>594</mn></math>.</p>",
+    "externalid": "adc9a053-ace5-4475-8499-b52461f5f6e1",
+    "correct_answer": [
+      "594"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:47.584142+00:00",
+    "modified_time": "2026-09-13T17:09:47.584142+00:00"
+  }
+}

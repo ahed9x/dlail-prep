@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "20260913T170854Z-bbd8c8ae",
+  "run_label": null,
+  "profile_id": "cd935daee08c9186",
+  "started_at_utc": "2026-09-13T17:08:54.844165+00:00",
+  "root_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb",
+  "filters": {
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "options": [
+      "Advanced Math",
+      "Algebra",
+      "Geometry and Trigonometry",
+      "Problem-Solving and Data Analysis"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "skills": null,
+    "exclude_active_questions": true,
+    "state": null,
+    "include_state_standards": true,
+    "schema_version": "1.0.0"
+  },
+  "flags": {
+    "restart": false,
+    "download_new": true,
+    "download_failed": true,
+    "save_output": true,
+    "download_assets": true,
+    "continue_on_error": true,
+    "include_state_standards": true
+  },
+  "amount": "all",
+  "rate_limit": {
+    "max_requests_per_second": 3.0,
+    "min_request_interval_seconds": 0.3333333333333333
+  }
+}

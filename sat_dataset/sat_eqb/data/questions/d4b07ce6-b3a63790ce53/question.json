@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "d4b07ce6",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Rhetorical Synthesis",
+    "skill_code": "SYN",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "f5cdc738-f25b-4daa-8a0a-e4a24333ca68",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=d4b07ce6&external_id=f5cdc738-f25b-4daa-8a0a-e4a24333ca68&domain=Expression+of+Ideas&domain_code=EOI&skill_code=SYN&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Shanawdithit (1801–1829) was a Beothuk cartographer (mapmaker).</li>\n<li>Her maps of Newfoundland’s Beothuk Lake outline both the lake and various points around the lake where encounters between the Indigenous Beothuk people and British colonists occurred.</li>\n<li>Her maps are notable for depicting the experiences the Beothuk had within the landscape.</li>\n<li>Contemporary Potawatomi cartographer Margaret Pearce: Indigenous cartography emphasizes “experienced space, or place, as opposed to the Western convention of depicting space as universal, homogenized, and devoid of human experience.”</li>\n<li>Pearce: “Indigenous cartographies are as diverse as Indigenous cultures, from Hawaiian performative cartographies to Navajo verbal maps and sand paintings.”</li>\n</ul></p>",
+    "stem_html": "<p>The student wants to describe Shanawdithit’s approach and explain its significance. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Shanawdithit’s maps are part of a broader tradition of Indigenous cartography that, according to Pearce, ranges from “Hawaiian performative cartographies to Navajo verbal maps and sand paintings.”</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Shanawdithit mapped Beothuk Lake through significant encounters that occurred there, an approach described as “depicting space as universal [and] homogenized.”</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>According to Pearce, Indigenous cartography, such as Shanawdithit’s maps of Beothuk Lake, emphasizes “experienced space, or place,” with a variety of approaches that reflect the diversity of Indigenous cultures.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>By depicting experiences of the Beothuk that occurred around Beothuk Lake, Shanawdithit’s maps reflect Indigenous cartography’s emphasis on “experienced space, or place” rather than the landscape alone.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The sentence accomplishes both parts of the goal. It describes Shanawdithit’s approach by noting that she depicted experiences of the Beothuk that occurred around Beothuk Lake, and it explains the significance of that approach by connecting it to Indigenous cartography’s emphasis on “experienced space, or place.”</p><p>Choice A is incorrect. While the sentence places Shanawdithit’s maps within the broader tradition of Indigenous cartography, it doesn’t describe her specific approach to mapmaking or explain its significance. Choice B is incorrect. While the sentence does describe Shanawdithit’s approach to mapmaking, it misrepresents information in the notes when explaining the significance of that approach. “Depicting space as universal [and] homogenized” is described as a Western convention, not a convention of Indigenous cartography. Choice C is incorrect. While the sentence mentions Shanawdithit’s maps as an example of Indigenous cartography, it focuses primarily on the broader tradition rather than describing Shanawdithit’s specific approach and explaining its significance.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#EOI",
+    "questionId": "d4b07ce6",
+    "skill_cd": "SYN",
+    "child_name": "OSP-168-SYN-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Rhetorical Synthesis",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "f5cdc738-f25b-4daa-8a0a-e4a24333ca68",
+    "primary_class_cd": "EOI",
+    "uId": "ef58fde4-19e4-4730-aa32-e91bede9da02",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to describe Shanawdithit&rsquo;s approach and explain its significance. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Shanawdithit (1801&ndash;1829) was a Beothuk cartographer (mapmaker).</li>\n<li>Her maps of Newfoundland&rsquo;s Beothuk Lake outline both the lake and various points around the lake where encounters between the Indigenous Beothuk people and British colonists occurred.</li>\n<li>Her maps are notable for depicting the experiences the Beothuk had within the landscape.</li>\n<li>Contemporary Potawatomi cartographer Margaret Pearce: Indigenous cartography emphasizes &ldquo;experienced space, or place, as opposed to the Western convention of depicting space as universal, homogenized, and devoid of human experience.&rdquo;</li>\n<li>Pearce: &ldquo;Indigenous cartographies are as diverse as Indigenous cultures, from Hawaiian performative cartographies to Navajo verbal maps and sand paintings.&rdquo;</li>\n</ul></p>",
+    "keys": [
+      "38c8ad48-8be8-474a-b611-c879f23361e1"
+    ],
+    "answerOptions": [
+      {
+        "id": "44ba6413-6850-40a3-93b3-589faa983118",
+        "content": "<p>Shanawdithit&rsquo;s maps are part of a broader tradition of Indigenous cartography that, according to Pearce, ranges from &ldquo;Hawaiian performative cartographies to Navajo verbal maps and sand paintings.&rdquo;</p>"
+      },
+      {
+        "id": "4fd5c6c6-71d3-4319-8d8b-affe0dbff132",
+        "content": "<p>Shanawdithit mapped Beothuk Lake through significant encounters that occurred there, an approach described as &ldquo;depicting space as universal [and] homogenized.&rdquo;</p>"
+      },
+      {
+        "id": "450c307c-b726-414c-80dc-5ef86afe3e3a",
+        "content": "<p>According to Pearce, Indigenous cartography, such as Shanawdithit&rsquo;s maps of Beothuk Lake, emphasizes &ldquo;experienced space, or place,&rdquo; with a variety of approaches that reflect the diversity of Indigenous cultures.</p>"
+      },
+      {
+        "id": "38c8ad48-8be8-474a-b611-c879f23361e1",
+        "content": "<p>By depicting experiences of the Beothuk that occurred around Beothuk Lake, Shanawdithit&rsquo;s maps reflect Indigenous cartography&rsquo;s emphasis on &ldquo;experienced space, or place&rdquo; rather than the landscape alone.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence accomplishes both parts of the goal. It describes Shanawdithit&rsquo;s approach by noting that she depicted experiences of the Beothuk that occurred around Beothuk Lake, and it explains the significance of that approach by connecting it to Indigenous cartography&rsquo;s emphasis on &ldquo;experienced space, or place.&rdquo;</p><p>Choice A is incorrect. While the sentence places Shanawdithit&rsquo;s maps within the broader tradition of Indigenous cartography, it doesn&rsquo;t describe her specific approach to mapmaking or explain its significance. Choice B is incorrect. While the sentence does describe Shanawdithit&rsquo;s approach to mapmaking, it misrepresents information in the notes when explaining the significance of that approach. &ldquo;Depicting space as universal [and] homogenized&rdquo; is described as a Western convention, not a convention of Indigenous cartography. Choice C is incorrect. While the sentence mentions Shanawdithit&rsquo;s maps as an example of Indigenous cartography, it focuses primarily on the broader tradition rather than describing Shanawdithit&rsquo;s specific approach and explaining its significance.</p>",
+    "externalid": "f5cdc738-f25b-4daa-8a0a-e4a24333ca68",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to describe Shanawdithit&rsquo;s approach and explain its significance. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>Shanawdithit (1801&ndash;1829) was a Beothuk cartographer (mapmaker).</li>\n<li>Her maps of Newfoundland&rsquo;s Beothuk Lake outline both the lake and various points around the lake where encounters between the Indigenous Beothuk people and British colonists occurred.</li>\n<li>Her maps are notable for depicting the experiences the Beothuk had within the landscape.</li>\n<li>Contemporary Potawatomi cartographer Margaret Pearce: Indigenous cartography emphasizes &ldquo;experienced space, or place, as opposed to the Western convention of depicting space as universal, homogenized, and devoid of human experience.&rdquo;</li>\n<li>Pearce: &ldquo;Indigenous cartographies are as diverse as Indigenous cultures, from Hawaiian performative cartographies to Navajo verbal maps and sand paintings.&rdquo;</li>\n</ul></p>",
+    "keys": [
+      "38c8ad48-8be8-474a-b611-c879f23361e1"
+    ],
+    "answerOptions": [
+      {
+        "id": "44ba6413-6850-40a3-93b3-589faa983118",
+        "content": "<p>Shanawdithit&rsquo;s maps are part of a broader tradition of Indigenous cartography that, according to Pearce, ranges from &ldquo;Hawaiian performative cartographies to Navajo verbal maps and sand paintings.&rdquo;</p>"
+      },
+      {
+        "id": "4fd5c6c6-71d3-4319-8d8b-affe0dbff132",
+        "content": "<p>Shanawdithit mapped Beothuk Lake through significant encounters that occurred there, an approach described as &ldquo;depicting space as universal [and] homogenized.&rdquo;</p>"
+      },
+      {
+        "id": "450c307c-b726-414c-80dc-5ef86afe3e3a",
+        "content": "<p>According to Pearce, Indigenous cartography, such as Shanawdithit&rsquo;s maps of Beothuk Lake, emphasizes &ldquo;experienced space, or place,&rdquo; with a variety of approaches that reflect the diversity of Indigenous cultures.</p>"
+      },
+      {
+        "id": "38c8ad48-8be8-474a-b611-c879f23361e1",
+        "content": "<p>By depicting experiences of the Beothuk that occurred around Beothuk Lake, Shanawdithit&rsquo;s maps reflect Indigenous cartography&rsquo;s emphasis on &ldquo;experienced space, or place&rdquo; rather than the landscape alone.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The sentence accomplishes both parts of the goal. It describes Shanawdithit&rsquo;s approach by noting that she depicted experiences of the Beothuk that occurred around Beothuk Lake, and it explains the significance of that approach by connecting it to Indigenous cartography&rsquo;s emphasis on &ldquo;experienced space, or place.&rdquo;</p><p>Choice A is incorrect. While the sentence places Shanawdithit&rsquo;s maps within the broader tradition of Indigenous cartography, it doesn&rsquo;t describe her specific approach to mapmaking or explain its significance. Choice B is incorrect. While the sentence does describe Shanawdithit&rsquo;s approach to mapmaking, it misrepresents information in the notes when explaining the significance of that approach. &ldquo;Depicting space as universal [and] homogenized&rdquo; is described as a Western convention, not a convention of Indigenous cartography. Choice C is incorrect. While the sentence mentions Shanawdithit&rsquo;s maps as an example of Indigenous cartography, it focuses primarily on the broader tradition rather than describing Shanawdithit&rsquo;s specific approach and explaining its significance.</p>",
+    "externalid": "f5cdc738-f25b-4daa-8a0a-e4a24333ca68",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.844748+00:00",
+    "modified_time": "2026-09-13T17:10:06.844748+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "c7cb5186",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "fbb2333b-35cb-42c0-a8d9-51a3c5581770",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601264,
+    "update_date": 1785434601264,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=c7cb5186&external_id=fbb2333b-35cb-42c0-a8d9-51a3c5581770&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In a US national election, one might expect major-party campaigns to focus on the most populous states. However, if polls and past voting data suggest that the outcome in a given state is a foregone conclusion, a campaign will not invest its resources there. Ultimately, a state’s voting record and polling data, not its population size, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its importance to campaigns.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>determines</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>determining</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>has determined</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>determine</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The convention being tested is the use of verb forms in a sentence. The plural verb “determine” supplies the main clause with a finite main verb and agrees in number with the plural subject “a state’s voting record and polling data.”</p><p>Choice A is incorrect because the singular verb “determines” doesn’t agree in number with the plural subject “a state’s voting record and polling data.” Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle “determining” doesn’t supply the main clause with a finite plural verb. Choice C is incorrect because the singular verb “has determined” doesn’t agree in number with the plural subject “a state’s voting record and polling data.”</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601264,
+    "pPcc": "SAT#SEC",
+    "questionId": "c7cb5186",
+    "skill_cd": "FSS",
+    "child_name": "OSP-013-SEC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1785434601264,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "fbb2333b-35cb-42c0-a8d9-51a3c5581770",
+    "primary_class_cd": "SEC",
+    "uId": "76fd98f4-747c-4ac3-bacd-43d23bc8eed5",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In a US national election, one might expect major-party campaigns to focus on the most populous states. However, if polls and past voting data suggest that the outcome in a given state is a foregone conclusion, a campaign will not invest its resources there. Ultimately, a state&rsquo;s voting record and polling data, not its population size, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its importance to campaigns.</p>",
+    "keys": [
+      "16be279e-4ab1-434d-b917-00cf98257321"
+    ],
+    "answerOptions": [
+      {
+        "id": "1f229703-2988-4ac4-9c16-19f0b5f13b18",
+        "content": "<p>determines</p>"
+      },
+      {
+        "id": "5f758353-4366-468e-b998-db32f4a9a51e",
+        "content": "<p>determining</p>"
+      },
+      {
+        "id": "3a467f9f-3316-4cd6-9f9f-d655dee5ad9d",
+        "content": "<p>has determined</p>"
+      },
+      {
+        "id": "16be279e-4ab1-434d-b917-00cf98257321",
+        "content": "<p>determine</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms in a sentence. The plural verb &ldquo;determine&rdquo; supplies the main clause with a finite main verb and agrees in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo;</p><p>Choice A is incorrect because the singular verb &ldquo;determines&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo; Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle &ldquo;determining&rdquo; doesn&rsquo;t supply the main clause with a finite plural verb. Choice C is incorrect because the singular verb &ldquo;has determined&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo;</p>",
+    "externalid": "fbb2333b-35cb-42c0-a8d9-51a3c5581770",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In a US national election, one might expect major-party campaigns to focus on the most populous states. However, if polls and past voting data suggest that the outcome in a given state is a foregone conclusion, a campaign will not invest its resources there. Ultimately, a state&rsquo;s voting record and polling data, not its population size, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its importance to campaigns.</p>",
+    "keys": [
+      "16be279e-4ab1-434d-b917-00cf98257321"
+    ],
+    "answerOptions": [
+      {
+        "id": "1f229703-2988-4ac4-9c16-19f0b5f13b18",
+        "content": "<p>determines</p>"
+      },
+      {
+        "id": "5f758353-4366-468e-b998-db32f4a9a51e",
+        "content": "<p>determining</p>"
+      },
+      {
+        "id": "3a467f9f-3316-4cd6-9f9f-d655dee5ad9d",
+        "content": "<p>has determined</p>"
+      },
+      {
+        "id": "16be279e-4ab1-434d-b917-00cf98257321",
+        "content": "<p>determine</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The convention being tested is the use of verb forms in a sentence. The plural verb &ldquo;determine&rdquo; supplies the main clause with a finite main verb and agrees in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo;</p><p>Choice A is incorrect because the singular verb &ldquo;determines&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo; Choice B is incorrect because it results in an ungrammatical sentence. The nonfinite participle &ldquo;determining&rdquo; doesn&rsquo;t supply the main clause with a finite plural verb. Choice C is incorrect because the singular verb &ldquo;has determined&rdquo; doesn&rsquo;t agree in number with the plural subject &ldquo;a state&rsquo;s voting record and polling data.&rdquo;</p>",
+    "externalid": "fbb2333b-35cb-42c0-a8d9-51a3c5581770",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.503244+00:00",
+    "modified_time": "2026-09-13T17:10:07.503244+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "3a489e1e",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "ccfafc3d-5b74-4194-a041-8bc4d7116868",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601268,
+    "update_date": 1785434601268,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=3a489e1e&external_id=ccfafc3d-5b74-4194-a041-8bc4d7116868&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Born in Chile in 1917, artist and ethnomusicologist Violeta Parra was a pioneer in the <em><span lang=\"es\">nueva canción chilena</span></em> (Chilean New Song) movement that emerged in the late 1950s and then spread throughout Latin America, Portugal, and Spain as <em><span lang=\"es\">nueva canción</span></em>. Parra traveled all over Chile compiling extensive records of authentic folk music as well as recipes, proverbs, and other facets of cultural history. These records formed the foundation for the early movement’s revival of traditional Chilean folk forms in new songs that represented modern realities of the working class and strongly advocated for social change. <span aria-label=\"Referenced Content\" role=\"region\" style=\"text-decoration: underline;\">As the movement spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded.</span></p>",
+    "stem_html": "<p>Which detail about songs associated with <em><span lang=\"es\">nueva canción</span></em>, if true, would best illustrate the underlined claim?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Many feature political commentary addressing contemporary issues that stemmed from shared experiences of European colonization in Latin American countries.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Many demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>, a genre of narrative songs from Mexico that had come to be characterized by political themes in the early 1800s.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Many were written with parts meant to be played on the <em><span lang=\"es\">quena</span></em>, a traditional flute used across Andean countries, including Chile.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Many were produced by Argentinian artists in the late 1950s, with others by artists in additional Latin American countries first emerging soon after.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it presents a detail that, if true, would most effectively illustrate the underlined claim that as <em><span lang=\"es\">nueva canción</span></em> spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded. The text explains that the movement was initially founded on traditional Chilean folk forms compiled by Parra, so if many <em><span lang=\"es\">nueva canción</span></em> songs demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>—a Mexican narrative song genre—that would show that a musical tradition originating outside Chile became part of the movement’s foundation, directly illustrating the text’s claim about how the breadth of <em><span lang=\"es\">nueva canción</span></em> expanded.</p><p>Choice A is incorrect because the finding addresses lyrical content—political commentary on issues stemming from European colonization—rather than musical traditions. Even if <em><span lang=\"es\">nueva canción</span></em> songs across different countries share political themes, that doesn’t indicate that new musical forms or styles were incorporated into the movement’s foundation. Thematic content is distinct from the musical traditions that songs draw on stylistically. Choice C is incorrect because the <em><span lang=\"es\">quena</span></em> is described as a “traditional flute used across Andean countries, including Chile,” meaning it’s part of the Chilean folk tradition that underpinned <em><span lang=\"es\">nueva canción</span></em> at its origin. Use of the <em><span lang=\"es\">quena</span></em> therefore wouldn’t illustrate the incorporation of musical traditions beyond those that founded the early movement in Chile. Choice D is incorrect because the finding establishes only that artists in additional Latin American countries produced <em><span lang=\"es\">nueva canción</span></em> songs, not that those artists incorporated musical traditions from their own countries into the movement. Artists in other countries could still have been drawing on the same Chilean folk forms that originally founded the movement, so geographic spread alone doesn’t illustrate an expansion of musical traditions.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601268,
+    "pPcc": "SAT#INI",
+    "questionId": "3a489e1e",
+    "skill_cd": "COE",
+    "child_name": "OSP-406-TXT-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601268,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "ccfafc3d-5b74-4194-a041-8bc4d7116868",
+    "primary_class_cd": "INI",
+    "uId": "29b02e1e-6ffd-4513-a7a8-2defa6ffe2c6",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which detail about songs associated with <em><span lang=\"es\">nueva canci&oacute;n</span></em>, if true, would best illustrate the underlined claim?</p>",
+    "stimulus": "<p>Born in Chile in 1917, artist and ethnomusicologist Violeta Parra was a pioneer in the <em><span lang=\"es\">nueva canci&oacute;n chilena</span></em> (Chilean New Song) movement that emerged in the late 1950s and then spread throughout Latin America, Portugal, and Spain as <em><span lang=\"es\">nueva canci&oacute;n</span></em>. Parra traveled all over Chile compiling extensive records of authentic folk music as well as recipes, proverbs, and other facets of cultural history. These records formed the foundation for the early movement&rsquo;s revival of traditional Chilean folk forms in new songs that represented modern realities of the working class and strongly advocated for social change. <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">As the movement spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded.</span></p>",
+    "keys": [
+      "d7d3f392-e470-4d88-a249-3c8e1e6f55d4"
+    ],
+    "answerOptions": [
+      {
+        "id": "ac320606-787b-47ab-8165-d7e507ab0e46",
+        "content": "<p>Many feature political commentary addressing contemporary issues that stemmed from shared experiences of European colonization in Latin American countries.</p>"
+      },
+      {
+        "id": "d7d3f392-e470-4d88-a249-3c8e1e6f55d4",
+        "content": "<p>Many demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>, a genre of narrative songs from Mexico that had come to be characterized by political themes in the early 1800s.</p>"
+      },
+      {
+        "id": "74481ab7-36f4-48e8-bad3-59887a6438c6",
+        "content": "<p>Many were written with parts meant to be played on the <em><span lang=\"es\">quena</span></em>, a traditional flute used across Andean countries, including Chile.</p>"
+      },
+      {
+        "id": "1b0892c3-74c3-47de-84ed-3b6a0b7eb5d4",
+        "content": "<p>Many were produced by Argentinian artists in the late 1950s, with others by artists in additional Latin American countries first emerging soon after.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it presents a detail that, if true, would most effectively illustrate the underlined claim that as <em><span lang=\"es\">nueva canci&oacute;n</span></em> spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded. The text explains that the movement was initially founded on traditional Chilean folk forms compiled by Parra, so if many <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>&mdash;a Mexican narrative song genre&mdash;that would show that a musical tradition originating outside Chile became part of the movement&rsquo;s foundation, directly illustrating the text&rsquo;s claim about how the breadth of <em><span lang=\"es\">nueva canci&oacute;n</span></em> expanded.</p><p>Choice A is incorrect because the finding addresses lyrical content&mdash;political commentary on issues stemming from European colonization&mdash;rather than musical traditions. Even if <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs across different countries share political themes, that doesn&rsquo;t indicate that new musical forms or styles were incorporated into the movement&rsquo;s foundation. Thematic content is distinct from the musical traditions that songs draw on stylistically. Choice C is incorrect because the <em><span lang=\"es\">quena</span></em> is described as a &ldquo;traditional flute used across Andean countries, including Chile,&rdquo; meaning it&rsquo;s part of the Chilean folk tradition that underpinned <em><span lang=\"es\">nueva canci&oacute;n</span></em> at its origin. Use of the <em><span lang=\"es\">quena</span></em> therefore wouldn&rsquo;t illustrate the incorporation of musical traditions beyond those that founded the early movement in Chile. Choice D is incorrect because the finding establishes only that artists in additional Latin American countries produced <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs, not that those artists incorporated musical traditions from their own countries into the movement. Artists in other countries could still have been drawing on the same Chilean folk forms that originally founded the movement, so geographic spread alone doesn&rsquo;t illustrate an expansion of musical traditions.</p>",
+    "externalid": "ccfafc3d-5b74-4194-a041-8bc4d7116868",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which detail about songs associated with <em><span lang=\"es\">nueva canci&oacute;n</span></em>, if true, would best illustrate the underlined claim?</p>",
+    "stimulus": "<p>Born in Chile in 1917, artist and ethnomusicologist Violeta Parra was a pioneer in the <em><span lang=\"es\">nueva canci&oacute;n chilena</span></em> (Chilean New Song) movement that emerged in the late 1950s and then spread throughout Latin America, Portugal, and Spain as <em><span lang=\"es\">nueva canci&oacute;n</span></em>. Parra traveled all over Chile compiling extensive records of authentic folk music as well as recipes, proverbs, and other facets of cultural history. These records formed the foundation for the early movement&rsquo;s revival of traditional Chilean folk forms in new songs that represented modern realities of the working class and strongly advocated for social change. <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content\">As the movement spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded.</span></p>",
+    "keys": [
+      "d7d3f392-e470-4d88-a249-3c8e1e6f55d4"
+    ],
+    "answerOptions": [
+      {
+        "id": "ac320606-787b-47ab-8165-d7e507ab0e46",
+        "content": "<p>Many feature political commentary addressing contemporary issues that stemmed from shared experiences of European colonization in Latin American countries.</p>"
+      },
+      {
+        "id": "d7d3f392-e470-4d88-a249-3c8e1e6f55d4",
+        "content": "<p>Many demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>, a genre of narrative songs from Mexico that had come to be characterized by political themes in the early 1800s.</p>"
+      },
+      {
+        "id": "74481ab7-36f4-48e8-bad3-59887a6438c6",
+        "content": "<p>Many were written with parts meant to be played on the <em><span lang=\"es\">quena</span></em>, a traditional flute used across Andean countries, including Chile.</p>"
+      },
+      {
+        "id": "1b0892c3-74c3-47de-84ed-3b6a0b7eb5d4",
+        "content": "<p>Many were produced by Argentinian artists in the late 1950s, with others by artists in additional Latin American countries first emerging soon after.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it presents a detail that, if true, would most effectively illustrate the underlined claim that as <em><span lang=\"es\">nueva canci&oacute;n</span></em> spread beyond Chile, the breadth of musical traditions incorporated into its foundation also expanded. The text explains that the movement was initially founded on traditional Chilean folk forms compiled by Parra, so if many <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs demonstrate the stylistic influence of <em><span lang=\"es\">corrido</span></em>&mdash;a Mexican narrative song genre&mdash;that would show that a musical tradition originating outside Chile became part of the movement&rsquo;s foundation, directly illustrating the text&rsquo;s claim about how the breadth of <em><span lang=\"es\">nueva canci&oacute;n</span></em> expanded.</p><p>Choice A is incorrect because the finding addresses lyrical content&mdash;political commentary on issues stemming from European colonization&mdash;rather than musical traditions. Even if <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs across different countries share political themes, that doesn&rsquo;t indicate that new musical forms or styles were incorporated into the movement&rsquo;s foundation. Thematic content is distinct from the musical traditions that songs draw on stylistically. Choice C is incorrect because the <em><span lang=\"es\">quena</span></em> is described as a &ldquo;traditional flute used across Andean countries, including Chile,&rdquo; meaning it&rsquo;s part of the Chilean folk tradition that underpinned <em><span lang=\"es\">nueva canci&oacute;n</span></em> at its origin. Use of the <em><span lang=\"es\">quena</span></em> therefore wouldn&rsquo;t illustrate the incorporation of musical traditions beyond those that founded the early movement in Chile. Choice D is incorrect because the finding establishes only that artists in additional Latin American countries produced <em><span lang=\"es\">nueva canci&oacute;n</span></em> songs, not that those artists incorporated musical traditions from their own countries into the movement. Artists in other countries could still have been drawing on the same Chilean folk forms that originally founded the movement, so geographic spread alone doesn&rsquo;t illustrate an expansion of musical traditions.</p>",
+    "externalid": "ccfafc3d-5b74-4194-a041-8bc4d7116868",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.410864+00:00",
+    "modified_time": "2026-09-13T17:10:04.410864+00:00"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "20260913T170840Z-552b86c5",
+  "run_label": null,
+  "profile_id": "7ae955d5656c7c22",
+  "status": "completed",
+  "started_at_utc": "2026-09-13T17:08:40.191959+00:00",
+  "finished_at_utc": "2026-09-13T17:08:41.550829+00:00",
+  "duration_seconds": 1.3589,
+  "root_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb",
+  "run_dir": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5",
+  "run_progress_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\run-progress.json",
+  "data_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\data.jsonl",
+  "data_stats_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\data-stats.json",
+  "profile_state_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\state\\profiles\\7ae955d5656c7c22.json",
+  "selection": {
+    "available_count": 287,
+    "requested_count": 5,
+    "candidate_count": 0,
+    "skipped_success_count": 5,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 0,
+    "processed_count": 0,
+    "success_count": 0,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "requests": {
+    "max_requests_per_second": 3.0,
+    "min_request_interval_seconds": 0.3333333333333333,
+    "throttle_sleep_seconds": 0.0,
+    "total": 1,
+    "failed": 0,
+    "response_bytes_total": 718813,
+    "by_endpoint": {
+      "get_questions": {
+        "count": 1,
+        "failed": 0,
+        "total_seconds": 0.944547,
+        "response_bytes": 718813
+      }
+    },
+    "status_codes": {
+      "200": 1
+    }
+  },
+  "sources": {
+    "digital": 0,
+    "legacy": 0
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    },
+    "success": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {},
+      "by_question_type": {}
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 0,
+    "total_bytes": 0,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0
+    }
+  },
+  "bytes": {
+    "record_json_total": 0,
+    "content_html_total": 0,
+    "raw_table_row_total": 0,
+    "raw_detail_payload_total": 0,
+    "written_question_json_total": 0,
+    "written_question_html_total": 0,
+    "written_question_markdown_total": 0
+  },
+  "dataset": {
+    "new_count": 0,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 20
+  },
+  "global_dataset_stats": {
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-09-13T17:08:41.563379+00:00",
+    "total_records": 20,
+    "by_assessment": {
+      "SAT": 20
+    },
+    "by_test": {
+      "Math": 10,
+      "Reading and Writing": 10
+    },
+    "by_domain": {
+      "Algebra": 10,
+      "Information and Ideas": 10
+    },
+    "by_difficulty": {
+      "Hard": 20
+    },
+    "by_source": {
+      "digital": 16,
+      "legacy": 4
+    },
+    "by_question_type": {
+      "Multiple Choice": 3,
+      "SPR": 1,
+      "mcq": 12,
+      "spr": 4
+    },
+    "assets": {
+      "records_with_assets": 6,
+      "total_assets": 36,
+      "total_asset_bytes": 65830,
+      "by_source_type": {
+        "data_uri": 34,
+        "inline_svg": 2
+      },
+      "by_mime_type": {
+        "image/png": 34,
+        "image/svg+xml": 2
+      }
+    },
+    "parsing": {
+      "records_with_warnings": 0,
+      "warnings_total": 0
+    },
+    "metadata_completeness": {
+      "records_with_original_url": 20,
+      "records_missing_original_url": 0
+    },
+    "lifecycle": {
+      "created_run_ids_count": 2,
+      "modified_run_ids_count": 2,
+      "latest_modified_time": "2026-09-13T17:00:40.394862+00:00"
+    }
+  },
+  "parsing": {
+    "warnings_count": 0
+  },
+  "todo": {
+    "schema_version": "1.0.0",
+    "run_id": "20260913T170840Z-552b86c5",
+    "profile_id": "7ae955d5656c7c22",
+    "total_items": 0,
+    "new_signatures": 0,
+    "unique_signatures_in_run": 0,
+    "global_open_signatures": 1,
+    "by_category": {},
+    "by_severity": {},
+    "run_todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\todo-items.jsonl",
+    "todo_items_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-items.jsonl",
+    "todo_index_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\todo-index.json",
+    "todo_markdown_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\todo\\TODO.md",
+    "top_signatures": []
+  },
+  "run_artifacts": {
+    "stats_yaml_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\stats.yaml",
+    "todo_items_markdown_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\todo-items.md",
+    "new_ids_csv_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\new_ids.csv",
+    "modified_ids_csv_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\modified_ids.csv",
+    "todo_items_jsonl_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\todo-items.jsonl",
+    "todo_summary_json_path": "E:\\Programming\\Python\\Automation\\dalil_prep\\sat_dataset\\sat_eqb\\runs\\20260913T170840Z-552b86c5\\todo-summary.json"
+  },
+  "errors_count": 0,
+  "errors": [],
+  "flags": {
+    "restart": false,
+    "download_new": true,
+    "download_failed": true,
+    "save_output": true,
+    "download_assets": true,
+    "continue_on_error": true,
+    "include_state_standards": true
+  },
+  "filters": {
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "options": [
+      "Craft and Structure",
+      "Expression of Ideas",
+      "Information and Ideas",
+      "Standard English Conventions"
+    ],
+    "difficulties": [
+      "Hard"
+    ],
+    "skills": null,
+    "exclude_active_questions": true,
+    "state": null,
+    "include_state_standards": true,
+    "schema_version": "1.0.0"
+  }
+}

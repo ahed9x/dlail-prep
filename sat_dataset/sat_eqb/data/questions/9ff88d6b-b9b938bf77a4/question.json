@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "9ff88d6b",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "f3d92b05-9d7c-46f5-b350-d7b8f306b9fa",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=9ff88d6b&external_id=f3d92b05-9d7c-46f5-b350-d7b8f306b9fa&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The work of Tobias Gerstenberg <span data-ssml-sub-alias=\"et al\">et al.</span> on tracking eye movements supports a theory that people envision <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scenarios when making causal judgments: when subjects were asked to look at two colliding billiard balls and judge whether one caused or prevented the other’s movement through a gate, their eyes looked at where the target ball would have gone if the ball that altered its path did not exist.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>ambivalent</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>retrospective</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>counterfactual</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>analogical</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it most logically completes the text’s discussion of what people envision when making causal judgments, or judgments of cause and effect. In this context, “counterfactual” means contrary to fact. The text explains that in an experiment in which subjects judged whether one billiard ball caused or prevented another billiard ball’s movement through a gate, researchers found that the subjects looked at where the target ball would have gone if the other ball hadn’t been there at all—that is, the subjects pictured the path the target ball would have taken in a scenario contrary to the one they actually saw. This would be an example of people envisioning counterfactual scenarios when considering causes and effects.</p><p>Choice A is incorrect because it wouldn’t make sense to describe scenarios people envision when making judgments of cause and effect as “ambivalent,” or characterized by conflicting feelings. People might have conflicting feelings in response to a scenario, but a scenario itself can’t have feelings. Choice B is incorrect. In this context, “retrospective” would mean looking back at something that occurred in the past. The text indicates that when asked to make a judgment about the movement of the target billiard ball, subjects envisioned what would have happened if only one ball had been present—that is, the text indicates that they envisioned a scenario that hadn’t actually happened, not that they examined only what had already actually happened. Choice D is incorrect. The text indicates that in an experiment involving the interaction of two billiard balls, eye movements showed that subjects pictured the path one ball would have taken if the other hadn’t been present. Because the subjects were picturing a scenario in the same context (the movement of the target billiard ball), just with a different arrangement of details (only one ball present), this wouldn’t be an example of people envisioning “analogical” scenarios, or hypothetical scenarios that are comparable to the scenario in question despite having different contexts.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "9ff88d6b",
+    "skill_cd": "WIC",
+    "child_name": "OSP-222-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "f3d92b05-9d7c-46f5-b350-d7b8f306b9fa",
+    "primary_class_cd": "CAS",
+    "uId": "ad601729-6de6-4f02-b187-25c1f8b6fe63",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The work of Tobias Gerstenberg <span data-ssml-sub-alias=\"et al\">et al.</span> on tracking eye movements supports a theory that people envision <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scenarios when making causal judgments: when subjects were asked to look at two colliding billiard balls and judge whether one caused or prevented the other&rsquo;s movement through a gate, their eyes looked at where the target ball would have gone if the ball that altered its path did not exist.</p>",
+    "keys": [
+      "8b5bbb24-08c3-4974-b6c2-92dbea768b0c"
+    ],
+    "answerOptions": [
+      {
+        "id": "4e472d66-de55-4153-bda6-142d2a252e16",
+        "content": "<p>ambivalent</p>"
+      },
+      {
+        "id": "92e08438-0104-4eef-a676-0961b0876b51",
+        "content": "<p>retrospective</p>"
+      },
+      {
+        "id": "8b5bbb24-08c3-4974-b6c2-92dbea768b0c",
+        "content": "<p>counterfactual</p>"
+      },
+      {
+        "id": "73ae05da-6ff0-4a8d-a3d2-ab183069a002",
+        "content": "<p>analogical</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of what people envision when making causal judgments, or judgments of cause and effect. In this context, &ldquo;counterfactual&rdquo; means contrary to fact. The text explains that in an experiment in which subjects judged whether one billiard ball caused or prevented another billiard ball&rsquo;s movement through a gate, researchers found that the subjects looked at where the target ball would have gone if the other ball hadn&rsquo;t been there at all&mdash;that is, the subjects pictured the path the target ball would have taken in a scenario contrary to the one they actually saw. This would be an example of people envisioning counterfactual scenarios when considering causes and effects.</p><p>Choice A is incorrect because it wouldn&rsquo;t make sense to describe scenarios people envision when making judgments of cause and effect as &ldquo;ambivalent,&rdquo; or characterized by conflicting feelings. People might have conflicting feelings in response to a scenario, but a scenario itself can&rsquo;t have feelings. Choice B is incorrect. In this context, &ldquo;retrospective&rdquo; would mean looking back at something that occurred in the past. The text indicates that when asked to make a judgment about the movement of the target billiard ball, subjects envisioned what would have happened if only one ball had been present&mdash;that is, the text indicates that they envisioned a scenario that hadn&rsquo;t actually happened, not that they examined only what had already actually happened. Choice D is incorrect. The text indicates that in an experiment involving the interaction of two billiard balls, eye movements showed that subjects pictured the path one ball would have taken if the other hadn&rsquo;t been present. Because the subjects were picturing a scenario in the same context (the movement of the target billiard ball), just with a different arrangement of details (only one ball present), this wouldn&rsquo;t be an example of people envisioning &ldquo;analogical&rdquo; scenarios, or hypothetical scenarios that are comparable to the scenario in question despite having different contexts.</p>",
+    "externalid": "f3d92b05-9d7c-46f5-b350-d7b8f306b9fa",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The work of Tobias Gerstenberg <span data-ssml-sub-alias=\"et al\">et al.</span> on tracking eye movements supports a theory that people envision <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> scenarios when making causal judgments: when subjects were asked to look at two colliding billiard balls and judge whether one caused or prevented the other&rsquo;s movement through a gate, their eyes looked at where the target ball would have gone if the ball that altered its path did not exist.</p>",
+    "keys": [
+      "8b5bbb24-08c3-4974-b6c2-92dbea768b0c"
+    ],
+    "answerOptions": [
+      {
+        "id": "4e472d66-de55-4153-bda6-142d2a252e16",
+        "content": "<p>ambivalent</p>"
+      },
+      {
+        "id": "92e08438-0104-4eef-a676-0961b0876b51",
+        "content": "<p>retrospective</p>"
+      },
+      {
+        "id": "8b5bbb24-08c3-4974-b6c2-92dbea768b0c",
+        "content": "<p>counterfactual</p>"
+      },
+      {
+        "id": "73ae05da-6ff0-4a8d-a3d2-ab183069a002",
+        "content": "<p>analogical</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most logically completes the text&rsquo;s discussion of what people envision when making causal judgments, or judgments of cause and effect. In this context, &ldquo;counterfactual&rdquo; means contrary to fact. The text explains that in an experiment in which subjects judged whether one billiard ball caused or prevented another billiard ball&rsquo;s movement through a gate, researchers found that the subjects looked at where the target ball would have gone if the other ball hadn&rsquo;t been there at all&mdash;that is, the subjects pictured the path the target ball would have taken in a scenario contrary to the one they actually saw. This would be an example of people envisioning counterfactual scenarios when considering causes and effects.</p><p>Choice A is incorrect because it wouldn&rsquo;t make sense to describe scenarios people envision when making judgments of cause and effect as &ldquo;ambivalent,&rdquo; or characterized by conflicting feelings. People might have conflicting feelings in response to a scenario, but a scenario itself can&rsquo;t have feelings. Choice B is incorrect. In this context, &ldquo;retrospective&rdquo; would mean looking back at something that occurred in the past. The text indicates that when asked to make a judgment about the movement of the target billiard ball, subjects envisioned what would have happened if only one ball had been present&mdash;that is, the text indicates that they envisioned a scenario that hadn&rsquo;t actually happened, not that they examined only what had already actually happened. Choice D is incorrect. The text indicates that in an experiment involving the interaction of two billiard balls, eye movements showed that subjects pictured the path one ball would have taken if the other hadn&rsquo;t been present. Because the subjects were picturing a scenario in the same context (the movement of the target billiard ball), just with a different arrangement of details (only one ball present), this wouldn&rsquo;t be an example of people envisioning &ldquo;analogical&rdquo; scenarios, or hypothetical scenarios that are comparable to the scenario in question despite having different contexts.</p>",
+    "externalid": "f3d92b05-9d7c-46f5-b350-d7b8f306b9fa",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.273844+00:00",
+    "modified_time": "2026-09-13T17:10:06.273844+00:00"
+  }
+}

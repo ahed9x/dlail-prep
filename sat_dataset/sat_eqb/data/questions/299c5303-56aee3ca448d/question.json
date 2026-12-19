@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "299c5303",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "931e76fd-1342-4591-9731-061725598a3d",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959368,
+    "update_date": 1691007959368,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=299c5303&external_id=931e76fd-1342-4591-9731-061725598a3d&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>As the name suggests, dramaturges originated in theater, where they continue to serve a variety of functions: conducting historical research for directors, compiling character biographies for actors, and perhaps most importantly, helping writers of plays and musicals to hone the works’ stories and characters. Performance scholar Susan Manning observes that many choreographers, like playwrights and musical theater writers, are concerned with storytelling and characterization. In fact, some choreographers describe the dances they create as expressions of narrative through movement; it is therefore unsurprising that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>dramaturges can have a profound impact on the artistic direction of plays and musicals.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>choreographers developing dances with narrative elements frequently engage dramaturges to assist in refining those elements.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>dances by choreographers who incorporate narrative elements are more accessible to audiences than dances by choreographers who do not.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>some directors and actors rely too heavily on dramaturges to complete certain research tasks.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. Dramaturges help playwrights with storytelling and characterization. Choreographers often tell stories through dance, so they are also concerned with storytelling and characterization. This suggests that the fact that choreographers seek the help of dramaturges with the storytelling aspects of their dances should be “unsurprising.” </p><p>Choice A is incorrect. This inference isn’t supported. The beginning of the text does imply that this is true, but the end is leading to a conclusion about how choreographers use dramaturges. Choice C is incorrect. This inference isn’t supported. The text never mentions dances by choreographers who don’t incorporate narrative elements. Choice D is incorrect. This inference isn’t supported. The text mentions in passing that directors use dramaturges to conduct research, but it never suggests that directors and actors are too reliant on them. Also, the text is leading to a conclusion about how choreographers use dramaturges. </p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959368,
+    "external_id": "931e76fd-1342-4591-9731-061725598a3d",
+    "ibn": null,
+    "pPcc": "SAT#INI",
+    "primary_class_cd": "INI",
+    "primary_class_cd_desc": "Information and Ideas",
+    "program": "SAT",
+    "questionId": "299c5303",
+    "score_band_range_cd": 6,
+    "skill_cd": "INF",
+    "skill_desc": "Inferences",
+    "updateDate": 1691007959368,
+    "uId": "e025add7-49a8-4632-ad7a-7463b11022be",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "27bc2d1c-3ab4-4a12-981a-66e6c8805e0f",
+    "keys": [
+      "a82bfbb4-65b0-4d64-a98b-97c226b17187"
+    ],
+    "rationale": "<p>Choice B is the best answer. Dramaturges help playwrights with storytelling and characterization. Choreographers often tell stories through dance, so they are also concerned with storytelling and characterization. This suggests that the fact that choreographers seek the help of dramaturges with the storytelling aspects of their dances should be &ldquo;unsurprising.&rdquo; </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The beginning of the text does imply that this is true, but the end is leading to a conclusion about how choreographers use dramaturges. Choice C is incorrect. This inference isn&rsquo;t supported. The text never mentions dances by choreographers who don&rsquo;t incorporate narrative elements. Choice D is incorrect. This inference isn&rsquo;t supported. The text mentions in passing that directors use dramaturges to conduct research, but it never suggests that directors and actors are too reliant on them. Also, the text is leading to a conclusion about how choreographers use dramaturges. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "externalid": "931e76fd-1342-4591-9731-061725598a3d",
+    "stimulus": "<p>As the name suggests, dramaturges originated in theater, where they continue to serve a variety of functions: conducting historical research for directors, compiling character biographies for actors, and perhaps most importantly, helping writers of plays and musicals to hone the works&rsquo; stories and characters. Performance scholar Susan Manning observes that many choreographers, like playwrights and musical theater writers, are concerned with storytelling and characterization. In fact, some choreographers describe the dances they create as expressions of narrative through movement; it is therefore unsurprising that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "templateclusterid": "695ebb2d-63cc-4f80-92ec-d59d1eb88f50",
+    "parenttemplatename": "OSP-KA-INF-M003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "6b9906dc-ae24-4544-accb-ccc804770251",
+        "content": "<p>dramaturges can have a profound impact on the artistic direction of plays and musicals.</p>"
+      },
+      {
+        "id": "a82bfbb4-65b0-4d64-a98b-97c226b17187",
+        "content": "<p>choreographers developing dances with narrative elements frequently engage dramaturges to assist in refining those elements.</p>"
+      },
+      {
+        "id": "c1b95aa4-e028-46bd-a72f-968c66236b71",
+        "content": "<p>dances by choreographers who incorporate narrative elements are more accessible to audiences than dances by choreographers who do not.</p>"
+      },
+      {
+        "id": "abf5770e-75cb-4087-a256-bee189359018",
+        "content": "<p>some directors and actors rely too heavily on dramaturges to complete certain research tasks.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "27bc2d1c-3ab4-4a12-981a-66e6c8805e0f",
+    "keys": [
+      "a82bfbb4-65b0-4d64-a98b-97c226b17187"
+    ],
+    "rationale": "<p>Choice B is the best answer. Dramaturges help playwrights with storytelling and characterization. Choreographers often tell stories through dance, so they are also concerned with storytelling and characterization. This suggests that the fact that choreographers seek the help of dramaturges with the storytelling aspects of their dances should be &ldquo;unsurprising.&rdquo; </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The beginning of the text does imply that this is true, but the end is leading to a conclusion about how choreographers use dramaturges. Choice C is incorrect. This inference isn&rsquo;t supported. The text never mentions dances by choreographers who don&rsquo;t incorporate narrative elements. Choice D is incorrect. This inference isn&rsquo;t supported. The text mentions in passing that directors use dramaturges to conduct research, but it never suggests that directors and actors are too reliant on them. Also, the text is leading to a conclusion about how choreographers use dramaturges. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "externalid": "931e76fd-1342-4591-9731-061725598a3d",
+    "stimulus": "<p>As the name suggests, dramaturges originated in theater, where they continue to serve a variety of functions: conducting historical research for directors, compiling character biographies for actors, and perhaps most importantly, helping writers of plays and musicals to hone the works&rsquo; stories and characters. Performance scholar Susan Manning observes that many choreographers, like playwrights and musical theater writers, are concerned with storytelling and characterization. In fact, some choreographers describe the dances they create as expressions of narrative through movement; it is therefore unsurprising that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "templateclusterid": "695ebb2d-63cc-4f80-92ec-d59d1eb88f50",
+    "parenttemplatename": "OSP-KA-INF-M003",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "6b9906dc-ae24-4544-accb-ccc804770251",
+        "content": "<p>dramaturges can have a profound impact on the artistic direction of plays and musicals.</p>"
+      },
+      {
+        "id": "a82bfbb4-65b0-4d64-a98b-97c226b17187",
+        "content": "<p>choreographers developing dances with narrative elements frequently engage dramaturges to assist in refining those elements.</p>"
+      },
+      {
+        "id": "c1b95aa4-e028-46bd-a72f-968c66236b71",
+        "content": "<p>dances by choreographers who incorporate narrative elements are more accessible to audiences than dances by choreographers who do not.</p>"
+      },
+      {
+        "id": "abf5770e-75cb-4087-a256-bee189359018",
+        "content": "<p>some directors and actors rely too heavily on dramaturges to complete certain research tasks.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.585393+00:00",
+    "modified_time": "2026-09-13T17:10:05.585393+00:00"
+  }
+}

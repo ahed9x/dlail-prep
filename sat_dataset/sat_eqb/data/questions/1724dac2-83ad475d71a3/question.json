@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "1724dac2",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "86cf8f91-b7a8-4855-8d80-1cbaa66e7529",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959359,
+    "update_date": 1691007959359,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=1724dac2&external_id=86cf8f91-b7a8-4855-8d80-1cbaa66e7529&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>A subseasonal weather forecast attempts to predict weather conditions three to four weeks in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its predictions are therefore more short-term than those of the seasonal forecast, which attempts to predict the weather more than a month in advance.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>advance,</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>advance</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>advance;</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>advance and</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The clause “A subseasonal…advance” and the clause “its predictions…forecast” are both independent clauses, so using a semicolon to separate them is grammatically correct. </p><p>Choice A is incorrect. This choice creates a run-on sentence error. The clause “A subseasonal…advance” and the clause “its predictions…forecast” are both independent clauses, so a comma is not enough to separate them. Choice B is incorrect. This choice creates a run-on sentence error. The clause “A subseasonal…advance” and the clause “its predictions…forecast” are both independent clauses, so they need to be separated with specific punctuation (a period, a semi-colon, a colon, a dash, or a comma + a coordinating conjunction). Choice D is incorrect. This choice creates a run-on sentence error. The clause “A subseasonal…advance” and the clause “its predictions…forecast” are both independent clauses, so the word “and” by itself is not enough to separate them. There would need to be a comma before “and” for this choice to work. </p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959359,
+    "external_id": "86cf8f91-b7a8-4855-8d80-1cbaa66e7529",
+    "ibn": null,
+    "pPcc": "SAT#SEC",
+    "primary_class_cd": "SEC",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "program": "SAT",
+    "questionId": "1724dac2",
+    "score_band_range_cd": 6,
+    "skill_cd": "BOU",
+    "skill_desc": "Boundaries",
+    "updateDate": 1691007959359,
+    "uId": "36fed738-e50d-49ac-8334-5bdefe3e7f93",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "1c04ced8-0978-4ab8-8ffe-eb9f3519a855",
+    "keys": [
+      "56d2c28f-6b91-495f-a534-e89fd9b9312c"
+    ],
+    "rationale": "<p>Choice C is the best answer. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so using a semicolon to separate them is grammatically correct.&nbsp;</p><p>Choice A is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so a comma is not enough to separate them.&nbsp;Choice B is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so they need to be separated with specific punctuation (a period, a semi-colon, a colon, a dash, or a comma + a coordinating conjunction).&nbsp;Choice D is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so the word &ldquo;and&rdquo; by itself is not enough to separate them. There would need to be a comma before &ldquo;and&rdquo; for this choice to work.&nbsp;</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "86cf8f91-b7a8-4855-8d80-1cbaa66e7529",
+    "stimulus": "<p>A subseasonal weather forecast attempts to predict weather conditions three to four weeks in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its predictions are therefore more short-term than those of the seasonal forecast, which attempts to predict the weather more than a month in advance.</p>",
+    "templateclusterid": "7ae798be-757c-4a94-bb74-2da299a1a28c",
+    "parenttemplatename": "OSP-KA-BOU-M002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "14f26290-763e-4bbb-abd3-d5f6197f3eb8",
+        "content": "<p>advance,</p>"
+      },
+      {
+        "id": "8b0a764f-425e-4da7-92b4-b436b3901f98",
+        "content": "<p>advance</p>"
+      },
+      {
+        "id": "56d2c28f-6b91-495f-a534-e89fd9b9312c",
+        "content": "<p>advance;</p>"
+      },
+      {
+        "id": "f57794c3-9f62-44b0-9183-48ab1e81300e",
+        "content": "<p>advance and</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "1c04ced8-0978-4ab8-8ffe-eb9f3519a855",
+    "keys": [
+      "56d2c28f-6b91-495f-a534-e89fd9b9312c"
+    ],
+    "rationale": "<p>Choice C is the best answer. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so using a semicolon to separate them is grammatically correct.&nbsp;</p><p>Choice A is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so a comma is not enough to separate them.&nbsp;Choice B is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so they need to be separated with specific punctuation (a period, a semi-colon, a colon, a dash, or a comma + a coordinating conjunction).&nbsp;Choice D is incorrect. This choice creates a run-on sentence error. The clause &ldquo;A subseasonal&hellip;advance&rdquo; and the clause &ldquo;its predictions&hellip;forecast&rdquo; are both independent clauses, so the word &ldquo;and&rdquo; by itself is not enough to separate them. There would need to be a comma before &ldquo;and&rdquo; for this choice to work.&nbsp;</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "86cf8f91-b7a8-4855-8d80-1cbaa66e7529",
+    "stimulus": "<p>A subseasonal weather forecast attempts to predict weather conditions three to four weeks in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> its predictions are therefore more short-term than those of the seasonal forecast, which attempts to predict the weather more than a month in advance.</p>",
+    "templateclusterid": "7ae798be-757c-4a94-bb74-2da299a1a28c",
+    "parenttemplatename": "OSP-KA-BOU-M002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "14f26290-763e-4bbb-abd3-d5f6197f3eb8",
+        "content": "<p>advance,</p>"
+      },
+      {
+        "id": "8b0a764f-425e-4da7-92b4-b436b3901f98",
+        "content": "<p>advance</p>"
+      },
+      {
+        "id": "56d2c28f-6b91-495f-a534-e89fd9b9312c",
+        "content": "<p>advance;</p>"
+      },
+      {
+        "id": "f57794c3-9f62-44b0-9183-48ab1e81300e",
+        "content": "<p>advance and</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.097703+00:00",
+    "modified_time": "2026-09-13T17:10:07.097703+00:00"
+  }
+}

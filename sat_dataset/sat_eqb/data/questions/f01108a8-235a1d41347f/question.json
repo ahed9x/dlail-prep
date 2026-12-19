@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "question_id": "f01108a8",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Advanced Math",
+    "domain_code": "P",
+    "skill": "Nonlinear functions",
+    "skill_code": "P.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "a09110a0-a8bc-49cf-ab9f-f198964cf20f",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603430,
+    "update_date": 1785434603430,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=f01108a8&external_id=a09110a0-a8bc-49cf-ab9f-f198964cf20f&domain=Advanced+Math&domain_code=P&skill_code=P.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: center;\"><math alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mrow><mo>(</mo><mfrac><mi>a</mi><mn>7</mn></mfrac><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">How many times does the graph of the given equation in the <em>xy</em>-plane cross the <em>x</em>-axis, where <math alttext=\"a\"><mi>a</mi>\n</math>, <math alttext=\"b\"><mi>b</mi>\n</math>, and <math alttext=\"c\"><mi>c</mi>\n</math> are positive constants such that <math alttext=\"a greater than 7\"><mi>a</mi><mo>&gt;</mo><mn>7</mn></math> and <math alttext=\"b greater than c\"><mo> </mo><mi>b</mi><mo>&gt;</mo><mi>c</mi></math>?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p style=\"text-align: left;\">Three</p>"
+      }
+    ],
+    "rationale_html": "<p style=\"text-align: left;\">Choice B is correct. It’s given that <math alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mrow><mo>(</mo><mfrac><mi>a</mi><mn>7</mn></mfrac><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math>, where <math alttext=\"a\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi></math>, <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math>, and <math alttext=\"c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>c</mi></math> are positive constants such that <math alttext=\"a greater than 7\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi><mo>&gt;</mo><mn>7</mn></math> and <math alttext=\"b greater than c\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi><mo>&gt;</mo><mi>c</mi></math>. The graph of any equation in the <em>x</em><em>y</em>-plane crosses the <em>x</em>-axis when there is a point on the graph for which the value of <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> is equal to <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>, and the value of <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> changes sign when the graph passes through that point. Since <math alttext=\"a greater than 7\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>a</mi><mo>&gt;</mo><mn>7</mn></math>, the base <math alttext=\"StartFraction a Over 7 EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mi>a</mi><mn>7</mn></mfrac></math> is greater than <math alttext=\"1\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>1</mn></math>, so the expression <math alttext=\"9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c minus b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>9</mn><msup><mrow><mo>(</mo><mfrac><mi>a</mi><mn>7</mn></mfrac><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> increases as <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> increases. Since <math alttext=\"b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>b</mi></math> is positive, there is a point on the graph of <math alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mrow><mo>(</mo><mfrac><mi>a</mi><mn>7</mn></mfrac><mo>)</mo></mrow><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> for which the value of <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> is equal to <math alttext=\"0\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>0</mn></math>. When the graph passes through this point, the value of <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> changes sign from negative to positive. Therefore, the graph of the given equation crosses the <em>x</em>-axis exactly one time.</p>\n<p>Choice A is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect and may result from conceptual or calculation errors.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603430,
+    "pPcc": "SAT#P",
+    "questionId": "f01108a8",
+    "skill_cd": "P.C.",
+    "child_name": "P.C.5AP101CH062",
+    "score_band_range_cd": 6,
+    "skill_desc": "Nonlinear functions",
+    "createDate": 1785434603430,
+    "program": "SAT",
+    "primary_class_cd_desc": "Advanced Math",
+    "ibn": "",
+    "external_id": "a09110a0-a8bc-49cf-ab9f-f198964cf20f",
+    "primary_class_cd": "P",
+    "uId": "06cab68e-bf73-4059-bb90-e2e45f53ac79",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">How many times does the graph of the given equation in the <em>xy</em>-plane cross the <em>x</em>-axis, where <math alttext=\"a\"><mi>a</mi>\n</math>, <math alttext=\"b\"><mi>b</mi>\n</math>, and <math alttext=\"c\"><mi>c</mi>\n</math> are positive constants such that <math alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math> and <math alttext=\"b greater than c\"><mo>&#160;</mo><mi>b</mi><mo>&#62;</mo><mi>c</mi></math>?</p>",
+    "keys": [
+      "7ee5769c-523d-48d2-870b-366c275a736a"
+    ],
+    "answerOptions": [
+      {
+        "id": "5aa434e0-d444-44f3-82fc-1df5fbbf9e36",
+        "content": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "id": "7ee5769c-523d-48d2-870b-366c275a736a",
+        "content": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "id": "87606a3d-2a7e-4bcb-bff2-b39eb1cbd0fc",
+        "content": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "id": "8291ab8e-0a79-4448-9f19-3f44282652c1",
+        "content": "<p style=\"text-align: left;\">Three</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> are positive constants such that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b greater than c\"><mi>b</mi><mo>&#62;</mo><mi>c</mi></math>. The graph of any equation in the <em>x</em><em>y</em>-plane crosses the <em>x</em>-axis when there is a point on the graph for which the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math>, and the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> changes sign when the graph passes through that point. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math>, the base <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction a Over 7 EndFraction\"><mfrac><mi>a</mi><mn>7</mn></mfrac></math> is greater than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1\"><mn>1</mn></math>, so the expression <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c minus b\"><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> increases as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> increases. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is positive,&nbsp;there is a point on the graph of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> for which the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math>. When the graph passes through this point, the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> changes sign from negative to positive. Therefore, the graph of the given equation crosses the <em>x</em>-axis exactly one&nbsp;time.</p>\n<p>Choice A is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect&nbsp;and may result from conceptual or calculation errors.</p>",
+    "externalid": "a09110a0-a8bc-49cf-ab9f-f198964cf20f",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math></p>\n<p style=\"text-align: left;\">How many times does the graph of the given equation in the <em>xy</em>-plane cross the <em>x</em>-axis, where <math alttext=\"a\"><mi>a</mi>\n</math>, <math alttext=\"b\"><mi>b</mi>\n</math>, and <math alttext=\"c\"><mi>c</mi>\n</math> are positive constants such that <math alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math> and <math alttext=\"b greater than c\"><mo>&#160;</mo><mi>b</mi><mo>&#62;</mo><mi>c</mi></math>?</p>",
+    "keys": [
+      "7ee5769c-523d-48d2-870b-366c275a736a"
+    ],
+    "answerOptions": [
+      {
+        "id": "5aa434e0-d444-44f3-82fc-1df5fbbf9e36",
+        "content": "<p style=\"text-align: left;\">Zero</p>"
+      },
+      {
+        "id": "7ee5769c-523d-48d2-870b-366c275a736a",
+        "content": "<p style=\"text-align: left;\">One</p>"
+      },
+      {
+        "id": "87606a3d-2a7e-4bcb-bff2-b39eb1cbd0fc",
+        "content": "<p style=\"text-align: left;\">Two</p>"
+      },
+      {
+        "id": "8291ab8e-0a79-4448-9f19-3f44282652c1",
+        "content": "<p style=\"text-align: left;\">Three</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice B is correct. It&rsquo;s given that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math>, where <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a\"><mi>a</mi></math>, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math>, and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"c\"><mi>c</mi></math> are positive constants such that <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math> and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b greater than c\"><mi>b</mi><mo>&#62;</mo><mi>c</mi></math>. The graph of any equation in the <em>x</em><em>y</em>-plane crosses the <em>x</em>-axis when there is a point on the graph for which the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math>, and the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> changes sign when the graph passes through that point. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"a greater than 7\"><mi>a</mi><mo>&#62;</mo><mn>7</mn></math>, the base <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction a Over 7 EndFraction\"><mfrac><mi>a</mi><mn>7</mn></mfrac></math> is greater than <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"1\"><mn>1</mn></math>, so the expression <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c minus b\"><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> increases as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> increases. Since <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"b\"><mi>b</mi></math> is positive,&nbsp;there is a point on the graph of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y equals 9 left parenthesis StartFraction a Over 7 EndFraction right parenthesis Superscript x plus c Baseline minus b\"><mi>y</mi><mo>=</mo><mn>9</mn><msup><mfenced><mfrac><mi>a</mi><mn>7</mn></mfrac></mfenced><mrow><mi>x</mi><mo>+</mo><mi>c</mi></mrow></msup><mo>-</mo><mi>b</mi></math> for which the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> is equal to <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"0\"><mn>0</mn></math>. When the graph passes through this point, the value of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> changes sign from negative to positive. Therefore, the graph of the given equation crosses the <em>x</em>-axis exactly one&nbsp;time.</p>\n<p>Choice A is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p>Choice C is incorrect&nbsp;and may result from conceptual or calculation errors.</p>\n<p>Choice D is incorrect&nbsp;and may result from conceptual or calculation errors.</p>",
+    "externalid": "a09110a0-a8bc-49cf-ab9f-f198964cf20f",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:16.900903+00:00",
+    "modified_time": "2026-09-13T17:09:16.900903+00:00"
+  }
+}

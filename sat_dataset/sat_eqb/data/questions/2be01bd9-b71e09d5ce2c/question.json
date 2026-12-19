@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "question_id": "2be01bd9",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Geometry and Trigonometry",
+    "domain_code": "S",
+    "skill": "Right triangles and trigonometry",
+    "skill_code": "S.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "ddfe8011-1fec-4e7d-81bb-e842017e4525",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959840,
+    "update_date": 1691007959840,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=2be01bd9&external_id=ddfe8011-1fec-4e7d-81bb-e842017e4525&domain=Geometry+and+Trigonometry&domain_code=S&skill_code=S.C.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: left;\">Triangle <math alttext=\"upper A upper B upper C\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>.  Angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. If <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mrow>\n<mrow>\n<mi>tan</mi>\n<mrow><mo>(</mo>\n<mi>A</mi>\n<mo>)</mo></mrow>\n</mrow>\n<mo>=</mo>\n<mfrac>\n<mn>50</mn>\n<mn>7</mn>\n</mfrac>\n</mrow>\n</math>, what is the value of  <math alttext=\"tangent left parenthesis upper E right parenthesis\"><mrow>\n<mi>tan</mi>\n<mrow><mo>(</mo>\n<mi>E</mi>\n<mo>)</mo></mrow>\n</mrow>\n</math>?</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. It's given that triangle <math alttext=\"upper A upper B upper C\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>. In similar triangles, the tangents of corresponding angles are equal. Since angle <math alttext=\"upper A\"><mi>A</mi>\n</math> and angle <math alttext=\"upper D\"><mi>D</mi>\n</math> are corresponding angles, if <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, then <math alttext=\"tangent left parenthesis upper D right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mrow><mo>(</mo><mi>D</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>. It's also given that angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. It follows that triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math> is a right triangle with acute angles <math alttext=\"upper D\"><mi>D</mi>\n</math> and <math alttext=\"upper E\"><mi>E</mi>\n</math>. The tangent of one acute angle in a right triangle is the inverse of the tangent of the other acute angle in the triangle. Therefore, <math alttext=\"tangent left parenthesis upper E right parenthesis equals StartFraction 1 Over tangent left parenthesis upper D right parenthesis EndFraction\"><mi>tan</mi><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mrow><mi>tan</mi><mrow><mo>(</mo><mi>D</mi><mo>)</mo></mrow></mrow></mfrac></math>. Substituting <math alttext=\"StartFraction 50 Over 7 EndFraction\"><mfrac>\n<mn>50</mn>\n<mn>7</mn>\n</mfrac>\n</math> for <math alttext=\"tangent left parenthesis upper D right parenthesis\"><mi>tan</mi><mrow><mo>(</mo><mi>D</mi><mo>)</mo></mrow></math> in this equation yields <math alttext=\"tangent left parenthesis upper E right parenthesis equals StartStartFraction 1 OverOver StartFraction 50 Over 7 EndFraction EndEndFraction\"><mi>tan</mi><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>50</mn><mn>7</mn></mfrac></mstyle></mfrac></math>, or <math alttext=\"tangent left parenthesis upper E right parenthesis equals seven fiftieths\"><mi>tan</mi><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>7</mn><mn>50</mn></mfrac></math>. Thus, if <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mrow><mo>(</mo><mi>A</mi><mo>)</mo></mrow><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, the value of <math alttext=\"tangent left parenthesis upper E right parenthesis\"><mi>tan</mi><mrow><mo>(</mo><mi>E</mi><mo>)</mo></mrow></math> is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. Note that 7/50 and .14 are examples of ways to enter a correct answer.</p>",
+    "correct_answers": [
+      ".14",
+      "7/50"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959840,
+    "pPcc": "SAT#S",
+    "questionId": "2be01bd9",
+    "skill_cd": "S.C.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Right triangles and trigonometry",
+    "createDate": 1691007959840,
+    "program": "SAT",
+    "primary_class_cd_desc": "Geometry and Trigonometry",
+    "ibn": null,
+    "external_id": "ddfe8011-1fec-4e7d-81bb-e842017e4525",
+    "primary_class_cd": "S",
+    "uId": "d5f36b76-e82c-4053-94a5-25c3b947e15d",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">Triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>. &nbsp;Angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. If <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mrow>\n\t<mrow>\n\t\t<mi>tan</mi>\n\t\t<mfenced>\n\t\t\t<mi>A</mi>\n\t\t</mfenced>\n\t</mrow>\n\t<mo>=</mo>\n\t<mfrac>\n\t\t<mn>50</mn>\n\t\t<mn>7</mn>\n\t</mfrac>\n</mrow>\n</math>, what is the value of&nbsp; <math alttext=\"tangent left parenthesis upper E right parenthesis\"><mrow>\n\t<mi>tan</mi>\n\t<mfenced>\n\t\t<mi>E</mi>\n\t</mfenced>\n</mrow>\n</math>?</p>",
+    "keys": [
+      ".14",
+      "7/50"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. It's given that triangle <math alttext=\"upper A upper B upper C\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>. In similar triangles, the tangents of corresponding angles are equal. Since angle <math alttext=\"upper A\"><mi>A</mi>\n</math> and angle <math alttext=\"upper D\"><mi>D</mi>\n</math> are corresponding angles, if <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, then&nbsp;<math alttext=\"tangent left parenthesis upper D right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>D</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>. It's also given that angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. It follows that triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math> is a right triangle with acute angles <math alttext=\"upper D\"><mi>D</mi>\n</math> and <math alttext=\"upper E\"><mi>E</mi>\n</math>. The tangent of one acute angle in a right triangle is the inverse of the tangent of the other acute angle in the triangle. Therefore, <math alttext=\"tangent left parenthesis upper E right parenthesis equals StartFraction 1 Over tangent left parenthesis upper D right parenthesis EndFraction\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mrow><mi>tan</mi><mfenced><mi>D</mi></mfenced></mrow></mfrac></math>. Substituting <math alttext=\"StartFraction 50 Over 7 EndFraction\"><mfrac>\n<mn>50</mn>\n<mn>7</mn>\n</mfrac>\n</math> for&nbsp;<math alttext=\"tangent left parenthesis upper D right parenthesis\"><mi>tan</mi><mfenced><mi>D</mi></mfenced></math> in this equation yields&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis equals StartStartFraction 1 OverOver StartFraction 50 Over 7 EndFraction EndEndFraction\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>50</mn><mn>7</mn></mfrac></mstyle></mfrac></math>, or&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis equals seven fiftieths\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>7</mn><mn>50</mn></mfrac></math>. Thus, if&nbsp;<math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, the value of&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis\"><mi>tan</mi><mfenced><mi>E</mi></mfenced></math> is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. Note that 7/50 and .14 are examples of ways to enter a correct answer.</p>",
+    "externalid": "ddfe8011-1fec-4e7d-81bb-e842017e4525",
+    "correct_answer": [
+      ".14",
+      "7/50"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<p style=\"text-align: left;\">Triangle <math alttext=\"upper A upper B upper C\"><mrow>\n\t<mi>A</mi>\n\t<mi>B</mi>\n\t<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n\t<mi>D</mi>\n\t<mi>E</mi>\n\t<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>. &nbsp;Angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. If <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mrow>\n\t<mrow>\n\t\t<mi>tan</mi>\n\t\t<mfenced>\n\t\t\t<mi>A</mi>\n\t\t</mfenced>\n\t</mrow>\n\t<mo>=</mo>\n\t<mfrac>\n\t\t<mn>50</mn>\n\t\t<mn>7</mn>\n\t</mfrac>\n</mrow>\n</math>, what is the value of&nbsp; <math alttext=\"tangent left parenthesis upper E right parenthesis\"><mrow>\n\t<mi>tan</mi>\n\t<mfenced>\n\t\t<mi>E</mi>\n\t</mfenced>\n</mrow>\n</math>?</p>",
+    "keys": [
+      ".14",
+      "7/50"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. It's given that triangle <math alttext=\"upper A upper B upper C\"><mrow>\n<mi>A</mi>\n<mi>B</mi>\n<mi>C</mi>\n</mrow>\n</math> is similar to triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math>, where angle <math alttext=\"upper A\"><mi>A</mi>\n</math> corresponds to angle <math alttext=\"upper D\"><mi>D</mi>\n</math> and angle <math alttext=\"upper C\"><mi>C</mi>\n</math> corresponds to angle <math alttext=\"upper F\"><mi>F</mi>\n</math>. In similar triangles, the tangents of corresponding angles are equal. Since angle <math alttext=\"upper A\"><mi>A</mi>\n</math> and angle <math alttext=\"upper D\"><mi>D</mi>\n</math> are corresponding angles, if <math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, then&nbsp;<math alttext=\"tangent left parenthesis upper D right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>D</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>. It's also given that angles <math alttext=\"upper C\"><mi>C</mi>\n</math> and <math alttext=\"upper F\"><mi>F</mi>\n</math> are right angles. It follows that triangle <math alttext=\"upper D upper E upper F\"><mrow>\n<mi>D</mi>\n<mi>E</mi>\n<mi>F</mi>\n</mrow>\n</math> is a right triangle with acute angles <math alttext=\"upper D\"><mi>D</mi>\n</math> and <math alttext=\"upper E\"><mi>E</mi>\n</math>. The tangent of one acute angle in a right triangle is the inverse of the tangent of the other acute angle in the triangle. Therefore, <math alttext=\"tangent left parenthesis upper E right parenthesis equals StartFraction 1 Over tangent left parenthesis upper D right parenthesis EndFraction\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mrow><mi>tan</mi><mfenced><mi>D</mi></mfenced></mrow></mfrac></math>. Substituting <math alttext=\"StartFraction 50 Over 7 EndFraction\"><mfrac>\n<mn>50</mn>\n<mn>7</mn>\n</mfrac>\n</math> for&nbsp;<math alttext=\"tangent left parenthesis upper D right parenthesis\"><mi>tan</mi><mfenced><mi>D</mi></mfenced></math> in this equation yields&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis equals StartStartFraction 1 OverOver StartFraction 50 Over 7 EndFraction EndEndFraction\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>1</mn><mstyle displaystyle=\"true\"><mfrac><mn>50</mn><mn>7</mn></mfrac></mstyle></mfrac></math>, or&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis equals seven fiftieths\"><mi>tan</mi><mfenced><mi>E</mi></mfenced><mo>=</mo><mfrac><mn>7</mn><mn>50</mn></mfrac></math>. Thus, if&nbsp;<math alttext=\"tangent left parenthesis upper A right parenthesis equals StartFraction 50 Over 7 EndFraction\"><mi>tan</mi><mfenced><mi>A</mi></mfenced><mo>=</mo><mfrac><mn>50</mn><mn>7</mn></mfrac></math>, the value of&nbsp;<math alttext=\"tangent left parenthesis upper E right parenthesis\"><mi>tan</mi><mfenced><mi>E</mi></mfenced></math> is <math alttext=\"seven fiftieths\"><mfrac>\n<mn>7</mn>\n<mn>50</mn>\n</mfrac>\n</math>. Note that 7/50 and .14 are examples of ways to enter a correct answer.</p>",
+    "externalid": "ddfe8011-1fec-4e7d-81bb-e842017e4525",
+    "correct_answer": [
+      ".14",
+      "7/50"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:52.482327+00:00",
+    "modified_time": "2026-09-13T17:09:52.482327+00:00"
+  }
+}

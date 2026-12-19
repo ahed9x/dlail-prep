@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "578ca79a",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Transitions",
+    "skill_code": "TRA",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "da4cc4a1-6629-4e12-816b-51ec812fa6c1",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=578ca79a&external_id=da4cc4a1-6629-4e12-816b-51ec812fa6c1&domain=Expression+of+Ideas&domain_code=EOI&skill_code=TRA&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Charles Demuth’s <span data-ssml-say-as=\"date\">1931</span> painting <em>Chimney and Water Tower</em> is a classic Precisionist work. The Precisionists strove for cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Precisionist works often feature skyscrapers, bridges, and factories, highlighting these angular structures’ engineered symmetry.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical transition?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Accordingly,</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>In the end,</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>That said,</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>However,</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer. “Accordingly” logically signals that the information in this sentence—that Precisionist works often feature angular, symmetrical structures, such as skyscrapers, bridges, and factories—is in accordance with the previous claim about the Precisionist style of “cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces.”</p><p>Choice B is incorrect because “in the end” illogically signals that the information in this sentence is a final conclusion or summary of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice C is incorrect because “that said” illogically signals that the information in this sentence is an exception to or qualification of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice D is incorrect because “however” illogically signals that the information in this sentence contrasts with the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#EOI",
+    "questionId": "578ca79a",
+    "skill_cd": "TRA",
+    "child_name": "OSP-426-TRA-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Transitions",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "da4cc4a1-6629-4e12-816b-51ec812fa6c1",
+    "primary_class_cd": "EOI",
+    "uId": "ef90779c-814c-44da-b251-c37c60ea5f65",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Charles Demuth&rsquo;s <span data-ssml-say-as=\"date\">1931</span> painting <em>Chimney and Water Tower</em> is a classic Precisionist work. The Precisionists strove for cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Precisionist works often feature skyscrapers, bridges, and factories, highlighting these angular structures&rsquo; engineered symmetry.</p>",
+    "keys": [
+      "46e73f80-a709-4eb4-8cda-f0326e1a5f38"
+    ],
+    "answerOptions": [
+      {
+        "id": "46e73f80-a709-4eb4-8cda-f0326e1a5f38",
+        "content": "<p>Accordingly,</p>"
+      },
+      {
+        "id": "fd7aaad0-28cc-4f95-8124-c566c1b54d42",
+        "content": "<p>In the end,</p>"
+      },
+      {
+        "id": "bcc0d926-51fd-41fd-a6b0-f28d5060c462",
+        "content": "<p>That said,</p>"
+      },
+      {
+        "id": "ea079efc-c5c6-4bc5-a6a4-0b14700e5cf2",
+        "content": "<p>However,</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. &ldquo;Accordingly&rdquo; logically signals that the information in this sentence&mdash;that Precisionist works often feature angular, symmetrical structures, such as skyscrapers, bridges, and factories&mdash;is in accordance with the previous claim about the Precisionist style of &ldquo;cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces.&rdquo;</p><p>Choice B is incorrect because &ldquo;in the end&rdquo; illogically signals that the information in this sentence is a final conclusion or summary of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice C is incorrect because &ldquo;that said&rdquo; illogically signals that the information in this sentence is an exception to or qualification of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice D is incorrect because &ldquo;however&rdquo; illogically signals that the information in this sentence contrasts with the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style.</p>",
+    "externalid": "da4cc4a1-6629-4e12-816b-51ec812fa6c1",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>Charles Demuth&rsquo;s <span data-ssml-say-as=\"date\">1931</span> painting <em>Chimney and Water Tower</em> is a classic Precisionist work. The Precisionists strove for cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> Precisionist works often feature skyscrapers, bridges, and factories, highlighting these angular structures&rsquo; engineered symmetry.</p>",
+    "keys": [
+      "46e73f80-a709-4eb4-8cda-f0326e1a5f38"
+    ],
+    "answerOptions": [
+      {
+        "id": "46e73f80-a709-4eb4-8cda-f0326e1a5f38",
+        "content": "<p>Accordingly,</p>"
+      },
+      {
+        "id": "fd7aaad0-28cc-4f95-8124-c566c1b54d42",
+        "content": "<p>In the end,</p>"
+      },
+      {
+        "id": "bcc0d926-51fd-41fd-a6b0-f28d5060c462",
+        "content": "<p>That said,</p>"
+      },
+      {
+        "id": "ea079efc-c5c6-4bc5-a6a4-0b14700e5cf2",
+        "content": "<p>However,</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. &ldquo;Accordingly&rdquo; logically signals that the information in this sentence&mdash;that Precisionist works often feature angular, symmetrical structures, such as skyscrapers, bridges, and factories&mdash;is in accordance with the previous claim about the Precisionist style of &ldquo;cold, machine-like perfection, with crisp lines, geometric shapes, and smooth, brushstroke-free surfaces.&rdquo;</p><p>Choice B is incorrect because &ldquo;in the end&rdquo; illogically signals that the information in this sentence is a final conclusion or summary of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice C is incorrect because &ldquo;that said&rdquo; illogically signals that the information in this sentence is an exception to or qualification of the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style. Choice D is incorrect because &ldquo;however&rdquo; illogically signals that the information in this sentence contrasts with the previous claim about the Precisionist style. Instead, the sentence describes features in Precisionist works that are in accordance with that style.</p>",
+    "externalid": "da4cc4a1-6629-4e12-816b-51ec812fa6c1",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.858790+00:00",
+    "modified_time": "2026-09-13T17:10:06.858790+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "ee51ad04",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Rhetorical Synthesis",
+    "skill_code": "SYN",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "cf3bbc21-218a-40aa-a02c-2249bcd22e0a",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=ee51ad04&external_id=cf3bbc21-218a-40aa-a02c-2249bcd22e0a&domain=Expression+of+Ideas&domain_code=EOI&skill_code=SYN&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>The nautical mile (6,076 feet) is the measure of distance used in seafaring navigation.</li>\n<li>A nautical mile directly correlates to one minute (1/60th of a degree) of latitude.</li>\n<li>The curvature of Earth affects the accurate measurement of long distances when using flat maps.</li>\n<li>Measuring distances with latitude and longitude coordinates takes into account Earth’s curvature.</li>\n<li>Mariners use nautical charts marked with latitude and longitude to quickly calculate distances and positions.</li>\n</ul></p>",
+    "stem_html": "<p>The student wants to explain why nautical miles are used to measure distances in seafaring navigation. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Nautical miles are a measure of distance equal to one minute of latitude, which is a feature nautical charts use to calculate distances and positions.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Since they directly correlate to the coordinates on nautical charts, which take into account Earth’s curvature, nautical miles are an efficient way to calculate distances at sea.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Using nautical miles for navigation at sea takes Earth’s curvature into account, whereas measuring distances with latitude and longitude coordinates does not.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Nautical charts use latitude and longitude to measure long distances; these charts are more accurate than flat maps for measuring distances in seafaring navigation because they account for Earth’s curvature.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. The sentence explains why nautical miles are used to measure distances in seafaring navigation, noting that they directly correlate to the coordinates on nautical charts that take into account Earth’s curvature, making them an efficient way to calculate distances at sea.</p><p>Choice A is incorrect. While the sentence describes what nautical miles are and their relationship to nautical charts, it doesn’t explain why nautical miles are used to measure distances in seafaring navigation. Choice C is incorrect. While the sentence indicates a reason why nautical miles are used, it misrepresents information from the notes: measuring distances with latitude and longitude does in fact account for Earth’s curvature. Choice D is incorrect. The sentence explains why nautical charts are more accurate than flat maps; it doesn’t explain why nautical miles specifically are used to measure distances in seafaring navigation.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#EOI",
+    "questionId": "ee51ad04",
+    "skill_cd": "SYN",
+    "child_name": "OSP-134-SYN-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Rhetorical Synthesis",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "cf3bbc21-218a-40aa-a02c-2249bcd22e0a",
+    "primary_class_cd": "EOI",
+    "uId": "7e7b7039-6cc0-4d5d-a573-2be0e4513859",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to explain why nautical miles are used to measure distances in seafaring navigation. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>The nautical mile (6,076 feet) is the measure of distance used in seafaring navigation.</li>\n<li>A nautical mile directly correlates to one minute (1/60th of a degree) of latitude.</li>\n<li>The curvature of Earth affects the accurate measurement of long distances when using flat maps.</li>\n<li>Measuring distances with latitude and longitude coordinates takes into account Earth&rsquo;s curvature.</li>\n<li>Mariners use nautical charts marked with latitude and longitude to quickly calculate distances and positions.</li>\n</ul></p>",
+    "keys": [
+      "e1060fda-6dd9-44a6-af53-00d3aada5931"
+    ],
+    "answerOptions": [
+      {
+        "id": "4fc4f299-e497-496a-b0e0-fa483e3950a1",
+        "content": "<p>Nautical miles are a measure of distance equal to one minute of latitude, which is a feature nautical charts use to calculate distances and positions.</p>"
+      },
+      {
+        "id": "e1060fda-6dd9-44a6-af53-00d3aada5931",
+        "content": "<p>Since they directly correlate to the coordinates on nautical charts, which take into account Earth&rsquo;s curvature, nautical miles are an efficient way to calculate distances at sea.</p>"
+      },
+      {
+        "id": "427a6df3-cf4c-477e-812f-5d5c65e1886a",
+        "content": "<p>Using nautical miles for navigation at sea takes Earth&rsquo;s curvature into account, whereas measuring distances with latitude and longitude coordinates does not.</p>"
+      },
+      {
+        "id": "8cdd433d-b0dc-4372-873b-0837ae1b9a12",
+        "content": "<p>Nautical charts use latitude and longitude to measure long distances; these charts are more accurate than flat maps for measuring distances in seafaring navigation because they account for Earth&rsquo;s curvature.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The sentence explains why nautical miles are used to measure distances in seafaring navigation, noting that they directly correlate to the coordinates on nautical charts that take into account Earth&rsquo;s curvature, making them an efficient way to calculate distances at sea.</p><p>Choice A is incorrect. While the sentence describes what nautical miles are and their relationship to nautical charts, it doesn&rsquo;t explain why nautical miles are used to measure distances in seafaring navigation. Choice C is incorrect. While the sentence indicates a reason why nautical miles are used, it misrepresents information from the notes: measuring distances with latitude and longitude does in fact account for Earth&rsquo;s curvature. Choice D is incorrect. The sentence explains why nautical charts are more accurate than flat maps; it doesn&rsquo;t explain why nautical miles specifically are used to measure distances in seafaring navigation.</p>",
+    "externalid": "cf3bbc21-218a-40aa-a02c-2249bcd22e0a",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>The student wants to explain why nautical miles are used to measure distances in seafaring navigation. Which choice most effectively uses relevant information from the notes to accomplish this goal?</p>",
+    "stimulus": "<p><p>While researching a topic, a student has taken the following notes:</p>\n<ul>\n<li>The nautical mile (6,076 feet) is the measure of distance used in seafaring navigation.</li>\n<li>A nautical mile directly correlates to one minute (1/60th of a degree) of latitude.</li>\n<li>The curvature of Earth affects the accurate measurement of long distances when using flat maps.</li>\n<li>Measuring distances with latitude and longitude coordinates takes into account Earth&rsquo;s curvature.</li>\n<li>Mariners use nautical charts marked with latitude and longitude to quickly calculate distances and positions.</li>\n</ul></p>",
+    "keys": [
+      "e1060fda-6dd9-44a6-af53-00d3aada5931"
+    ],
+    "answerOptions": [
+      {
+        "id": "4fc4f299-e497-496a-b0e0-fa483e3950a1",
+        "content": "<p>Nautical miles are a measure of distance equal to one minute of latitude, which is a feature nautical charts use to calculate distances and positions.</p>"
+      },
+      {
+        "id": "e1060fda-6dd9-44a6-af53-00d3aada5931",
+        "content": "<p>Since they directly correlate to the coordinates on nautical charts, which take into account Earth&rsquo;s curvature, nautical miles are an efficient way to calculate distances at sea.</p>"
+      },
+      {
+        "id": "427a6df3-cf4c-477e-812f-5d5c65e1886a",
+        "content": "<p>Using nautical miles for navigation at sea takes Earth&rsquo;s curvature into account, whereas measuring distances with latitude and longitude coordinates does not.</p>"
+      },
+      {
+        "id": "8cdd433d-b0dc-4372-873b-0837ae1b9a12",
+        "content": "<p>Nautical charts use latitude and longitude to measure long distances; these charts are more accurate than flat maps for measuring distances in seafaring navigation because they account for Earth&rsquo;s curvature.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The sentence explains why nautical miles are used to measure distances in seafaring navigation, noting that they directly correlate to the coordinates on nautical charts that take into account Earth&rsquo;s curvature, making them an efficient way to calculate distances at sea.</p><p>Choice A is incorrect. While the sentence describes what nautical miles are and their relationship to nautical charts, it doesn&rsquo;t explain why nautical miles are used to measure distances in seafaring navigation. Choice C is incorrect. While the sentence indicates a reason why nautical miles are used, it misrepresents information from the notes: measuring distances with latitude and longitude does in fact account for Earth&rsquo;s curvature. Choice D is incorrect. The sentence explains why nautical charts are more accurate than flat maps; it doesn&rsquo;t explain why nautical miles specifically are used to measure distances in seafaring navigation.</p>",
+    "externalid": "cf3bbc21-218a-40aa-a02c-2249bcd22e0a",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.659509+00:00",
+    "modified_time": "2026-09-13T17:10:06.659509+00:00"
+  }
+}

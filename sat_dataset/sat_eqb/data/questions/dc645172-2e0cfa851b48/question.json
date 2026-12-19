@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "dc645172",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "7bb7d4ec-3a32-4865-9c03-0dcb643319de",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959367,
+    "update_date": 1691007959367,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=dc645172&external_id=7bb7d4ec-3a32-4865-9c03-0dcb643319de&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The artistic talents of Barbara Chase-Riboud, most known for her 1979 historical novel <em>Sally Hemings</em> and the conversation it inspired, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> limited to the realm of prose: she first excelled in sculpture, where her affinity for bronze—a material she described as “timeless” due to its use across eras and cultures—became part of her artistic identity.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>hasn’t been</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>wasn’t</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>isn’t</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>aren’t</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The subject \"talents\" is plural, and so is the verb \"aren’t\": \"the artistic talents…aren’t limited.\"</p><p>Choice A is incorrect. The subject \"talents\" is plural, but the verb \"hasn’t been\" is singular. Choice B is incorrect. The subject \"talents\" is plural, but the verb \"wasn’t\" is singular. Choice C is incorrect. The subject \"talents\" is plural, but the verb \"isn’t\" is singular.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959367,
+    "pPcc": "SAT#SEC",
+    "questionId": "dc645172",
+    "skill_cd": "FSS",
+    "score_band_range_cd": 7,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1691007959367,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": null,
+    "external_id": "7bb7d4ec-3a32-4865-9c03-0dcb643319de",
+    "primary_class_cd": "SEC",
+    "uId": "2eba4c7b-168e-4eef-b400-300d044e4938",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "85db09fc-f3f0-41f9-9fa0-529354ec8459",
+    "keys": [
+      "6dd4c1c8-ce45-45e2-828b-07ad6218dff0"
+    ],
+    "rationale": "<p>Choice D is the best answer. The subject \"talents\" is plural, and so is the verb \"aren&rsquo;t\": \"the artistic talents&hellip;aren&rsquo;t limited.\"</p><p>Choice A is incorrect. The subject \"talents\" is plural, but the verb \"hasn&rsquo;t been\" is singular. Choice B is incorrect. The subject \"talents\" is plural, but the verb \"wasn&rsquo;t\" is singular. Choice C is incorrect. The subject \"talents\" is plural, but the verb \"isn&rsquo;t\" is singular.</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "7bb7d4ec-3a32-4865-9c03-0dcb643319de",
+    "stimulus": "<p>The artistic talents of Barbara Chase-Riboud, most known for her 1979 historical novel <em>Sally Hemings</em> and the conversation it inspired, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> limited to the realm of prose: she first excelled in sculpture, where her affinity for bronze&mdash;a material she described as &ldquo;timeless&rdquo; due to its use across eras and cultures&mdash;became part of her artistic identity.</p>",
+    "templateclusterid": "be4ee73d-3f4f-41c5-8c82-fc292c3d4668",
+    "parenttemplatename": "OSP-KA-FSS-H006",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "5c54232b-e476-4028-8d5b-778c65bee8bc",
+        "content": "<p>hasn&rsquo;t been</p>"
+      },
+      {
+        "id": "6abd7c23-21ed-4c25-b797-fe210666345b",
+        "content": "<p>wasn&rsquo;t</p>"
+      },
+      {
+        "id": "7e4387f2-b6aa-44cb-bc5e-2dc15ccb0ead",
+        "content": "<p>isn&rsquo;t</p>"
+      },
+      {
+        "id": "6dd4c1c8-ce45-45e2-828b-07ad6218dff0",
+        "content": "<p>aren&rsquo;t</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "85db09fc-f3f0-41f9-9fa0-529354ec8459",
+    "keys": [
+      "6dd4c1c8-ce45-45e2-828b-07ad6218dff0"
+    ],
+    "rationale": "<p>Choice D is the best answer. The subject \"talents\" is plural, and so is the verb \"aren&rsquo;t\": \"the artistic talents&hellip;aren&rsquo;t limited.\"</p><p>Choice A is incorrect. The subject \"talents\" is plural, but the verb \"hasn&rsquo;t been\" is singular. Choice B is incorrect. The subject \"talents\" is plural, but the verb \"wasn&rsquo;t\" is singular. Choice C is incorrect. The subject \"talents\" is plural, but the verb \"isn&rsquo;t\" is singular.</p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "7bb7d4ec-3a32-4865-9c03-0dcb643319de",
+    "stimulus": "<p>The artistic talents of Barbara Chase-Riboud, most known for her 1979 historical novel <em>Sally Hemings</em> and the conversation it inspired, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> limited to the realm of prose: she first excelled in sculpture, where her affinity for bronze&mdash;a material she described as &ldquo;timeless&rdquo; due to its use across eras and cultures&mdash;became part of her artistic identity.</p>",
+    "templateclusterid": "be4ee73d-3f4f-41c5-8c82-fc292c3d4668",
+    "parenttemplatename": "OSP-KA-FSS-H006",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "5c54232b-e476-4028-8d5b-778c65bee8bc",
+        "content": "<p>hasn&rsquo;t been</p>"
+      },
+      {
+        "id": "6abd7c23-21ed-4c25-b797-fe210666345b",
+        "content": "<p>wasn&rsquo;t</p>"
+      },
+      {
+        "id": "7e4387f2-b6aa-44cb-bc5e-2dc15ccb0ead",
+        "content": "<p>isn&rsquo;t</p>"
+      },
+      {
+        "id": "6dd4c1c8-ce45-45e2-828b-07ad6218dff0",
+        "content": "<p>aren&rsquo;t</p>"
+      }
+    ],
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.050174+00:00",
+    "modified_time": "2026-09-13T17:10:07.050174+00:00"
+  }
+}

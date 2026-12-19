@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-09-13T17:10:08.213605+00:00",
+  "total_records": 627,
+  "by_assessment": {
+    "SAT": 627
+  },
+  "by_test": {
+    "Math": 340,
+    "Reading and Writing": 287
+  },
+  "by_domain": {
+    "Advanced Math": 102,
+    "Algebra": 84,
+    "Craft and Structure": 63,
+    "Expression of Ideas": 37,
+    "Geometry and Trigonometry": 88,
+    "Information and Ideas": 113,
+    "Problem-Solving and Data Analysis": 66,
+    "Standard English Conventions": 74
+  },
+  "by_difficulty": {
+    "Hard": 627
+  },
+  "by_source": {
+    "digital": 494,
+    "legacy": 133
+  },
+  "by_question_type": {
+    "Multiple Choice": 96,
+    "SPR": 37,
+    "mcq": 402,
+    "spr": 92
+  },
+  "assets": {
+    "records_with_assets": 158,
+    "total_assets": 1269,
+    "total_asset_bytes": 3272679,
+    "by_source_type": {
+      "data_uri": 1233,
+      "inline_svg": 36
+    },
+    "by_mime_type": {
+      "image/png": 1233,
+      "image/svg+xml": 36
+    }
+  },
+  "parsing": {
+    "records_with_warnings": 0,
+    "warnings_total": 0
+  },
+  "metadata_completeness": {
+    "records_with_original_url": 627,
+    "records_missing_original_url": 0
+  },
+  "lifecycle": {
+    "created_run_ids_count": 4,
+    "modified_run_ids_count": 4,
+    "latest_modified_time": "2026-09-13T17:10:07.974351+00:00"
+  }
+}

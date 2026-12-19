@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "37c481f8",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Text Structure and Purpose",
+    "skill_code": "TSP",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "586d1a77-0fa4-47ac-9bfd-99a22646448c",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=37c481f8&external_id=586d1a77-0fa4-47ac-9bfd-99a22646448c&domain=Craft+and+Structure&domain_code=CAS&skill_code=TSP&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The following text is from Rachel Heng’s 2023 novel <em>The Great Reclamation</em>. Ah Boon is fishing off the coast of Singapore.</p>\n<blockquote>\n<p>When he pulled up the nets, they contained only one kind of fish—<span aria-label=\"Referenced Content 1\" role=\"region\" style=\"text-decoration: underline;\">black pomfrets</span>, the flat diamonds of their bodies slick in the morning light. This uniformity did not surprise him; over the years, he’d learned that the waters here were temperamental. They could be relied upon for a good catch, but from time to time threw up only <span aria-label=\"Referenced Content 2\" role=\"region\" style=\"text-decoration: underline;\">prawns or squid</span>, and other times <span aria-label=\"Referenced Content 3\" role=\"region\" style=\"text-decoration: underline;\">colorful varieties of fish</span> that weren’t even supposed to be found in this region. He’d grown to accept the unpredictability, embracing it as a game to be played, like the reading of tea leaves or the grooves of a palm.</p>\n</blockquote>\n<p style=\"text-align: right;\"><span class=\"dap_copyright\">©2023 by Rachel Heng</span></p>",
+    "stem_html": "<p>Taken together, the three underlined portions most clearly serve which function in the text as a whole?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>They provide examples of what Ah Boon most frequently catches in the area.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>They illustrate the changeable nature of the fishing grounds where Ah Boon is.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>They emphasize the wide variety of sea creatures that Ah Boon has caught on this particular fishing trip.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>They underscore Ah Boon’s lack of surprise at seeing sea creatures that aren’t usually found in the region. </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most accurately describes the function that the three underlined portions serve in the text as a whole. The text states that Ah Boon’s nets contained only one kind of fish and explains that he is unsurprised because the waters are “temperamental.” The three underlined portions name different types of catch yielded by the waters on different occasions, demonstrating how the catch varies unpredictably. Thus, taken together, the three underlined portions illustrate the changeable nature of the waters where Ah Boon fishes.</p><p>Choice A is incorrect because the text does not indicate which types of catch are most frequent; it describes the waters as unpredictable and varying over time. Instead of illustrating frequency, the underlined portions that mention different kinds of sea creatures illustrate variability. Choice C is incorrect because the text states that on this particular trip, Ah Boon caught only one kind of fish—black pomfrets. The other two underlined portions refer to catches from other occasions, not from the present trip. Instead of emphasizing variety on one trip, the underlined portions illustrate the unpredictability of the waters over time. Choice D is incorrect. Although the text notes that Ah Boon is unsurprised by his catch of black pomfrets, only one of the three underlined portions—“colorful varieties of fish”—refers to creatures not usually found in the region. The underlined portions collectively convey the range of what Ah Boon has caught while fishing in the waters, illustrating their changeable nature rather than underscoring Ah Boon’s emotional response.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "37c481f8",
+    "skill_cd": "TSP",
+    "child_name": "OSP-176-TSP-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Text Structure and Purpose",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "586d1a77-0fa4-47ac-9bfd-99a22646448c",
+    "primary_class_cd": "CAS",
+    "uId": "25cab077-15e9-4494-8abd-8a3b0babe933",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Taken together, the three underlined portions most clearly serve which function in the text as a whole?</p>",
+    "stimulus": "<p>The following text is from Rachel Heng&rsquo;s 2023 novel <em>The Great Reclamation</em>. Ah Boon is fishing off the coast of Singapore.</p>\n<blockquote>\n<p>When he pulled up the nets, they contained only one kind of fish&mdash;<span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 1\">black pomfrets</span>, the flat diamonds of their bodies slick in the morning light. This uniformity did not surprise him; over the years, he&rsquo;d learned that the waters here were temperamental. They could be relied upon for a good catch, but from time to time threw up only <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 2\">prawns or squid</span>, and other times <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 3\">colorful varieties of fish</span> that weren&rsquo;t even supposed to be found in this region. He&rsquo;d grown to accept the unpredictability, embracing it as a game to be played, like the reading of tea leaves or the grooves of a palm.</p>\n</blockquote>\n<p style=\"text-align: right;\"><span class=\"dap_copyright\">&copy;2023 by Rachel Heng</span></p>",
+    "keys": [
+      "99ef9c09-b575-45b5-ac29-d6d1bbf66f88"
+    ],
+    "answerOptions": [
+      {
+        "id": "f7f7dcc1-7bbb-433c-9e71-1ee983a45aaa",
+        "content": "<p>They provide examples of what Ah Boon most frequently catches in the area.</p>"
+      },
+      {
+        "id": "99ef9c09-b575-45b5-ac29-d6d1bbf66f88",
+        "content": "<p>They illustrate the changeable nature of the fishing grounds where Ah Boon is.</p>"
+      },
+      {
+        "id": "08bc491e-900c-4d1d-8d6e-ea71771a4665",
+        "content": "<p>They emphasize the wide variety of sea creatures that Ah Boon has caught on this particular fishing trip.</p>"
+      },
+      {
+        "id": "5fd93e87-98b8-407e-a8c5-b4e25704fe88",
+        "content": "<p>They underscore Ah Boon&rsquo;s lack of surprise at seeing sea creatures that aren&rsquo;t usually found in the region.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most accurately describes the function that the three underlined portions serve in the text as a whole. The text states that Ah Boon&rsquo;s nets contained only one kind of fish and explains that he is unsurprised because the waters are &ldquo;temperamental.&rdquo; The three underlined portions name different types of catch yielded by the waters on different occasions, demonstrating how the catch varies unpredictably. Thus, taken together, the three underlined portions illustrate the changeable nature of the waters where Ah Boon fishes.</p><p>Choice A is incorrect because the text does not indicate which types of catch are most frequent; it describes the waters as unpredictable and varying over time. Instead of illustrating frequency, the underlined portions that mention different kinds of sea creatures illustrate variability. Choice C is incorrect because the text states that on this particular trip, Ah Boon caught only one kind of fish&mdash;black pomfrets. The other two underlined portions refer to catches from other occasions, not from the present trip. Instead of emphasizing variety on one trip, the underlined portions illustrate the unpredictability of the waters over time. Choice D is incorrect. Although the text notes that Ah Boon is unsurprised by his catch of black pomfrets, only one of the three underlined portions&mdash;&ldquo;colorful varieties of fish&rdquo;&mdash;refers to creatures not usually found in the region. The underlined portions collectively convey the range of what Ah Boon has caught while fishing in the waters, illustrating their changeable nature rather than underscoring Ah Boon&rsquo;s emotional response.</p>",
+    "externalid": "586d1a77-0fa4-47ac-9bfd-99a22646448c",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Taken together, the three underlined portions most clearly serve which function in the text as a whole?</p>",
+    "stimulus": "<p>The following text is from Rachel Heng&rsquo;s 2023 novel <em>The Great Reclamation</em>. Ah Boon is fishing off the coast of Singapore.</p>\n<blockquote>\n<p>When he pulled up the nets, they contained only one kind of fish&mdash;<span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 1\">black pomfrets</span>, the flat diamonds of their bodies slick in the morning light. This uniformity did not surprise him; over the years, he&rsquo;d learned that the waters here were temperamental. They could be relied upon for a good catch, but from time to time threw up only <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 2\">prawns or squid</span>, and other times <span style=\"text-decoration: underline;\" role=\"region\" aria-label=\"Referenced Content 3\">colorful varieties of fish</span> that weren&rsquo;t even supposed to be found in this region. He&rsquo;d grown to accept the unpredictability, embracing it as a game to be played, like the reading of tea leaves or the grooves of a palm.</p>\n</blockquote>\n<p style=\"text-align: right;\"><span class=\"dap_copyright\">&copy;2023 by Rachel Heng</span></p>",
+    "keys": [
+      "99ef9c09-b575-45b5-ac29-d6d1bbf66f88"
+    ],
+    "answerOptions": [
+      {
+        "id": "f7f7dcc1-7bbb-433c-9e71-1ee983a45aaa",
+        "content": "<p>They provide examples of what Ah Boon most frequently catches in the area.</p>"
+      },
+      {
+        "id": "99ef9c09-b575-45b5-ac29-d6d1bbf66f88",
+        "content": "<p>They illustrate the changeable nature of the fishing grounds where Ah Boon is.</p>"
+      },
+      {
+        "id": "08bc491e-900c-4d1d-8d6e-ea71771a4665",
+        "content": "<p>They emphasize the wide variety of sea creatures that Ah Boon has caught on this particular fishing trip.</p>"
+      },
+      {
+        "id": "5fd93e87-98b8-407e-a8c5-b4e25704fe88",
+        "content": "<p>They underscore Ah Boon&rsquo;s lack of surprise at seeing sea creatures that aren&rsquo;t usually found in the region.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most accurately describes the function that the three underlined portions serve in the text as a whole. The text states that Ah Boon&rsquo;s nets contained only one kind of fish and explains that he is unsurprised because the waters are &ldquo;temperamental.&rdquo; The three underlined portions name different types of catch yielded by the waters on different occasions, demonstrating how the catch varies unpredictably. Thus, taken together, the three underlined portions illustrate the changeable nature of the waters where Ah Boon fishes.</p><p>Choice A is incorrect because the text does not indicate which types of catch are most frequent; it describes the waters as unpredictable and varying over time. Instead of illustrating frequency, the underlined portions that mention different kinds of sea creatures illustrate variability. Choice C is incorrect because the text states that on this particular trip, Ah Boon caught only one kind of fish&mdash;black pomfrets. The other two underlined portions refer to catches from other occasions, not from the present trip. Instead of emphasizing variety on one trip, the underlined portions illustrate the unpredictability of the waters over time. Choice D is incorrect. Although the text notes that Ah Boon is unsurprised by his catch of black pomfrets, only one of the three underlined portions&mdash;&ldquo;colorful varieties of fish&rdquo;&mdash;refers to creatures not usually found in the region. The underlined portions collectively convey the range of what Ah Boon has caught while fishing in the waters, illustrating their changeable nature rather than underscoring Ah Boon&rsquo;s emotional response.</p>",
+    "externalid": "586d1a77-0fa4-47ac-9bfd-99a22646448c",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.916343+00:00",
+    "modified_time": "2026-09-13T17:10:05.916343+00:00"
+  }
+}

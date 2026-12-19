@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "e67f9967",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "6e2125bc-2edd-4413-a45d-c26fbe9f9fd9",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=e67f9967&external_id=6e2125bc-2edd-4413-a45d-c26fbe9f9fd9&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>For her film<em> I Am Somebody</em> (<span data-ssml-say-as=\"date\">1970</span>), a documentary about a successful months-long strike held by Black female hospital workers in Charleston, South Carolina, director Madeline Anderson chose a narrator who had participated in the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by allowing the narrative to be shaped by one of their own, amplified the agency and power the workers possessed.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>protest<span data-ssml-say-as=\"characters\">.</span> A decision that</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>protest<span data-ssml-say-as=\"characters\">;</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>protest<span data-ssml-say-as=\"characters\">,</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>protest a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The convention being tested is the use of punctuation within a sentence. This choice correctly uses a comma after “protest” to mark the boundary between the main clause (“For...protest”) and the supplementary appositive (“a decision...possessed”) that provides additional information about Anderson’s choice of narrator. Furthermore, the comma after “that” pairs with the comma after “own” to separate the supplementary adverbial phrase “by allowing...own” from the rest of the appositive. This adverbial phrase functions to explain how Anderson’s choice of a narrator amplified the agency and power the hospital workers possessed, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with “a decision.” Choice B is incorrect because a semicolon can’t be used in this way to join the main clause (“For...protest”) and the supplementary appositive (“a decision...possessed”). A semicolon is conventionally used to join two main clauses, and “a decision...possessed” isn’t a main clause. Choice D is incorrect because it fails to mark the boundary between the main clause (“For...protest”) and the supplementary appositive (“a decision...possessed”) with appropriate punctuation.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#SEC",
+    "questionId": "e67f9967",
+    "skill_cd": "BOU",
+    "child_name": "OSP-021-SEC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Boundaries",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "6e2125bc-2edd-4413-a45d-c26fbe9f9fd9",
+    "primary_class_cd": "SEC",
+    "uId": "3a069564-2994-49de-8a0f-4652816adb4b",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>For her film<em> I Am Somebody</em> (<span data-ssml-say-as=\"date\">1970</span>), a documentary about a successful months-long strike held by Black female hospital workers in Charleston, South Carolina, director Madeline Anderson chose a narrator who had participated in the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by allowing the narrative to be shaped by one of their own, amplified the agency and power the workers possessed.</p>",
+    "keys": [
+      "8bcc3cb0-7f3f-4cb7-b5f1-4b061abb0d13"
+    ],
+    "answerOptions": [
+      {
+        "id": "4d975d38-e4a7-41d2-85e2-fd3b7d310da8",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">.</span> A decision that</p>"
+      },
+      {
+        "id": "d9fde0b4-df19-43a2-8669-5a2e38339fc7",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">;</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "8bcc3cb0-7f3f-4cb7-b5f1-4b061abb0d13",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">,</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ff144552-067f-42ba-a189-2862ebcbf885",
+        "content": "<p>protest a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation within a sentence. This choice correctly uses a comma after &ldquo;protest&rdquo; to mark the boundary between the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;) that provides additional information about Anderson&rsquo;s choice of narrator. Furthermore, the comma after &ldquo;that&rdquo; pairs with the comma after &ldquo;own&rdquo; to separate the supplementary adverbial phrase &ldquo;by allowing...own&rdquo; from the rest of the appositive. This adverbial phrase functions to explain how Anderson&rsquo;s choice of a narrator amplified the agency and power the hospital workers possessed, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;a decision.&rdquo; Choice B is incorrect because a semicolon can&rsquo;t be used in this way to join the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;). A semicolon is conventionally used to join two main clauses, and &ldquo;a decision...possessed&rdquo; isn&rsquo;t a main clause. Choice D is incorrect because it fails to mark the boundary between the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;) with appropriate punctuation.</p>",
+    "externalid": "6e2125bc-2edd-4413-a45d-c26fbe9f9fd9",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>For her film<em> I Am Somebody</em> (<span data-ssml-say-as=\"date\">1970</span>), a documentary about a successful months-long strike held by Black female hospital workers in Charleston, South Carolina, director Madeline Anderson chose a narrator who had participated in the <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> by allowing the narrative to be shaped by one of their own, amplified the agency and power the workers possessed.</p>",
+    "keys": [
+      "8bcc3cb0-7f3f-4cb7-b5f1-4b061abb0d13"
+    ],
+    "answerOptions": [
+      {
+        "id": "4d975d38-e4a7-41d2-85e2-fd3b7d310da8",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">.</span> A decision that</p>"
+      },
+      {
+        "id": "d9fde0b4-df19-43a2-8669-5a2e38339fc7",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">;</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "8bcc3cb0-7f3f-4cb7-b5f1-4b061abb0d13",
+        "content": "<p>protest<span data-ssml-say-as=\"characters\">,</span> a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "ff144552-067f-42ba-a189-2862ebcbf885",
+        "content": "<p>protest a decision that<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of punctuation within a sentence. This choice correctly uses a comma after &ldquo;protest&rdquo; to mark the boundary between the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;) that provides additional information about Anderson&rsquo;s choice of narrator. Furthermore, the comma after &ldquo;that&rdquo; pairs with the comma after &ldquo;own&rdquo; to separate the supplementary adverbial phrase &ldquo;by allowing...own&rdquo; from the rest of the appositive. This adverbial phrase functions to explain how Anderson&rsquo;s choice of a narrator amplified the agency and power the hospital workers possessed, and the pair of commas indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice A is incorrect because it results in a rhetorically unacceptable sentence fragment beginning with &ldquo;a decision.&rdquo; Choice B is incorrect because a semicolon can&rsquo;t be used in this way to join the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;). A semicolon is conventionally used to join two main clauses, and &ldquo;a decision...possessed&rdquo; isn&rsquo;t a main clause. Choice D is incorrect because it fails to mark the boundary between the main clause (&ldquo;For...protest&rdquo;) and the supplementary appositive (&ldquo;a decision...possessed&rdquo;) with appropriate punctuation.</p>",
+    "externalid": "6e2125bc-2edd-4413-a45d-c26fbe9f9fd9",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.111217+00:00",
+    "modified_time": "2026-09-13T17:10:07.111217+00:00"
+  }
+}

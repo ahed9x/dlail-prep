@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "626a1642",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "c9621282-e14b-469a-a221-70a4156b72f3",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061191,
+    "update_date": 1755117061191,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=626a1642&external_id=c9621282-e14b-469a-a221-70a4156b72f3&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>As a behavioral economist, Katy Milkman of the University of Pennsylvania recognizes that people sometimes make irrational economic decisions. Milkman’s research can thus address anomalies that neoclassical economic <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> assume that people are consistently rational decision-makers—cannot explain. </p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>models<span data-ssml-say-as=\"characters\">—</span>which </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>models<span data-ssml-say-as=\"characters\">,</span> which</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>models which</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>models which<span data-ssml-say-as=\"characters\">—</span>  </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. The dashes after \"models\" and \"decision-makers\" correctly separate the supplementary element \"which assume that people are consistently rational decision-makers\" from the rest of the sentence. This punctuation indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice B is incorrect because a comma can’t be paired with a dash in this way to separate the supplementary element from the rest of the sentence. Choice C is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it interrupts the sentence at an illogical and grammatically incoherent point. The dash should be placed before \"which,\" not after it, to mark the beginning of the supplementary element.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061191,
+    "pPcc": "SAT#SEC",
+    "questionId": "626a1642",
+    "skill_cd": "BOU",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1755117061191,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "c9621282-e14b-469a-a221-70a4156b72f3",
+    "primary_class_cd": "SEC",
+    "uId": "130388d4-2fe1-4bc1-a0ef-167506cd9130",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>As a behavioral economist, Katy Milkman of the University of Pennsylvania recognizes that people sometimes make irrational economic decisions. Milkman&rsquo;s research can thus address anomalies that neoclassical economic <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> assume that people are consistently rational decision-makers&mdash;cannot explain.&nbsp;</p>",
+    "keys": [
+      "cf0e9235-f8d5-4cd5-9ca8-3a901db73f47"
+    ],
+    "answerOptions": [
+      {
+        "id": "cf0e9235-f8d5-4cd5-9ca8-3a901db73f47",
+        "content": "<p>models<span data-ssml-say-as=\"characters\">&mdash;</span>which&nbsp;</p>"
+      },
+      {
+        "id": "ff1aae12-94d5-47d3-ab14-61afa189b449",
+        "content": "<p>models<span data-ssml-say-as=\"characters\">,</span> which</p>"
+      },
+      {
+        "id": "da027a09-04df-46bf-8356-180b18241627",
+        "content": "<p>models which</p>"
+      },
+      {
+        "id": "f48bbb04-66e8-4651-a439-8151b3e699b4",
+        "content": "<p>models which<span data-ssml-say-as=\"characters\">&mdash;</span> &nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. The dashes after \"models\" and \"decision-makers\" correctly separate the supplementary element \"which assume that people are consistently rational decision-makers\" from the rest of the sentence. This punctuation indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice B is incorrect because a comma can&rsquo;t be paired with a dash in this way to separate the supplementary element from the rest of the sentence. Choice C is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it interrupts the sentence at an illogical and grammatically incoherent point. The dash should be placed before \"which,\" not after it, to mark the beginning of the supplementary element.</p>",
+    "externalid": "c9621282-e14b-469a-a221-70a4156b72f3",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>As a behavioral economist, Katy Milkman of the University of Pennsylvania recognizes that people sometimes make irrational economic decisions. Milkman&rsquo;s research can thus address anomalies that neoclassical economic <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> assume that people are consistently rational decision-makers&mdash;cannot explain.&nbsp;</p>",
+    "keys": [
+      "cf0e9235-f8d5-4cd5-9ca8-3a901db73f47"
+    ],
+    "answerOptions": [
+      {
+        "id": "cf0e9235-f8d5-4cd5-9ca8-3a901db73f47",
+        "content": "<p>models<span data-ssml-say-as=\"characters\">&mdash;</span>which&nbsp;</p>"
+      },
+      {
+        "id": "ff1aae12-94d5-47d3-ab14-61afa189b449",
+        "content": "<p>models<span data-ssml-say-as=\"characters\">,</span> which</p>"
+      },
+      {
+        "id": "da027a09-04df-46bf-8356-180b18241627",
+        "content": "<p>models which</p>"
+      },
+      {
+        "id": "f48bbb04-66e8-4651-a439-8151b3e699b4",
+        "content": "<p>models which<span data-ssml-say-as=\"characters\">&mdash;</span> &nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer. The convention being tested is the use of punctuation within a sentence. The dashes after \"models\" and \"decision-makers\" correctly separate the supplementary element \"which assume that people are consistently rational decision-makers\" from the rest of the sentence. This punctuation indicates that this element could be removed without affecting the grammatical coherence of the sentence.</p><p>Choice B is incorrect because a comma can&rsquo;t be paired with a dash in this way to separate the supplementary element from the rest of the sentence. Choice C is incorrect because it fails to use appropriate punctuation to separate the supplementary element from the rest of the sentence. Choice D is incorrect because it interrupts the sentence at an illogical and grammatically incoherent point. The dash should be placed before \"which,\" not after it, to mark the beginning of the supplementary element.</p>",
+    "externalid": "c9621282-e14b-469a-a221-70a4156b72f3",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.944460+00:00",
+    "modified_time": "2026-09-13T17:10:06.944460+00:00"
+  }
+}

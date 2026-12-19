@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "question_id": "4ff597db",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "One-variable data: Distributions and measures of center and spread",
+    "skill_code": "Q.C.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": null,
+    "ibn": "07831-DC",
+    "program": "SAT",
+    "create_date": 1691007959634,
+    "update_date": 1691007959634,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/results?assessment=SAT&test=Math&question_id=4ff597db&ibn=07831-DC&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.C.&difficulty=Hard"
+  },
+  "source": "legacy",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p class=\"stem_paragraph\">The mean amount of time that the 20 employees of a construction company have worked for the company is 6.7 years. After one of the employees leaves the company, the mean amount of time that the remaining employees have worked for the company is reduced to 6.25 years. How many years did the employee who left the company work for the company?</p>\n",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p class=\"choice_paragraph\">0.45</p>\n"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p class=\"choice_paragraph\">2.30</p>\n"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p class=\"choice_paragraph\">9.00</p>\n"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p class=\"choice_paragraph\">15.25</p>\n"
+      }
+    ],
+    "rationale_html": "<p>Choice D is correct. The mean amount of time that the 20 employees worked for the company is 6.7 years. This means that the total number of years all 20 employees worked for the company is (6.7)(20) = 134 years. After the employee left, the mean amount of time that the remaining 19 employees worked for the company is 6.25 years. Therefore, the total number of years all 19 employees worked for the company is (6.25)(19) = 118.75 years. It follows that the number of years that the employee who left had worked for the company is 134 – 118.75 = 15.25 years.<p>Choice A is incorrect; this is the change in the mean, which isn’t the same as the amount of time worked by the employee who left. Choice B is incorrect and likely results from making the assumption that there were still 20 employees, rather than 19, at the company after the employee left and then subtracting the original mean of 6.7 from that result. Choice C is incorrect and likely results from making the assumption that there were still 20 employees, rather than 19, at the company after the employee left.</p></p>\n",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "Multiple Choice"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959634,
+    "pPcc": "SAT#Q",
+    "questionId": "4ff597db",
+    "skill_cd": "Q.C.",
+    "score_band_range_cd": 6,
+    "skill_desc": "One-variable data: Distributions and measures of center and spread",
+    "createDate": 1691007959634,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "07831-DC",
+    "external_id": null,
+    "primary_class_cd": "Q",
+    "uId": "7949ae8d-9dcb-4c8a-9dbd-d38d8a9f05f6",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "item_id": "07831-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">The mean amount of time that the 20&nbsp;employees of a construction company have worked for the company is 6.7&nbsp;years. After one of the employees leaves the company, the mean amount of time that the remaining employees have worked for the company is reduced to 6.25&nbsp;years. How many years did the employee who left the company work for the company?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p class=\"choice_paragraph \">0.45</p>\n"
+        },
+        "b": {
+          "body": "<p class=\"choice_paragraph \">2.30</p>\n"
+        },
+        "c": {
+          "body": "<p class=\"choice_paragraph \">9.00</p>\n"
+        },
+        "d": {
+          "body": "<p class=\"choice_paragraph \">15.25</p>\n"
+        }
+      },
+      "correct_choice": "d",
+      "rationale": "<p>Choice D is correct. The mean amount of time that the 20 employees worked for the company is 6.7 years. This means that the total number of years all 20 employees worked for the company is (6.7)(20) = 134 years. After the employee left, the mean amount of time that the remaining 19 employees worked for the company is 6.25 years. Therefore, the total number of years all 19 employees worked for the company is (6.25)(19) = 118.75 years. It follows that the number of years that the employee who left had worked for the company is 134 &ndash; 118.75 = 15.25 years.<p>Choice A is incorrect; this is the change in the mean, which isn&rsquo;t the same as the amount of time worked by the employee who left. Choice B is incorrect and likely results from&nbsp;making the assumption that there were still 20 employees, rather than 19, at the company after the employee left and then subtracting the original mean of 6.7 from that result. Choice C is incorrect and likely&nbsp;results from making the assumption that there were still 20 employees, rather than 19, at the company after the employee left.</p></p>\n"
+    }
+  },
+  "raw_payload": {
+    "item_id": "07831-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">The mean amount of time that the 20&nbsp;employees of a construction company have worked for the company is 6.7&nbsp;years. After one of the employees leaves the company, the mean amount of time that the remaining employees have worked for the company is reduced to 6.25&nbsp;years. How many years did the employee who left the company work for the company?</p>\n",
+    "answer": {
+      "style": "Multiple Choice",
+      "choices": {
+        "a": {
+          "body": "<p class=\"choice_paragraph \">0.45</p>\n"
+        },
+        "b": {
+          "body": "<p class=\"choice_paragraph \">2.30</p>\n"
+        },
+        "c": {
+          "body": "<p class=\"choice_paragraph \">9.00</p>\n"
+        },
+        "d": {
+          "body": "<p class=\"choice_paragraph \">15.25</p>\n"
+        }
+      },
+      "correct_choice": "d",
+      "rationale": "<p>Choice D is correct. The mean amount of time that the 20 employees worked for the company is 6.7 years. This means that the total number of years all 20 employees worked for the company is (6.7)(20) = 134 years. After the employee left, the mean amount of time that the remaining 19 employees worked for the company is 6.25 years. Therefore, the total number of years all 19 employees worked for the company is (6.25)(19) = 118.75 years. It follows that the number of years that the employee who left had worked for the company is 134 &ndash; 118.75 = 15.25 years.<p>Choice A is incorrect; this is the change in the mean, which isn&rsquo;t the same as the amount of time worked by the employee who left. Choice B is incorrect and likely results from&nbsp;making the assumption that there were still 20 employees, rather than 19, at the company after the employee left and then subtracting the original mean of 6.7 from that result. Choice C is incorrect and likely&nbsp;results from making the assumption that there were still 20 employees, rather than 19, at the company after the employee left.</p></p>\n"
+    }
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:37.757841+00:00",
+    "modified_time": "2026-09-13T17:09:37.757841+00:00"
+  }
+}

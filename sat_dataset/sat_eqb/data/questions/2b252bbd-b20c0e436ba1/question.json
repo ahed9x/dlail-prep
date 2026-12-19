@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "2b252bbd",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Central Ideas and Details",
+    "skill_code": "CID",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "0b043888-02d5-480f-bd62-7b4b70bef7a2",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=2b252bbd&external_id=0b043888-02d5-480f-bd62-7b4b70bef7a2&domain=Information+and+Ideas&domain_code=INI&skill_code=CID&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Within higher education, studying philosophy requires that students be conversant with the field’s foundational texts and historical figures. By contrast, <em>doing</em> philosophy within or beyond the academy demands the creative, self-directed application of acquired expertise to enduring questions about the nature of existence and knowledge. While both approaches engage with influential figures, those who do philosophy treat such figures as vital interlocutors who facilitate new insights rather than as ossified authorities who, though relevant to the present, primarily represent the discipline’s past.</p>",
+    "stem_html": "<p>Based on the text, which choice best describes the relationship between doing philosophy and studying philosophy?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Doing philosophy helps students formulate concrete solutions to practical issues, whereas studying philosophy prioritizes engagement with historical arguments in the field.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Doing philosophy involves developing novel ideas through imagined dialogue with past philosophers based on knowledge of those philosophers’ views acquired by studying philosophy.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Doing philosophy requires students to challenge the ideas articulated by past philosophers, especially when these ideas are broadly accepted by other people studying philosophy.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Doing philosophy represents a departure from the norms that govern scholarly inquiry, whereas studying philosophy requires conforming to these norms.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most accurately describes the relationship between doing philosophy and studying philosophy as presented in the text. According to the text, studying philosophy requires being familiar with foundational texts and historical figures, while doing philosophy demands “the creative, self-directed application of acquired expertise”—a phrase implying that doing philosophy builds on knowledge gained through study. The text adds that those who do philosophy treat influential figures as “vital interlocutors who facilitate new insights” (that is, as dialogue partners whose ideas help generate new thinking). In other words, doing philosophy involves developing novel ideas through engagement with the ideas of past philosophers, knowledge of which can be acquired only by studying philosophy.</p><p>Choice A is incorrect. While the text does state that studying philosophy requires engagement with historical texts and figures, the text describes doing philosophy as addressing “enduring questions about the nature of existence and knowledge,” which are abstract philosophical questions, not practical issues. Rather than formulating concrete solutions, doing philosophy involves the creative application of expertise to these broad, enduring questions. Choice C is incorrect because the text doesn’t characterize doing philosophy as requiring students to challenge past philosophers’ ideas. Instead, the text suggests that those who do philosophy engage creatively with historical figures, which can, but doesn’t necessarily entail, opposition. Additionally, the text doesn’t claim that the ideas of past philosophers are broadly accepted by those studying philosophy. Choice D is incorrect because the text doesn’t discuss norms of scholarly inquiry or characterize either approach in terms of conforming to or departing from such norms. Rather, the text notes that doing philosophy can occur “within or beyond the academy,” which suggests compatibility with scholarly settings rather than an inevitable departure from them.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#INI",
+    "questionId": "2b252bbd",
+    "skill_cd": "CID",
+    "child_name": "OSP-169-CID-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Central Ideas and Details",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "0b043888-02d5-480f-bd62-7b4b70bef7a2",
+    "primary_class_cd": "INI",
+    "uId": "3125508b-e1ec-46bc-929a-7d3a7b118446",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, which choice best describes the relationship between doing philosophy and studying philosophy?</p>",
+    "stimulus": "<p>Within higher education, studying philosophy requires that students be conversant with the field&rsquo;s foundational texts and historical figures. By contrast, <em>doing</em> philosophy within or beyond the academy demands the creative, self-directed application of acquired expertise to enduring questions about the nature of existence and knowledge. While both approaches engage with influential figures, those who do philosophy treat such figures as vital interlocutors who facilitate new insights rather than as ossified authorities who, though relevant to the present, primarily represent the discipline&rsquo;s past.</p>",
+    "keys": [
+      "0e0f2a9c-3c2d-4086-8983-9e35207fb0c6"
+    ],
+    "answerOptions": [
+      {
+        "id": "ea52149a-4d29-46dc-bcde-04157d144799",
+        "content": "<p>Doing philosophy helps students formulate concrete solutions to practical issues, whereas studying philosophy prioritizes engagement with historical arguments in the field.</p>"
+      },
+      {
+        "id": "0e0f2a9c-3c2d-4086-8983-9e35207fb0c6",
+        "content": "<p>Doing philosophy involves developing novel ideas through imagined dialogue with past philosophers based on knowledge of those philosophers&rsquo; views acquired by studying philosophy.</p>"
+      },
+      {
+        "id": "98787910-b8f5-4593-8d71-2ab6ef10bb30",
+        "content": "<p>Doing philosophy requires students to challenge the ideas articulated by past philosophers, especially when these ideas are broadly accepted by other people studying philosophy.</p>"
+      },
+      {
+        "id": "69337c42-eeeb-4575-ab94-9366f35d6de0",
+        "content": "<p>Doing philosophy represents a departure from the norms that govern scholarly inquiry, whereas studying philosophy requires conforming to these norms.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most accurately describes the relationship between doing philosophy and studying philosophy as presented in the text. According to the text, studying philosophy requires being familiar with foundational texts and historical figures, while doing philosophy demands &ldquo;the creative, self-directed application of acquired expertise&rdquo;&mdash;a phrase implying that doing philosophy builds on knowledge gained through study. The text adds that those who do philosophy treat influential figures as &ldquo;vital interlocutors who facilitate new insights&rdquo; (that is, as dialogue partners whose ideas help generate new thinking). In other words, doing philosophy involves developing novel ideas through engagement with the ideas of past philosophers, knowledge of which can be acquired only by studying philosophy.</p><p>Choice A is incorrect. While the text does state that studying philosophy requires engagement with historical texts and figures, the text describes doing philosophy as addressing &ldquo;enduring questions about the nature of existence and knowledge,&rdquo; which are abstract philosophical questions, not practical issues. Rather than formulating concrete solutions, doing philosophy involves the creative application of expertise to these broad, enduring questions. Choice C is incorrect because the text doesn&rsquo;t characterize doing philosophy as requiring students to challenge past philosophers&rsquo; ideas. Instead, the text suggests that those who do philosophy engage creatively with historical figures, which can, but doesn&rsquo;t necessarily entail, opposition. Additionally, the text doesn&rsquo;t claim that the ideas of past philosophers are broadly accepted by those studying philosophy. Choice D is incorrect because the text doesn&rsquo;t discuss norms of scholarly inquiry or characterize either approach in terms of conforming to or departing from such norms. Rather, the text notes that doing philosophy can occur &ldquo;within or beyond the academy,&rdquo; which suggests compatibility with scholarly settings rather than an inevitable departure from them.</p>",
+    "externalid": "0b043888-02d5-480f-bd62-7b4b70bef7a2",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, which choice best describes the relationship between doing philosophy and studying philosophy?</p>",
+    "stimulus": "<p>Within higher education, studying philosophy requires that students be conversant with the field&rsquo;s foundational texts and historical figures. By contrast, <em>doing</em> philosophy within or beyond the academy demands the creative, self-directed application of acquired expertise to enduring questions about the nature of existence and knowledge. While both approaches engage with influential figures, those who do philosophy treat such figures as vital interlocutors who facilitate new insights rather than as ossified authorities who, though relevant to the present, primarily represent the discipline&rsquo;s past.</p>",
+    "keys": [
+      "0e0f2a9c-3c2d-4086-8983-9e35207fb0c6"
+    ],
+    "answerOptions": [
+      {
+        "id": "ea52149a-4d29-46dc-bcde-04157d144799",
+        "content": "<p>Doing philosophy helps students formulate concrete solutions to practical issues, whereas studying philosophy prioritizes engagement with historical arguments in the field.</p>"
+      },
+      {
+        "id": "0e0f2a9c-3c2d-4086-8983-9e35207fb0c6",
+        "content": "<p>Doing philosophy involves developing novel ideas through imagined dialogue with past philosophers based on knowledge of those philosophers&rsquo; views acquired by studying philosophy.</p>"
+      },
+      {
+        "id": "98787910-b8f5-4593-8d71-2ab6ef10bb30",
+        "content": "<p>Doing philosophy requires students to challenge the ideas articulated by past philosophers, especially when these ideas are broadly accepted by other people studying philosophy.</p>"
+      },
+      {
+        "id": "69337c42-eeeb-4575-ab94-9366f35d6de0",
+        "content": "<p>Doing philosophy represents a departure from the norms that govern scholarly inquiry, whereas studying philosophy requires conforming to these norms.</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most accurately describes the relationship between doing philosophy and studying philosophy as presented in the text. According to the text, studying philosophy requires being familiar with foundational texts and historical figures, while doing philosophy demands &ldquo;the creative, self-directed application of acquired expertise&rdquo;&mdash;a phrase implying that doing philosophy builds on knowledge gained through study. The text adds that those who do philosophy treat influential figures as &ldquo;vital interlocutors who facilitate new insights&rdquo; (that is, as dialogue partners whose ideas help generate new thinking). In other words, doing philosophy involves developing novel ideas through engagement with the ideas of past philosophers, knowledge of which can be acquired only by studying philosophy.</p><p>Choice A is incorrect. While the text does state that studying philosophy requires engagement with historical texts and figures, the text describes doing philosophy as addressing &ldquo;enduring questions about the nature of existence and knowledge,&rdquo; which are abstract philosophical questions, not practical issues. Rather than formulating concrete solutions, doing philosophy involves the creative application of expertise to these broad, enduring questions. Choice C is incorrect because the text doesn&rsquo;t characterize doing philosophy as requiring students to challenge past philosophers&rsquo; ideas. Instead, the text suggests that those who do philosophy engage creatively with historical figures, which can, but doesn&rsquo;t necessarily entail, opposition. Additionally, the text doesn&rsquo;t claim that the ideas of past philosophers are broadly accepted by those studying philosophy. Choice D is incorrect because the text doesn&rsquo;t discuss norms of scholarly inquiry or characterize either approach in terms of conforming to or departing from such norms. Rather, the text notes that doing philosophy can occur &ldquo;within or beyond the academy,&rdquo; which suggests compatibility with scholarly settings rather than an inevitable departure from them.</p>",
+    "externalid": "0b043888-02d5-480f-bd62-7b4b70bef7a2",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.439985+00:00",
+    "modified_time": "2026-09-13T17:10:04.439985+00:00"
+  }
+}

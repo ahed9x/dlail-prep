@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "question_id": "014c47ab",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Problem-Solving and Data Analysis",
+    "domain_code": "Q",
+    "skill": "Probability and conditional probability",
+    "skill_code": "Q.E.",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "3bdb04eb-289a-4c97-b759-9893b1508252",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117017717,
+    "update_date": 1755117017717,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=014c47ab&external_id=3bdb04eb-289a-4c97-b759-9893b1508252&domain=Problem-Solving+and+Data+Analysis&domain_code=Q&skill_code=Q.E.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<figure class=\"table\"><table border=\"1\">\n<thead>\n<tr style=\"text-align: center; height: 22.3906px;\">\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"> </td>\n<th scope=\"col\" style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">Site A</th>\n<th scope=\"col\" style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">Site B</th>\n<th scope=\"col\" style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 22.3906px;\">\n<th scope=\"row\" style=\"width: 22.7442%; height: 22.3906px; text-align: left;\">Tulip</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"15\"><mn>15</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"50\"><mn>50</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th scope=\"row\" style=\"width: 22.7442%; height: 22.3906px; text-align: left;\">Daffodil</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"31\"><mn>31</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"52\"><mn>52</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th scope=\"row\" style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">Total</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"66\"><mn>66</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"36\"><mn>36</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"102\"><mn>102</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">The table shows the distribution of two types of flowers at two different sites. If a flower represented in the table is selected at random, what is the probability of selecting a flower from site A, given that the flower is a tulip? (Express your answer as a decimal or fraction, not as a percent.)</p>",
+    "answer_options": [],
+    "rationale_html": "<p style=\"text-align: left;\">The correct answer is <math alttext=\"StartFraction 35 Over 50 EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>. Based on the table, there are a total of <math alttext=\"50\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>50</mn></math> tulips, and <math alttext=\"35\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>35</mn></math> of these tulips are from site A. The probability of selecting at random a flower from site A, given that the flower is a tulip, is equal to the number of tulips from site A divided by the total number of tulips, which can be written as <math alttext=\"StartFraction 35 Over 50 EndFraction\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>, or <math alttext=\"seven tenths\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mfrac><mn>7</mn><mn>10</mn></mfrac></math>. Note that 35/50, 7/10, and .7 are examples of ways to enter a correct answer.</p>",
+    "correct_answers": [
+      "0.7",
+      "7/10"
+    ],
+    "question_type": "spr"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117017717,
+    "pPcc": "SAT#Q",
+    "questionId": "014c47ab",
+    "skill_cd": "Q.E.",
+    "score_band_range_cd": 7,
+    "skill_desc": "Probability and conditional probability",
+    "createDate": 1755117017717,
+    "program": "SAT",
+    "primary_class_cd_desc": "Problem-Solving and Data Analysis",
+    "ibn": "",
+    "external_id": "3bdb04eb-289a-4c97-b759-9893b1508252",
+    "primary_class_cd": "Q",
+    "uId": "b5aee5f6-6347-4f7f-986b-1b5d3c8c34a4",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "spr",
+    "stem": "<figure class=\"table\"><table border=\"1\">\n<thead>\n<tr style=\"text-align: center; height: 22.3906px;\">\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">&nbsp;</td>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Site A</th>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Site B</th>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; height: 22.3906px; text-align: left;\" scope=\"row\">Tulip</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"15\"><mn>15</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"50\"><mn>50</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; height: 22.3906px; text-align: left;\" scope=\"row\">Daffodil</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"31\"><mn>31</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"52\"><mn>52</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"row\">Total</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"66\"><mn>66</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"36\"><mn>36</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"102\"><mn>102</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">The table shows the distribution of two types of flowers at two different sites. If a flower represented in the table is selected at random, what is the probability of selecting a flower from site A, given that the flower is a tulip? (Express your answer as a decimal or fraction, not as a percent.)</p>",
+    "keys": [
+      "0.7",
+      "7/10"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 35 Over 50 EndFraction\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>. Based on the table, there are a total of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"50\"><mn>50</mn></math> tulips, and&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"35\"><mn>35</mn></math> of these tulips are from site A. The probability of selecting at random a flower from site A, given that the flower is a tulip, is equal to the number of tulips from site A divided by the total number of tulips, which can be written as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 35 Over 50 EndFraction\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"seven tenths\"><mfrac><mn>7</mn><mn>10</mn></mfrac></math>. Note that 35/50, 7/10, and .7&nbsp;are examples of ways to enter a correct answer.</p>",
+    "externalid": "3bdb04eb-289a-4c97-b759-9893b1508252",
+    "correct_answer": [
+      "0.7",
+      "7/10"
+    ]
+  },
+  "raw_payload": {
+    "type": "spr",
+    "stem": "<figure class=\"table\"><table border=\"1\">\n<thead>\n<tr style=\"text-align: center; height: 22.3906px;\">\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\">&nbsp;</td>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Site A</th>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Site B</th>\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"col\">Total</th>\n</tr>\n</thead>\n<tbody>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; height: 22.3906px; text-align: left;\" scope=\"row\">Tulip</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"35\"><mn>35</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"15\"><mn>15</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"50\"><mn>50</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; height: 22.3906px; text-align: left;\" scope=\"row\">Daffodil</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"31\"><mn>31</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"21\"><mn>21</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"52\"><mn>52</mn>\n</math></td>\n</tr>\n<tr style=\"height: 22.3906px;\">\n<th style=\"width: 22.7442%; text-align: center; height: 22.3906px;\" scope=\"row\">Total</th>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"66\"><mn>66</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"36\"><mn>36</mn>\n</math></td>\n<td style=\"width: 22.7442%; text-align: center; height: 22.3906px;\"><math alttext=\"102\"><mn>102</mn>\n</math></td>\n</tr>\n</tbody>\n</table></figure>\n<p style=\"text-align: left;\">The table shows the distribution of two types of flowers at two different sites. If a flower represented in the table is selected at random, what is the probability of selecting a flower from site A, given that the flower is a tulip? (Express your answer as a decimal or fraction, not as a percent.)</p>",
+    "keys": [
+      "0.7",
+      "7/10"
+    ],
+    "rationale": "<p style=\"text-align: left;\">The correct answer is <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 35 Over 50 EndFraction\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>. Based on the table, there are a total of&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"50\"><mn>50</mn></math> tulips, and&nbsp;<math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"35\"><mn>35</mn></math> of these tulips are from site A. The probability of selecting at random a flower from site A, given that the flower is a tulip, is equal to the number of tulips from site A divided by the total number of tulips, which can be written as <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"StartFraction 35 Over 50 EndFraction\"><mfrac><mn>35</mn><mn>50</mn></mfrac></math>, or <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"seven tenths\"><mfrac><mn>7</mn><mn>10</mn></mfrac></math>. Note that 35/50, 7/10, and .7&nbsp;are examples of ways to enter a correct answer.</p>",
+    "externalid": "3bdb04eb-289a-4c97-b759-9893b1508252",
+    "correct_answer": [
+      "0.7",
+      "7/10"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:39.179409+00:00",
+    "modified_time": "2026-09-13T17:09:39.179409+00:00"
+  }
+}

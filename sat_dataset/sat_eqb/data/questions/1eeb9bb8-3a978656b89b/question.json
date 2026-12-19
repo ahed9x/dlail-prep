@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "1eeb9bb8",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "56987659-6b6f-47b8-ac33-02acf05b4e98",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=1eeb9bb8&external_id=56987659-6b6f-47b8-ac33-02acf05b4e98&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The subscription model in which consumers who do not deliberately cancel their subscriptions automatically pay recurring fees for access to products and services benefits retailers when consumer <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is high. Many of the 8.5 percent of subscribers who canceled their food and beverage subscriptions in January 2022 had stopped valuing their subscriptions long before then, but sellers profited from those customers’ passivity in the interim.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>inertia</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>decisiveness</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>evasion</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>turnover</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it most logically completes the text’s discussion of when the subscription model benefits retailers. In this context, “inertia” means a tendency to remain inactive or unchanged. The text describes a subscription model in which consumers continue to pay recurring fees unless they actively cancel and indicates that retailers profit when consumers fail to cancel even after they have stopped valuing the subscription. The text reinforces this by stating that sellers profited from canceling customers’ “passivity in the interim”—that is, the period during which those customers had ceased valuing their subscriptions but had not yet acted to cancel. This context supports the idea that the model benefits retailers when consumer inertia is high—that is, when consumers tend to remain inactive rather than take action to cancel.</p><p>Choice B is incorrect because saying that the subscription model benefits retailers when consumer “decisiveness,” or quick and firm action, is high would contradict the text. The text indicates that retailers profit from consumer “passivity”—the failure to act—and decisive consumers would presumably cancel subscriptions promptly once they stopped valuing them, eliminating the retailers’ benefit. Choice C is incorrect because saying that the subscription model benefits retailers when consumer “evasion,” or active avoidance, is high wouldn’t make sense in this context. Evasion implies deliberate action to avoid something, but the text describes consumers as passive—they fail to cancel not because they actively avoid doing so but because they don’t take action at all. Choice D is incorrect because saying that the subscription model benefits retailers when consumer “turnover,” or the rate at which customers are replaced by new ones, is high would contradict the text. The text indicates that retailers profit when consumers continue paying without canceling, which means retailers benefit from retaining consumers, not from a high rate of consumer replacement.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#CAS",
+    "questionId": "1eeb9bb8",
+    "skill_cd": "WIC",
+    "child_name": "T5042-P10CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "56987659-6b6f-47b8-ac33-02acf05b4e98",
+    "primary_class_cd": "CAS",
+    "uId": "56019479-f111-4e55-9fa8-e90f98c9628c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The subscription model in which consumers who do not deliberately cancel their subscriptions automatically pay recurring fees for access to products and services benefits retailers when consumer <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is high. Many of the 8.5 percent of subscribers who canceled their food and beverage subscriptions in January 2022 had stopped valuing their subscriptions long before then, but sellers profited from those customers&rsquo; passivity in the interim.</p>",
+    "keys": [
+      "248e7aed-2bb2-4bc7-934e-da62b59ebd2a"
+    ],
+    "answerOptions": [
+      {
+        "id": "248e7aed-2bb2-4bc7-934e-da62b59ebd2a",
+        "content": "<p>inertia</p>"
+      },
+      {
+        "id": "d1720282-f745-4ab0-a95b-bb675730b3ea",
+        "content": "<p>decisiveness</p>"
+      },
+      {
+        "id": "7d006d1c-ae50-48f3-845d-788c9223dfe4",
+        "content": "<p>evasion</p>"
+      },
+      {
+        "id": "4b71915d-0237-4374-86bc-f5e310be65b1",
+        "content": "<p>turnover</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of when the subscription model benefits retailers. In this context, &ldquo;inertia&rdquo; means a tendency to remain inactive or unchanged. The text describes a subscription model in which consumers continue to pay recurring fees unless they actively cancel and indicates that retailers profit when consumers fail to cancel even after they have stopped valuing the subscription. The text reinforces this by stating that sellers profited from canceling customers&rsquo; &ldquo;passivity in the interim&rdquo;&mdash;that is, the period during which those customers had ceased valuing their subscriptions but had not yet acted to cancel. This context supports the idea that the model benefits retailers when consumer inertia is high&mdash;that is, when consumers tend to remain inactive rather than take action to cancel.</p><p>Choice B is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;decisiveness,&rdquo; or quick and firm action, is high would contradict the text. The text indicates that retailers profit from consumer &ldquo;passivity&rdquo;&mdash;the failure to act&mdash;and decisive consumers would presumably cancel subscriptions promptly once they stopped valuing them, eliminating the retailers&rsquo; benefit. Choice C is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;evasion,&rdquo; or active avoidance, is high wouldn&rsquo;t make sense in this context. Evasion implies deliberate action to avoid something, but the text describes consumers as passive&mdash;they fail to cancel not because they actively avoid doing so but because they don&rsquo;t take action at all. Choice D is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;turnover,&rdquo; or the rate at which customers are replaced by new ones, is high would contradict the text. The text indicates that retailers profit when consumers continue paying without canceling, which means retailers benefit from retaining consumers, not from a high rate of consumer replacement.</p>",
+    "externalid": "56987659-6b6f-47b8-ac33-02acf05b4e98",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>The subscription model in which consumers who do not deliberately cancel their subscriptions automatically pay recurring fees for access to products and services benefits retailers when consumer <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> is high. Many of the 8.5 percent of subscribers who canceled their food and beverage subscriptions in January 2022 had stopped valuing their subscriptions long before then, but sellers profited from those customers&rsquo; passivity in the interim.</p>",
+    "keys": [
+      "248e7aed-2bb2-4bc7-934e-da62b59ebd2a"
+    ],
+    "answerOptions": [
+      {
+        "id": "248e7aed-2bb2-4bc7-934e-da62b59ebd2a",
+        "content": "<p>inertia</p>"
+      },
+      {
+        "id": "d1720282-f745-4ab0-a95b-bb675730b3ea",
+        "content": "<p>decisiveness</p>"
+      },
+      {
+        "id": "7d006d1c-ae50-48f3-845d-788c9223dfe4",
+        "content": "<p>evasion</p>"
+      },
+      {
+        "id": "4b71915d-0237-4374-86bc-f5e310be65b1",
+        "content": "<p>turnover</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of when the subscription model benefits retailers. In this context, &ldquo;inertia&rdquo; means a tendency to remain inactive or unchanged. The text describes a subscription model in which consumers continue to pay recurring fees unless they actively cancel and indicates that retailers profit when consumers fail to cancel even after they have stopped valuing the subscription. The text reinforces this by stating that sellers profited from canceling customers&rsquo; &ldquo;passivity in the interim&rdquo;&mdash;that is, the period during which those customers had ceased valuing their subscriptions but had not yet acted to cancel. This context supports the idea that the model benefits retailers when consumer inertia is high&mdash;that is, when consumers tend to remain inactive rather than take action to cancel.</p><p>Choice B is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;decisiveness,&rdquo; or quick and firm action, is high would contradict the text. The text indicates that retailers profit from consumer &ldquo;passivity&rdquo;&mdash;the failure to act&mdash;and decisive consumers would presumably cancel subscriptions promptly once they stopped valuing them, eliminating the retailers&rsquo; benefit. Choice C is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;evasion,&rdquo; or active avoidance, is high wouldn&rsquo;t make sense in this context. Evasion implies deliberate action to avoid something, but the text describes consumers as passive&mdash;they fail to cancel not because they actively avoid doing so but because they don&rsquo;t take action at all. Choice D is incorrect because saying that the subscription model benefits retailers when consumer &ldquo;turnover,&rdquo; or the rate at which customers are replaced by new ones, is high would contradict the text. The text indicates that retailers profit when consumers continue paying without canceling, which means retailers benefit from retaining consumers, not from a high rate of consumer replacement.</p>",
+    "externalid": "56987659-6b6f-47b8-ac33-02acf05b4e98",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.038408+00:00",
+    "modified_time": "2026-09-13T17:10:06.038408+00:00"
+  }
+}

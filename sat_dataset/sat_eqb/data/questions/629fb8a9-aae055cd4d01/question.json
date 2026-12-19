@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "629fb8a9",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "68ed81e3-74c6-4b34-9287-70290ef8046f",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=629fb8a9&external_id=68ed81e3-74c6-4b34-9287-70290ef8046f&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Percentages of New Year’s Resolution Makers Who Make Certain Kinds of Resolutions</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Type of resolution</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 18-29</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 30-49</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 50-64</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 65+</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Health and exercise</th><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">80</td><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">76</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Finances</th><td style=\"text-align: center;\">68</td><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">56</td><td style=\"text-align: center;\">47</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Personal relationships</th><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">58</td><td style=\"text-align: center;\">52</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Hobbies</th><td style=\"text-align: center;\">65</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">51</td><td style=\"text-align: center;\">45</td></tr></tbody></table></figure></p>\n<p>A Pew Research Center survey conducted in January 2024 found that three out of ten US adults make at least one New Year’s resolution (a promise for the year ahead), while half of those who make a resolution make more than one. The survey asked participants what kinds of resolutions they made and separated them into several categories. The table presents percentages of people who make particular kinds of New Year’s resolutions among those who choose to make them, indexed by age bracket.</p>",
+    "stem_html": "<p>Which choice best presents a conclusion about the habits of New Year’s resolution makers that is best supported by information in the text and the table?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Resolution makers between the ages of 18 and 29 are more likely to make resolutions about health and exercise than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The majority of US adults who make resolutions related to health and exercise also make resolutions in multiple additional categories.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Among all US adults, people become less likely to make New Year’s resolutions as they age, regardless of the type of resolution.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it presents a conclusion about the habits of New Year’s resolution makers that is best supported by information in the text and the table. The table presents percentages of resolution makers who make particular kinds of resolutions, indexed by age bracket. According to the table, 58 percent of resolution makers ages 50 to 64 made resolutions related to personal relationships, compared to 53 percent of resolution makers ages 30 to 49—indicating that the older group is more likely to make such resolutions. The table also shows that 56 percent of resolution makers ages 50 to 64 made resolutions related to finances, compared to 63 percent of resolution makers ages 30 to 49—indicating that the older group is less likely to make financial resolutions. Thus, the data support the conclusion that resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p><p>Choice B is incorrect because according to the table, 79 percent of resolution makers ages 18 to 29 made resolutions about health and exercise, while 80 percent of resolution makers ages 30 to 49 made such resolutions. Therefore, resolution makers ages 18 to 29 are slightly less likely, not more likely, to make resolutions about health and exercise than resolution makers ages 30 to 49 are. Choice C is incorrect because neither the text nor the table provides information about whether resolution makers who make resolutions related to health and exercise also make resolutions in multiple additional categories. The text indicates that half of those who make a resolution make more than one, but it doesn’t specify how many or in which categories, and the table presents only the percentages of resolution makers in each age bracket who made particular kinds of resolutions. Choice D is incorrect because the table presents data only about people who chose to make resolutions, not about all US adults; the table therefore can’t support a conclusion about whether US adults overall become less likely to make resolutions as they age. Furthermore, although percentages of resolution makers generally decline as age bracket increases in some resolution categories, the table shows that the percentage of resolution makers who made health and exercise resolutions remains relatively stable across age brackets; thus, even among resolution makers, there isn’t a consistent age-related decline across all types of resolutions.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#INI",
+    "questionId": "629fb8a9",
+    "skill_cd": "COE",
+    "child_name": "OSP-611-QUA-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "68ed81e3-74c6-4b34-9287-70290ef8046f",
+    "primary_class_cd": "INI",
+    "uId": "a6d5c50f-3ee7-4842-a183-6f9df533ae14",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best presents a conclusion about the habits of New Year&rsquo;s resolution makers that is best supported by information in the text and the table?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Percentages of New Year&rsquo;s Resolution Makers Who Make Certain Kinds of Resolutions</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Type of resolution</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 18-29</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 30-49</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 50-64</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 65+</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Health and exercise</th><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">80</td><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">76</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Finances</th><td style=\"text-align: center;\">68</td><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">56</td><td style=\"text-align: center;\">47</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Personal relationships</th><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">58</td><td style=\"text-align: center;\">52</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Hobbies</th><td style=\"text-align: center;\">65</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">51</td><td style=\"text-align: center;\">45</td></tr></tbody></table></figure></p>\n<p>A Pew Research Center survey conducted in January 2024 found that three out of ten US adults make at least one New Year&rsquo;s resolution (a promise for the year ahead), while half of those who make a resolution make more than one. The survey asked participants what kinds of resolutions they made and separated them into several categories. The table presents percentages of people who make particular kinds of New Year&rsquo;s resolutions among those who choose to make them, indexed by age bracket.</p>",
+    "keys": [
+      "c439de41-b9ec-4dce-8b23-10b7d443f16b"
+    ],
+    "answerOptions": [
+      {
+        "id": "c439de41-b9ec-4dce-8b23-10b7d443f16b",
+        "content": "<p>Resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "id": "c121ffa0-de87-4fca-a56d-8cf4d7714659",
+        "content": "<p>Resolution makers between the ages of 18 and 29 are more likely to make resolutions about health and exercise than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "id": "35fcb3a1-70cb-42b3-9e07-47168d2e1106",
+        "content": "<p>The majority of US adults who make resolutions related to health and exercise also make resolutions in multiple additional categories.</p>"
+      },
+      {
+        "id": "ef17ff07-4254-45d4-b12f-b14d595abd6a",
+        "content": "<p>Among all US adults, people become less likely to make New Year&rsquo;s resolutions as they age, regardless of the type of resolution.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a conclusion about the habits of New Year&rsquo;s resolution makers that is best supported by information in the text and the table. The table presents percentages of resolution makers who make particular kinds of resolutions, indexed by age bracket. According to the table, 58 percent of resolution makers ages 50 to 64 made resolutions related to personal relationships, compared to 53 percent of resolution makers ages 30 to 49&mdash;indicating that the older group is more likely to make such resolutions. The table also shows that 56 percent of resolution makers ages 50 to 64 made resolutions related to finances, compared to 63 percent of resolution makers ages 30 to 49&mdash;indicating that the older group is less likely to make financial resolutions. Thus, the data support the conclusion that resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p><p>Choice B is incorrect because according to the table, 79 percent of resolution makers ages 18 to 29 made resolutions about health and exercise, while 80 percent of resolution makers ages 30 to 49 made such resolutions. Therefore, resolution makers ages 18 to 29 are slightly less likely, not more likely, to make resolutions about health and exercise than resolution makers ages 30 to 49 are. Choice C is incorrect because neither the text nor the table provides information about whether resolution makers who make resolutions related to health and exercise also make resolutions in multiple additional categories. The text indicates that half of those who make a resolution make more than one, but it doesn&rsquo;t specify how many or in which categories, and the table presents only the percentages of resolution makers in each age bracket who made particular kinds of resolutions. Choice D is incorrect because the table presents data only about people who chose to make resolutions, not about all US adults; the table therefore can&rsquo;t support a conclusion about whether US adults overall become less likely to make resolutions as they age. Furthermore, although percentages of resolution makers generally decline as age bracket increases in some resolution categories, the table shows that the percentage of resolution makers who made health and exercise resolutions remains relatively stable across age brackets; thus, even among resolution makers, there isn&rsquo;t a consistent age-related decline across all types of resolutions.</p>",
+    "externalid": "68ed81e3-74c6-4b34-9287-70290ef8046f",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best presents a conclusion about the habits of New Year&rsquo;s resolution makers that is best supported by information in the text and the table?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Percentages of New Year&rsquo;s Resolution Makers Who Make Certain Kinds of Resolutions</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Type of resolution</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 18-29</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 30-49</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 50-64</th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age 65+</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: left;\">Health and exercise</th><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">80</td><td style=\"text-align: center;\">79</td><td style=\"text-align: center;\">76</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Finances</th><td style=\"text-align: center;\">68</td><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">56</td><td style=\"text-align: center;\">47</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Personal relationships</th><td style=\"text-align: center;\">63</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">58</td><td style=\"text-align: center;\">52</td></tr><tr><th scope=\"row\" style=\"text-align: left;\">Hobbies</th><td style=\"text-align: center;\">65</td><td style=\"text-align: center;\">53</td><td style=\"text-align: center;\">51</td><td style=\"text-align: center;\">45</td></tr></tbody></table></figure></p>\n<p>A Pew Research Center survey conducted in January 2024 found that three out of ten US adults make at least one New Year&rsquo;s resolution (a promise for the year ahead), while half of those who make a resolution make more than one. The survey asked participants what kinds of resolutions they made and separated them into several categories. The table presents percentages of people who make particular kinds of New Year&rsquo;s resolutions among those who choose to make them, indexed by age bracket.</p>",
+    "keys": [
+      "c439de41-b9ec-4dce-8b23-10b7d443f16b"
+    ],
+    "answerOptions": [
+      {
+        "id": "c439de41-b9ec-4dce-8b23-10b7d443f16b",
+        "content": "<p>Resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "id": "c121ffa0-de87-4fca-a56d-8cf4d7714659",
+        "content": "<p>Resolution makers between the ages of 18 and 29 are more likely to make resolutions about health and exercise than resolution makers between the ages of 30 and 49 are.</p>"
+      },
+      {
+        "id": "35fcb3a1-70cb-42b3-9e07-47168d2e1106",
+        "content": "<p>The majority of US adults who make resolutions related to health and exercise also make resolutions in multiple additional categories.</p>"
+      },
+      {
+        "id": "ef17ff07-4254-45d4-b12f-b14d595abd6a",
+        "content": "<p>Among all US adults, people become less likely to make New Year&rsquo;s resolutions as they age, regardless of the type of resolution.</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it presents a conclusion about the habits of New Year&rsquo;s resolution makers that is best supported by information in the text and the table. The table presents percentages of resolution makers who make particular kinds of resolutions, indexed by age bracket. According to the table, 58 percent of resolution makers ages 50 to 64 made resolutions related to personal relationships, compared to 53 percent of resolution makers ages 30 to 49&mdash;indicating that the older group is more likely to make such resolutions. The table also shows that 56 percent of resolution makers ages 50 to 64 made resolutions related to finances, compared to 63 percent of resolution makers ages 30 to 49&mdash;indicating that the older group is less likely to make financial resolutions. Thus, the data support the conclusion that resolution makers between the ages of 50 and 64 are more likely to make resolutions related to personal relationships and less likely to make resolutions related to finances than resolution makers between the ages of 30 and 49 are.</p><p>Choice B is incorrect because according to the table, 79 percent of resolution makers ages 18 to 29 made resolutions about health and exercise, while 80 percent of resolution makers ages 30 to 49 made such resolutions. Therefore, resolution makers ages 18 to 29 are slightly less likely, not more likely, to make resolutions about health and exercise than resolution makers ages 30 to 49 are. Choice C is incorrect because neither the text nor the table provides information about whether resolution makers who make resolutions related to health and exercise also make resolutions in multiple additional categories. The text indicates that half of those who make a resolution make more than one, but it doesn&rsquo;t specify how many or in which categories, and the table presents only the percentages of resolution makers in each age bracket who made particular kinds of resolutions. Choice D is incorrect because the table presents data only about people who chose to make resolutions, not about all US adults; the table therefore can&rsquo;t support a conclusion about whether US adults overall become less likely to make resolutions as they age. Furthermore, although percentages of resolution makers generally decline as age bracket increases in some resolution categories, the table shows that the percentage of resolution makers who made health and exercise resolutions remains relatively stable across age brackets; thus, even among resolution makers, there isn&rsquo;t a consistent age-related decline across all types of resolutions.</p>",
+    "externalid": "68ed81e3-74c6-4b34-9287-70290ef8046f",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.374477+00:00",
+    "modified_time": "2026-09-13T17:10:05.374477+00:00"
+  }
+}

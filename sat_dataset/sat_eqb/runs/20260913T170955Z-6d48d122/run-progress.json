@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "progress_version": "1.0.0",
+  "run_id": "20260913T170955Z-6d48d122",
+  "profile_id": "7ae955d5656c7c22",
+  "stage": "completed",
+  "updated_at_utc": "2026-09-13T17:10:08.215566+00:00",
+  "selection": {
+    "available_count": 287,
+    "requested_count": 287,
+    "candidate_count": 277,
+    "skipped_success_count": 10,
+    "skipped_new_disabled_count": 0,
+    "skipped_failed_disabled_count": 0
+  },
+  "processing": {
+    "attempted_count": 277,
+    "processed_count": 277,
+    "success_count": 277,
+    "failed_count": 0,
+    "failed_by_error_type": {}
+  },
+  "question_breakdown": {
+    "attempted": {
+      "by_domain": {
+        "Information and Ideas": 103,
+        "Craft and Structure": 63,
+        "Expression of Ideas": 37,
+        "Standard English Conventions": 74
+      },
+      "by_difficulty": {
+        "Hard": 277
+      },
+      "by_source": {
+        "digital": 277
+      }
+    },
+    "success": {
+      "by_domain": {
+        "Information and Ideas": 103,
+        "Craft and Structure": 63,
+        "Expression of Ideas": 37,
+        "Standard English Conventions": 74
+      },
+      "by_difficulty": {
+        "Hard": 277
+      },
+      "by_source": {
+        "digital": 277
+      },
+      "by_question_type": {
+        "mcq": 277
+      }
+    },
+    "failed": {
+      "by_domain": {},
+      "by_difficulty": {},
+      "by_source": {}
+    }
+  },
+  "assets": {
+    "files_count": 10,
+    "total_bytes": 123741,
+    "by_source_type": {
+      "remote": 0,
+      "data_uri": 0,
+      "inline_svg": 10
+    }
+  },
+  "bytes": {
+    "record_json_total": 3342421,
+    "content_html_total": 757627,
+    "raw_table_row_total": 109806,
+    "raw_detail_payload_total": 1059561,
+    "written_question_json_total": 3599451,
+    "written_question_html_total": 1562329,
+    "written_question_markdown_total": 1000514
+  },
+  "dataset": {
+    "new_count": 277,
+    "modified_count": 0,
+    "unchanged_count": 0,
+    "total_records_after_run": 627
+  },
+  "todo": {
+    "total_items": 83,
+    "unique_signatures_in_run": 1
+  },
+  "current": {
+    "question_key": null,
+    "question_id": null,
+    "position": null,
+    "total_candidates": null
+  }
+}

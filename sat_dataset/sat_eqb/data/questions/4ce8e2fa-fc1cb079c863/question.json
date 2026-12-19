@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "4ce8e2fa",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "2a39bbd1-0e43-4930-a2e2-5da93876913f",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=4ce8e2fa&external_id=2a39bbd1-0e43-4930-a2e2-5da93876913f&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Players of online games are largely aware that the games collect their data, and they’re often willing to trade some privacy for a fun experience. But the games are often quite <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> about what data they collect and why. Because of this, data-privacy advocates are seeking to expand online players’ knowledge of data collection practices and improve their ability to navigate privacy-setting features in games.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>opaque</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>abrasive</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>ambivalent</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>outspoken</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer because it most logically completes the text’s discussion of how online games disclose information about their data collection practices. In this context, “opaque” means that games deliberately avoid sharing clear information about data collection. The text indicates that data-privacy advocates are working to “expand online players’ knowledge of data collection practices” and improve players’ ability to navigate privacy settings. The fact that advocates are working to expand players’ knowledge about data collection and privacy settings implies that players currently lack clear information about these aspects of the games. This context therefore supports the idea that online games are often quite unclear, or opaque, about what data they collect and why.</p><p>Choice B is incorrect because describing online games as being “abrasive,” or harsh and irritating, about their data collection practices wouldn’t make sense in context. The text focuses on the clarity of the information about data collection that games share with players, not on the tone or manner in which this information is communicated. Choice C is incorrect because describing the games as “ambivalent,” or having mixed feelings, about their data collection practices wouldn’t make sense in context. The text isn’t discussing the game companies’ attitudes toward their own practices; it’s discussing the extent to which information about those practices is communicated to players. Choice D is incorrect because describing online games as “outspoken,” or frank and forthright, about their data collection practices would contradict the text. If the games were forthright about data collection, data-privacy advocates wouldn’t need to work to expand players’ awareness of this aspect of gaming. Instead, the text emphasizes the challenge of obtaining clear information about data collection in online games.</p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "4ce8e2fa",
+    "skill_cd": "WIC",
+    "child_name": "OSP-185-WIC-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "2a39bbd1-0e43-4930-a2e2-5da93876913f",
+    "primary_class_cd": "CAS",
+    "uId": "eab6ba2a-d0af-416e-81f0-c1120d8eab47",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Players of online games are largely aware that the games collect their data, and they&rsquo;re often willing to trade some privacy for a fun experience. But the games are often quite <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> about what data they collect and why. Because of this, data-privacy advocates are seeking to expand online players&rsquo; knowledge of data collection practices and improve their ability to navigate privacy-setting features in games.</p>",
+    "keys": [
+      "f87e3ad4-9730-4d98-b8ab-cc5e9058c2da"
+    ],
+    "answerOptions": [
+      {
+        "id": "f87e3ad4-9730-4d98-b8ab-cc5e9058c2da",
+        "content": "<p>opaque</p>"
+      },
+      {
+        "id": "b60c9c95-35ee-4bac-839c-0ca7f91959ec",
+        "content": "<p>abrasive</p>"
+      },
+      {
+        "id": "0e89cc5b-f8a1-42de-b700-070488c4d76c",
+        "content": "<p>ambivalent</p>"
+      },
+      {
+        "id": "78e88421-e2d9-49aa-b03a-df84142210cd",
+        "content": "<p>outspoken</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of how online games disclose information about their data collection practices. In this context, &ldquo;opaque&rdquo; means that games deliberately avoid sharing clear information about data collection. The text indicates that data-privacy advocates are working to &ldquo;expand online players&rsquo; knowledge of data collection practices&rdquo; and improve players&rsquo; ability to navigate privacy settings. The fact that advocates are working to expand players&rsquo; knowledge about data collection and privacy settings implies that players currently lack clear information about these aspects of the games. This context therefore supports the idea that online games are often quite unclear, or opaque, about what data they collect and why.</p><p>Choice B is incorrect because describing online games as being &ldquo;abrasive,&rdquo; or harsh and irritating, about their data collection practices wouldn&rsquo;t make sense in context. The text focuses on the clarity of the information about data collection that games share with players, not on the tone or manner in which this information is communicated. Choice C is incorrect because describing the games as &ldquo;ambivalent,&rdquo; or having mixed feelings, about their data collection practices wouldn&rsquo;t make sense in context. The text isn&rsquo;t discussing the game companies&rsquo; attitudes toward their own practices; it&rsquo;s discussing the extent to which information about those practices is communicated to players. Choice D is incorrect because describing online games as &ldquo;outspoken,&rdquo; or frank and forthright, about their data collection practices would contradict the text. If the games were forthright about data collection, data-privacy advocates wouldn&rsquo;t need to work to expand players&rsquo; awareness of this aspect of gaming. Instead, the text emphasizes the challenge of obtaining clear information about data collection in online games.</p>",
+    "externalid": "2a39bbd1-0e43-4930-a2e2-5da93876913f",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Players of online games are largely aware that the games collect their data, and they&rsquo;re often willing to trade some privacy for a fun experience. But the games are often quite <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> about what data they collect and why. Because of this, data-privacy advocates are seeking to expand online players&rsquo; knowledge of data collection practices and improve their ability to navigate privacy-setting features in games.</p>",
+    "keys": [
+      "f87e3ad4-9730-4d98-b8ab-cc5e9058c2da"
+    ],
+    "answerOptions": [
+      {
+        "id": "f87e3ad4-9730-4d98-b8ab-cc5e9058c2da",
+        "content": "<p>opaque</p>"
+      },
+      {
+        "id": "b60c9c95-35ee-4bac-839c-0ca7f91959ec",
+        "content": "<p>abrasive</p>"
+      },
+      {
+        "id": "0e89cc5b-f8a1-42de-b700-070488c4d76c",
+        "content": "<p>ambivalent</p>"
+      },
+      {
+        "id": "78e88421-e2d9-49aa-b03a-df84142210cd",
+        "content": "<p>outspoken</p>"
+      }
+    ],
+    "rationale": "<p>Choice A is the best answer because it most logically completes the text&rsquo;s discussion of how online games disclose information about their data collection practices. In this context, &ldquo;opaque&rdquo; means that games deliberately avoid sharing clear information about data collection. The text indicates that data-privacy advocates are working to &ldquo;expand online players&rsquo; knowledge of data collection practices&rdquo; and improve players&rsquo; ability to navigate privacy settings. The fact that advocates are working to expand players&rsquo; knowledge about data collection and privacy settings implies that players currently lack clear information about these aspects of the games. This context therefore supports the idea that online games are often quite unclear, or opaque, about what data they collect and why.</p><p>Choice B is incorrect because describing online games as being &ldquo;abrasive,&rdquo; or harsh and irritating, about their data collection practices wouldn&rsquo;t make sense in context. The text focuses on the clarity of the information about data collection that games share with players, not on the tone or manner in which this information is communicated. Choice C is incorrect because describing the games as &ldquo;ambivalent,&rdquo; or having mixed feelings, about their data collection practices wouldn&rsquo;t make sense in context. The text isn&rsquo;t discussing the game companies&rsquo; attitudes toward their own practices; it&rsquo;s discussing the extent to which information about those practices is communicated to players. Choice D is incorrect because describing online games as &ldquo;outspoken,&rdquo; or frank and forthright, about their data collection practices would contradict the text. If the games were forthright about data collection, data-privacy advocates wouldn&rsquo;t need to work to expand players&rsquo; awareness of this aspect of gaming. Instead, the text emphasizes the challenge of obtaining clear information about data collection in online games.</p>",
+    "externalid": "2a39bbd1-0e43-4930-a2e2-5da93876913f",
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.415780+00:00",
+    "modified_time": "2026-09-13T17:10:06.415780+00:00"
+  }
+}

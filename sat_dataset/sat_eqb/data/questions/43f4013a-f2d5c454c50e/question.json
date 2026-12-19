@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "43f4013a",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "b500714d-33c9-4d4b-81c0-9204cb352618",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=43f4013a&external_id=b500714d-33c9-4d4b-81c0-9204cb352618&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Global Strontium Seawater Curve </p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\"><sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span></th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age (<span data-ssml-say-as=\"characters\">Ma</span>)</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">0.708980</th><td style=\"text-align: center;\">6.20</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709000</th><td style=\"text-align: center;\">5.86</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709020</th><td style=\"text-align: center;\">5.40</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709040</th><td style=\"text-align: center;\">4.75</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709060</th><td style=\"text-align: center;\">3.00</td></tr></tbody></table></figure></p>\n<p>The late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago (<span data-ssml-say-as=\"characters\">Ma</span>) to 6 <span data-ssml-say-as=\"characters\">Ma</span>, and Hh4, 6 <span data-ssml-say-as=\"characters\">Ma</span> to 4.75 <span data-ssml-say-as=\"characters\">Ma</span>. While mammalian fossils have indicated that Florida’s Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites’ ages has proved challenging. Stephanie <span data-ssml-sub-alias=\"R\">R.</span> Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (<sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span>) in fossil shark teeth from MFS and PFBV—0.709000 and 0.709028, respectively—to <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the global strontium seawater curve, a record that shows how <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>mammalian fossil evidence offers less dating precision than do <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in fossil shark teeth and that PFBV likely was deposited closer to the Hh3-Hh4 boundary than was MFS.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV only partially support the site age estimates previously established through mammalian fossil evidence.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV resolve previous uncertainty about the sites’ relative ages by indicating that both sites were deposited contemporaneously during the late Hh.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV corroborate that both MFS and PFBV fall within Hh4 but suggest that PFBV was likely deposited more recently than MFS.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it most effectively uses data from the table to complete the statement about the researchers’ conclusion about fossil shark teeth. The text states that mammalian fossil evidence has placed both MFS and PFBV within Hh4 (6 Ma to 4.75 Ma) but “a more precise determination of the sites’ ages has proved challenging,” prompting Killingsworth and colleagues to attempt to date the sites by comparing average ⁸⁷Sr/⁸⁶Sr ratios for fossil shark teeth from MFS and PFBV to ratios in the global strontium seawater curve. Given that “⁸⁷Sr/⁸⁶Sr ratios in seawater correspond to numerical ages,” a fossil whose ⁸⁷Sr/⁸⁶Sr ratio corresponds to the ratio associated with a particular age in the global strontium seawater curve can be inferred to date to that age. According to the table, the ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 for fossil shark teeth from MFS corresponds to an age of 5.86 Ma, which falls within Hh4. By contrast, the table shows that the ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 for fossils from PFBV would fall between 0.709020 (5.40 Ma) and 0.709040 (4.75 Ma), indicating an age that falls within Hh4 but is more recent than MFS’s age of 5.86 Ma. The data therefore corroborate the conclusion that both sites fall within Hh4 while suggesting that PFBV was likely deposited more recently than MFS was.</p><p>Choice A is incorrect because the table indicates that MFS was deposited closer to the Hh3-Hh4 boundary than PFBV was, not the reverse. The table indicates that PFBV’s ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 corresponds to an age between 4.75 Ma and 5.40 Ma, while MFS’s ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 corresponds to an age of 5.86 Ma. Because the Hh3-Hh4 boundary occurs at 6 Ma, MFS was deposited closer to that boundary than PFBV was. In addition, the text doesn’t establish that mammalian fossil evidence offers less dating precision than ⁸⁷Sr/⁸⁶Sr ratios do; it states only that mammalian fossils have placed both MFS and PFBV in Hh4 and that more precise dating has proved challenging. Choice B is incorrect because it mischaracterizes the level of support for the site age estimates established through mammalian fossil evidence. The table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios from MFS (0.709000) and PFBV (0.709028) both correspond to ages that fall within Hh4 (6 Ma to 4.75 Ma)—5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. The ⁸⁷Sr/⁸⁶Sr ratios therefore fully support, rather than only partially support, the previous mammalian fossil evidence placing both sites within Hh4. Choice C is incorrect because the table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios in fossil shark teeth from MFS (0.709000) and PFBV (0.709028) correspond to different ages—5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. Because the ratios point to different ages, they don’t support the conclusion that the fossils at the two sites were deposited contemporaneously, or at the same time.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#INI",
+    "questionId": "43f4013a",
+    "skill_cd": "COE",
+    "child_name": "OSP-644-QUA-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "b500714d-33c9-4d4b-81c0-9204cb352618",
+    "primary_class_cd": "INI",
+    "uId": "ca92bac3-203a-48f5-abcd-bace0d553a1a",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Global Strontium Seawater Curve&nbsp;</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\"><sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span></th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age (<span data-ssml-say-as=\"characters\">Ma</span>)</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">0.708980</th><td style=\"text-align: center;\">6.20</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709000</th><td style=\"text-align: center;\">5.86</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709020</th><td style=\"text-align: center;\">5.40</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709040</th><td style=\"text-align: center;\">4.75</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709060</th><td style=\"text-align: center;\">3.00</td></tr></tbody></table></figure></p>\n<p>The late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago (<span data-ssml-say-as=\"characters\">Ma</span>) to 6 <span data-ssml-say-as=\"characters\">Ma</span>, and Hh4, 6 <span data-ssml-say-as=\"characters\">Ma</span> to 4.75 <span data-ssml-say-as=\"characters\">Ma</span>. While mammalian fossils have indicated that Florida&rsquo;s Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites&rsquo; ages has proved challenging. Stephanie <span data-ssml-sub-alias=\"R\">R.</span> Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (<sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span>) in fossil shark teeth from MFS and PFBV&mdash;0.709000 and 0.709028, respectively&mdash;to <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the global strontium seawater curve, a record that shows how <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "2ef1fb8a-a657-4ec5-9257-685b2682085d"
+    ],
+    "answerOptions": [
+      {
+        "id": "5f10d1b5-ecdf-4f8b-9fdb-2b84b8d770eb",
+        "content": "<p>mammalian fossil evidence offers less dating precision than do <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in fossil shark teeth and that PFBV likely was deposited closer to the Hh3-Hh4 boundary than was MFS.</p>"
+      },
+      {
+        "id": "dde6792b-8435-44f0-a39c-ed855e98a0f2",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV only partially support the site age estimates previously established through mammalian fossil evidence.</p>"
+      },
+      {
+        "id": "971dde03-ff37-44c7-8d30-26f83025f444",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV resolve previous uncertainty about the sites&rsquo; relative ages by indicating that both sites were deposited contemporaneously during the late Hh.</p>"
+      },
+      {
+        "id": "2ef1fb8a-a657-4ec5-9257-685b2682085d",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV corroborate that both MFS and PFBV fall within Hh4 but suggest that PFBV was likely deposited more recently than MFS.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most effectively uses data from the table to complete the statement about the researchers&rsquo; conclusion about fossil shark teeth. The text states that mammalian fossil evidence has placed both MFS and PFBV within Hh4 (6 Ma to 4.75 Ma) but &ldquo;a more precise determination of the sites&rsquo; ages has proved challenging,&rdquo; prompting Killingsworth and colleagues to attempt to date the sites by comparing average ⁸⁷Sr/⁸⁶Sr ratios for fossil shark teeth from MFS and PFBV to ratios in the global strontium seawater curve. Given that &ldquo;⁸⁷Sr/⁸⁶Sr ratios in seawater correspond to numerical ages,&rdquo; a fossil whose ⁸⁷Sr/⁸⁶Sr ratio corresponds to the ratio associated with a particular age in the global strontium seawater curve can be inferred to date to that age. According to the table, the ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 for fossil shark teeth from MFS corresponds to an age of 5.86 Ma, which falls within Hh4. By contrast, the table shows that the ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 for fossils from PFBV would fall between 0.709020 (5.40 Ma) and 0.709040 (4.75 Ma), indicating an age that falls within Hh4 but is more recent than MFS&rsquo;s age of 5.86 Ma. The data therefore corroborate the conclusion that both sites fall within Hh4 while suggesting that PFBV was likely deposited more recently than MFS was.</p><p>Choice A is incorrect because the table indicates that MFS was deposited closer to the Hh3-Hh4 boundary than PFBV was, not the reverse. The table indicates that PFBV&rsquo;s ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 corresponds to an age between 4.75 Ma and 5.40 Ma, while MFS&rsquo;s ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 corresponds to an age of 5.86 Ma. Because the Hh3-Hh4 boundary occurs at 6 Ma, MFS was deposited closer to that boundary than PFBV was. In addition, the text doesn&rsquo;t establish that mammalian fossil evidence offers less dating precision than ⁸⁷Sr/⁸⁶Sr ratios do; it states only that mammalian fossils have placed both MFS and PFBV in Hh4 and that more precise dating has proved challenging. Choice B is incorrect because it mischaracterizes the level of support for the site age estimates established through mammalian fossil evidence. The table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios from MFS (0.709000) and PFBV (0.709028) both correspond to ages that fall within Hh4 (6 Ma to 4.75 Ma)&mdash;5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. The ⁸⁷Sr/⁸⁶Sr ratios therefore fully support, rather than only partially support, the previous mammalian fossil evidence placing both sites within Hh4. Choice C is incorrect because the table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios in fossil shark teeth from MFS (0.709000) and PFBV (0.709028) correspond to different ages&mdash;5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. Because the ratios point to different ages, they don&rsquo;t support the conclusion that the fossils at the two sites were deposited contemporaneously, or at the same time.</p>",
+    "externalid": "b500714d-33c9-4d4b-81c0-9204cb352618",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice most effectively uses data from the table to complete the statement?</p>",
+    "stimulus": "<p><figure class=\"table\"><table class=\"gdr\"><caption style=\"caption-side: top;\"><p style=\"text-align: center;\">Global Strontium Seawater Curve&nbsp;</p></caption><thead><tr><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\"><sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span></th><th scope=\"col\" style=\"text-align: center;vertical-align: bottom;\">Age (<span data-ssml-say-as=\"characters\">Ma</span>)</th></tr></thead><tbody><tr><th scope=\"row\" style=\"text-align: center;\">0.708980</th><td style=\"text-align: center;\">6.20</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709000</th><td style=\"text-align: center;\">5.86</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709020</th><td style=\"text-align: center;\">5.40</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709040</th><td style=\"text-align: center;\">4.75</td></tr><tr><th scope=\"row\" style=\"text-align: center;\">0.709060</th><td style=\"text-align: center;\">3.00</td></tr></tbody></table></figure></p>\n<p>The late Hemphillian (Hh) North American Land Mammal Age includes the subdivisions Hh3, 6.8 million years ago (<span data-ssml-say-as=\"characters\">Ma</span>) to 6 <span data-ssml-say-as=\"characters\">Ma</span>, and Hh4, 6 <span data-ssml-say-as=\"characters\">Ma</span> to 4.75 <span data-ssml-say-as=\"characters\">Ma</span>. While mammalian fossils have indicated that Florida&rsquo;s Montbrook Fossil Site (MFS) and Palmetto Fauna of the Bone Valley Region (PFBV) date to Hh4, a more precise determination of the sites&rsquo; ages has proved challenging. Stephanie <span data-ssml-sub-alias=\"R\">R.</span> Killingsworth et al. compared average ratios of strontium-87 to strontium-86 (<sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span>) in fossil shark teeth from MFS and PFBV&mdash;0.709000 and 0.709028, respectively&mdash;to <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the global strontium seawater curve, a record that shows how <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in seawater correspond to numerical ages and that is used to date fossils and, by extension, fossil sites. The researchers concluded that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "keys": [
+      "2ef1fb8a-a657-4ec5-9257-685b2682085d"
+    ],
+    "answerOptions": [
+      {
+        "id": "5f10d1b5-ecdf-4f8b-9fdb-2b84b8d770eb",
+        "content": "<p>mammalian fossil evidence offers less dating precision than do <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in fossil shark teeth and that PFBV likely was deposited closer to the Hh3-Hh4 boundary than was MFS.</p>"
+      },
+      {
+        "id": "dde6792b-8435-44f0-a39c-ed855e98a0f2",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV only partially support the site age estimates previously established through mammalian fossil evidence.</p>"
+      },
+      {
+        "id": "971dde03-ff37-44c7-8d30-26f83025f444",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV resolve previous uncertainty about the sites&rsquo; relative ages by indicating that both sites were deposited contemporaneously during the late Hh.</p>"
+      },
+      {
+        "id": "2ef1fb8a-a657-4ec5-9257-685b2682085d",
+        "content": "<p>the average <sup>87</sup><span data-ssml-say-as=\"characters\">Sr</span>/<sup>86</sup><span data-ssml-say-as=\"characters\">Sr</span> ratios in the fossil shark teeth from MFS and PFBV corroborate that both MFS and PFBV fall within Hh4 but suggest that PFBV was likely deposited more recently than MFS.</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most effectively uses data from the table to complete the statement about the researchers&rsquo; conclusion about fossil shark teeth. The text states that mammalian fossil evidence has placed both MFS and PFBV within Hh4 (6 Ma to 4.75 Ma) but &ldquo;a more precise determination of the sites&rsquo; ages has proved challenging,&rdquo; prompting Killingsworth and colleagues to attempt to date the sites by comparing average ⁸⁷Sr/⁸⁶Sr ratios for fossil shark teeth from MFS and PFBV to ratios in the global strontium seawater curve. Given that &ldquo;⁸⁷Sr/⁸⁶Sr ratios in seawater correspond to numerical ages,&rdquo; a fossil whose ⁸⁷Sr/⁸⁶Sr ratio corresponds to the ratio associated with a particular age in the global strontium seawater curve can be inferred to date to that age. According to the table, the ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 for fossil shark teeth from MFS corresponds to an age of 5.86 Ma, which falls within Hh4. By contrast, the table shows that the ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 for fossils from PFBV would fall between 0.709020 (5.40 Ma) and 0.709040 (4.75 Ma), indicating an age that falls within Hh4 but is more recent than MFS&rsquo;s age of 5.86 Ma. The data therefore corroborate the conclusion that both sites fall within Hh4 while suggesting that PFBV was likely deposited more recently than MFS was.</p><p>Choice A is incorrect because the table indicates that MFS was deposited closer to the Hh3-Hh4 boundary than PFBV was, not the reverse. The table indicates that PFBV&rsquo;s ⁸⁷Sr/⁸⁶Sr ratio of 0.709028 corresponds to an age between 4.75 Ma and 5.40 Ma, while MFS&rsquo;s ⁸⁷Sr/⁸⁶Sr ratio of 0.709000 corresponds to an age of 5.86 Ma. Because the Hh3-Hh4 boundary occurs at 6 Ma, MFS was deposited closer to that boundary than PFBV was. In addition, the text doesn&rsquo;t establish that mammalian fossil evidence offers less dating precision than ⁸⁷Sr/⁸⁶Sr ratios do; it states only that mammalian fossils have placed both MFS and PFBV in Hh4 and that more precise dating has proved challenging. Choice B is incorrect because it mischaracterizes the level of support for the site age estimates established through mammalian fossil evidence. The table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios from MFS (0.709000) and PFBV (0.709028) both correspond to ages that fall within Hh4 (6 Ma to 4.75 Ma)&mdash;5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. The ⁸⁷Sr/⁸⁶Sr ratios therefore fully support, rather than only partially support, the previous mammalian fossil evidence placing both sites within Hh4. Choice C is incorrect because the table indicates that the average ⁸⁷Sr/⁸⁶Sr ratios in fossil shark teeth from MFS (0.709000) and PFBV (0.709028) correspond to different ages&mdash;5.86 Ma for MFS and an age between 5.40 Ma and 4.75 Ma for PFBV. Because the ratios point to different ages, they don&rsquo;t support the conclusion that the fossils at the two sites were deposited contemporaneously, or at the same time.</p>",
+    "externalid": "b500714d-33c9-4d4b-81c0-9204cb352618",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.513136+00:00",
+    "modified_time": "2026-09-13T17:10:05.513136+00:00"
+  }
+}

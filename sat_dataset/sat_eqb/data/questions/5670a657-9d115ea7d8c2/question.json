@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "5670a657",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "86d7d04f-3f8f-48a2-8086-f4465af48abb",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061189,
+    "update_date": 1755117061189,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=5670a657&external_id=86d7d04f-3f8f-48a2-8086-f4465af48abb&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>During the decades-long movement to codify the rights of Latinos in the US, certain events were pivotal: the founding of social justice group the League of United Latin American Citizens in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> <em>Katzenbach <span data-ssml-sub-alias=\"v\">v.</span> Morgan</em> court decision in <span data-ssml-say-as=\"date\">1966</span>, which affirmed the rights of Latino voters, is another such event.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">.</span> For one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p><span data-ssml-say-as=\"date\">1929</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">.</span> The</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer. The conventions being tested are punctuation use between sentences and the punctuation of a supplementary element. This choice correctly uses a period to mark the boundary between one sentence (\"During...one\") and another (\"The <em>Katzenbach</em>...event\") and uses a comma to separate the supplementary phrase \"for one\" from the preceding main clause. Further, placing the period after \"for one\" correctly indicates that the information in the preceding main clause (\"the founding...1929\") is the first example provided of a pivotal event in the Latino rights movement.</p><p>Choice A is incorrect because placing the period after \"1929\" illogically indicates that the information in the next main clause (describing the <em>Katzenbach v. Morgan</em> court decision) is the first example provided of a pivotal event in the Latino rights movement; rather, it’s a second example. Choice B is incorrect because it results in a comma splice. A comma can’t be used in this way to join two main clauses. Choice C is incorrect because it results in a comma splice. A comma can’t be used in this way to join two main clauses. Moreover, it fails to use appropriate punctuation to separate the supplementary element \"for one\" from the preceding main clause.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061189,
+    "pPcc": "SAT#SEC",
+    "questionId": "5670a657",
+    "skill_cd": "BOU",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1755117061189,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "86d7d04f-3f8f-48a2-8086-f4465af48abb",
+    "primary_class_cd": "SEC",
+    "uId": "7d67ccef-a5b1-4965-ad08-8763ab2a9ed9",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>During the decades-long movement to codify the rights of Latinos in the US, certain events were pivotal: the founding of social justice group the League of United Latin American Citizens in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> <em>Katzenbach <span data-ssml-sub-alias=\"v\">v.</span> Morgan</em> court decision in <span data-ssml-say-as=\"date\">1966</span>, which affirmed the rights of Latino voters, is another such event.</p>",
+    "keys": [
+      "47e4e962-4699-4dec-b6de-83961f2a963d"
+    ],
+    "answerOptions": [
+      {
+        "id": "cc32da26-85bd-476a-b105-f88fd0bf5edb",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">.</span> For one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "1e705568-c0a3-4cb7-94a0-d9b555c57c72",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "ffdd0cc6-df04-43d1-bffb-cefd7586a06f",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "47e4e962-4699-4dec-b6de-83961f2a963d",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">.</span> The</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The conventions being tested are punctuation use between sentences and the punctuation of a supplementary element. This choice correctly uses a period to mark the boundary between one sentence (\"During...one\") and another (\"The <em>Katzenbach</em>...event\") and uses a comma to separate the supplementary phrase \"for one\" from the preceding main clause. Further, placing the period after \"for one\" correctly indicates that the information in the preceding main clause (\"the founding...1929\") is the first example provided of a pivotal event in the Latino rights movement.</p><p>Choice A is incorrect because placing the period after \"1929\" illogically indicates that the information in the next main clause (describing the <em>Katzenbach v. Morgan</em> court decision) is the first example provided of a pivotal event in the Latino rights movement; rather, it&rsquo;s a second example. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses. Moreover, it fails to use appropriate punctuation to separate the supplementary element \"for one\" from the preceding main clause.</p>",
+    "externalid": "86d7d04f-3f8f-48a2-8086-f4465af48abb",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>During the decades-long movement to codify the rights of Latinos in the US, certain events were pivotal: the founding of social justice group the League of United Latin American Citizens in <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> <em>Katzenbach <span data-ssml-sub-alias=\"v\">v.</span> Morgan</em> court decision in <span data-ssml-say-as=\"date\">1966</span>, which affirmed the rights of Latino voters, is another such event.</p>",
+    "keys": [
+      "47e4e962-4699-4dec-b6de-83961f2a963d"
+    ],
+    "answerOptions": [
+      {
+        "id": "cc32da26-85bd-476a-b105-f88fd0bf5edb",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">.</span> For one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "1e705568-c0a3-4cb7-94a0-d9b555c57c72",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "ffdd0cc6-df04-43d1-bffb-cefd7586a06f",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span> for one<span data-ssml-say-as=\"characters\">,</span> the</p>"
+      },
+      {
+        "id": "47e4e962-4699-4dec-b6de-83961f2a963d",
+        "content": "<p><span data-ssml-say-as=\"date\">1929</span><span data-ssml-say-as=\"characters\">,</span> for one<span data-ssml-say-as=\"characters\">.</span> The</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer. The conventions being tested are punctuation use between sentences and the punctuation of a supplementary element. This choice correctly uses a period to mark the boundary between one sentence (\"During...one\") and another (\"The <em>Katzenbach</em>...event\") and uses a comma to separate the supplementary phrase \"for one\" from the preceding main clause. Further, placing the period after \"for one\" correctly indicates that the information in the preceding main clause (\"the founding...1929\") is the first example provided of a pivotal event in the Latino rights movement.</p><p>Choice A is incorrect because placing the period after \"1929\" illogically indicates that the information in the next main clause (describing the <em>Katzenbach v. Morgan</em> court decision) is the first example provided of a pivotal event in the Latino rights movement; rather, it&rsquo;s a second example. Choice B is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses. Choice C is incorrect because it results in a comma splice. A comma can&rsquo;t be used in this way to join two main clauses. Moreover, it fails to use appropriate punctuation to separate the supplementary element \"for one\" from the preceding main clause.</p>",
+    "externalid": "86d7d04f-3f8f-48a2-8086-f4465af48abb",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.515254+00:00",
+    "modified_time": "2026-09-13T17:10:07.515254+00:00"
+  }
+}

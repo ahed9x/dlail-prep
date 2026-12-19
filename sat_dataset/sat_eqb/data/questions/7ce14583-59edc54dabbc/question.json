@@ -1,0 +1,136 @@
+{
+  "metadata": {
+    "question_id": "7ce14583",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Expression of Ideas",
+    "domain_code": "EOI",
+    "skill": "Transitions",
+    "skill_code": "TRA",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "07f9c472-31de-4d81-91c5-b0e774ff7102",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117061175,
+    "update_date": 1755117061175,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=7ce14583&external_id=07f9c472-31de-4d81-91c5-b0e774ff7102&domain=Expression+of+Ideas&domain_code=EOI&skill_code=TRA&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In Asiya Wadud’s 2022 poem “Shorn, Treaded Red,” the poet contemplates a painting that has inspired her: Etel Adnan’s 2020 work <em>Satellites 27</em>. The painting, which features overlapping geometric shapes, fuels the poem’s exploration of temporality and identity. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in responding to Adnan’s artwork, Wadud’s poem reflects on the relationship between poetry and other art forms.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical transition?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>In other words, </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>For instance,</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>What’s more,</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Conversely, </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. \"What’s more\" logically signals that this sentence introduces an additional aspect of Wadud’s poem beyond what was previously discussed. While the previous sentence establishes that Adnan’s painting has inspired \"the poem’s exploration of temporality and identity,\" this sentence provides a separate, additional claim about the poem: that it reflects on poetry’s relationship to other art forms.</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous point about how Adnan’s painting has inspired \"the poem’s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem. Choice B is incorrect because \"for instance\" illogically signals that the information in this sentence supports the previous point about \"the poem’s exploration of temporality and identity\" by providing an example. Instead, the sentence provides a separate, additional claim about the poem. Choice D is incorrect because \"conversely\" illogically signals that the information in this sentence is contrary to the previous point about how Adnan’s painting has inspired \"the poem’s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117061175,
+    "pPcc": "SAT#EOI",
+    "questionId": "7ce14583",
+    "skill_cd": "TRA",
+    "score_band_range_cd": 7,
+    "skill_desc": "Transitions",
+    "createDate": 1755117061175,
+    "program": "SAT",
+    "primary_class_cd_desc": "Expression of Ideas",
+    "ibn": "",
+    "external_id": "07f9c472-31de-4d81-91c5-b0e774ff7102",
+    "primary_class_cd": "EOI",
+    "uId": "38c05583-e66e-4e2d-b7b7-dc8f35aea090",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In Asiya Wadud&rsquo;s 2022 poem &ldquo;Shorn, Treaded Red,&rdquo; the poet contemplates a painting that has inspired her: Etel Adnan&rsquo;s 2020 work <em>Satellites 27</em>. The painting, which features overlapping geometric shapes, fuels the poem&rsquo;s exploration of temporality and identity. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in responding to Adnan&rsquo;s artwork, Wadud&rsquo;s poem reflects on the relationship between poetry and other art forms.</p>",
+    "keys": [
+      "b8da8807-5730-4ad7-b116-cd6308fad917"
+    ],
+    "answerOptions": [
+      {
+        "id": "9a698860-a844-423c-9221-eeecb4fd1e05",
+        "content": "<p>In other words,&nbsp;</p>"
+      },
+      {
+        "id": "bb8f5917-d8b2-416b-9fcf-dc431f474a07",
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "id": "b8da8807-5730-4ad7-b116-cd6308fad917",
+        "content": "<p>What&rsquo;s more,</p>"
+      },
+      {
+        "id": "a16ee39e-3c2a-4fcb-bec7-041e0fde40b5",
+        "content": "<p>Conversely,&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. \"What&rsquo;s more\" logically signals that this sentence introduces an additional aspect of Wadud&rsquo;s poem beyond what was previously discussed. While the previous sentence establishes that Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity,\" this sentence provides a separate, additional claim about the poem: that it reflects on poetry&rsquo;s relationship to other art forms.</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem. Choice B is incorrect because \"for instance\" illogically signals that the information in this sentence supports the previous point about \"the poem&rsquo;s exploration of temporality and identity\" by providing an example. Instead, the sentence provides a separate, additional claim about the poem. Choice D is incorrect because \"conversely\" illogically signals that the information in this sentence is contrary to the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem.</p>",
+    "externalid": "07f9c472-31de-4d81-91c5-b0e774ff7102",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical transition?</p>",
+    "stimulus": "<p>In Asiya Wadud&rsquo;s 2022 poem &ldquo;Shorn, Treaded Red,&rdquo; the poet contemplates a painting that has inspired her: Etel Adnan&rsquo;s 2020 work <em>Satellites 27</em>. The painting, which features overlapping geometric shapes, fuels the poem&rsquo;s exploration of temporality and identity. <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> in responding to Adnan&rsquo;s artwork, Wadud&rsquo;s poem reflects on the relationship between poetry and other art forms.</p>",
+    "keys": [
+      "b8da8807-5730-4ad7-b116-cd6308fad917"
+    ],
+    "answerOptions": [
+      {
+        "id": "9a698860-a844-423c-9221-eeecb4fd1e05",
+        "content": "<p>In other words,&nbsp;</p>"
+      },
+      {
+        "id": "bb8f5917-d8b2-416b-9fcf-dc431f474a07",
+        "content": "<p>For instance,</p>"
+      },
+      {
+        "id": "b8da8807-5730-4ad7-b116-cd6308fad917",
+        "content": "<p>What&rsquo;s more,</p>"
+      },
+      {
+        "id": "a16ee39e-3c2a-4fcb-bec7-041e0fde40b5",
+        "content": "<p>Conversely,&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. \"What&rsquo;s more\" logically signals that this sentence introduces an additional aspect of Wadud&rsquo;s poem beyond what was previously discussed. While the previous sentence establishes that Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity,\" this sentence provides a separate, additional claim about the poem: that it reflects on poetry&rsquo;s relationship to other art forms.</p><p>Choice A is incorrect because \"in other words\" illogically signals that the information in this sentence is a paraphrase or restatement of the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem. Choice B is incorrect because \"for instance\" illogically signals that the information in this sentence supports the previous point about \"the poem&rsquo;s exploration of temporality and identity\" by providing an example. Instead, the sentence provides a separate, additional claim about the poem. Choice D is incorrect because \"conversely\" illogically signals that the information in this sentence is contrary to the previous point about how Adnan&rsquo;s painting has inspired \"the poem&rsquo;s exploration of temporality and identity.\" Instead, the sentence provides a separate, additional claim about the poem.</p>",
+    "externalid": "07f9c472-31de-4d81-91c5-b0e774ff7102",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.534533+00:00",
+    "modified_time": "2026-09-13T17:10:06.534533+00:00"
+  }
+}

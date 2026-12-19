@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "9abc3ba5",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Inferences",
+    "skill_code": "INF",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "21326304-c438-42e3-b752-1c1d94c7369f",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959368,
+    "update_date": 1691007959368,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=9abc3ba5&external_id=21326304-c438-42e3-b752-1c1d94c7369f&domain=Information+and+Ideas&domain_code=INI&skill_code=INF&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>“Gestures” in painting are typically thought of as bold, expressive brushstrokes. In the 1970s, American painter Jack Whitten built a 12-foot (3.7-meter) tool he named the “developer” to apply paint to an entire canvas in one motion, resulting in his series of “slab” paintings from that decade.  Whitten described this process as making an entire painting in “one gesture,” signaling a clear departure from the prevalence of gestures in his work from the 1960s. Some art historians claim this shift represents “removing gesture” from the process. Therefore, regardless of whether using the developer constitutes a gesture, both Whitten and these art historians likely agree that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "stem_html": "<p>Which choice most logically completes the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>any tool that a painter uses to create an artwork is capable of creating gestures.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Whitten’s work from the 1960s exhibits many more gestures than his work from the 1970s does.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Whitten became less interested in exploring the role of gesture in his work as his career progressed.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Whitten’s work from the 1960s is much more realistic than his work from the 1970s is.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. ​​Whitten thinks the tool made “one gesture” paintings, while historians think the tool “removed gesture” from the process completely. But putting that debate aside, both Whitten and the historians would agree that the paintings he made with the tool in the ’70s have way fewer gestures than his paintings from the ’60s, in which gestures are “prevalent,” meaning widely and extensively present. </p><p>Choice A is incorrect. This inference isn’t supported. The text only discusses the “developer”—it never mentions other tools. Choice C is incorrect. This inference isn’t supported. If anything, the text suggests the opposite: that Whitten became more interested in exploring the role of gesture in his work as his career progressed, as his earlier paintings had many gestures, and his ’70s paintings only had “one gesture.” Choice D is incorrect. This inference isn’t supported. The text never discusses the “realism” of Whitten’s art. </p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959368,
+    "pPcc": "SAT#INI",
+    "questionId": "9abc3ba5",
+    "skill_cd": "INF",
+    "score_band_range_cd": 6,
+    "skill_desc": "Inferences",
+    "createDate": 1691007959368,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": null,
+    "external_id": "21326304-c438-42e3-b752-1c1d94c7369f",
+    "primary_class_cd": "INI",
+    "uId": "d474ff43-2f17-4083-89be-88bd1146a88c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "ef3f0896-e52e-4400-9389-d3864fff68cb",
+    "keys": [
+      "b8c13007-52ab-417a-a2cb-c473b23160ab"
+    ],
+    "rationale": "<p>Choice B is the best answer. ​​Whitten thinks the tool made &ldquo;one gesture&rdquo; paintings, while historians think the tool &ldquo;removed gesture&rdquo; from the process completely. But putting that debate aside, both Whitten and the historians would agree that the paintings he made with the tool in the &rsquo;70s have way fewer gestures than his paintings from the &rsquo;60s, in which gestures are &ldquo;prevalent,&rdquo; meaning widely and extensively present. </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The text only discusses the &ldquo;developer&rdquo;&mdash;it never mentions other tools. Choice C is incorrect. This inference isn&rsquo;t supported. If anything, the text suggests the opposite: that Whitten became more interested in exploring the role of gesture in his work as his career progressed, as his earlier paintings had many gestures, and his &rsquo;70s paintings only had &ldquo;one gesture.&rdquo; Choice D is incorrect. This inference isn&rsquo;t supported. The text never discusses the &ldquo;realism&rdquo; of Whitten&rsquo;s art. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "externalid": "21326304-c438-42e3-b752-1c1d94c7369f",
+    "stimulus": "<p>&ldquo;Gestures&rdquo; in painting are typically thought of as bold, expressive brushstrokes. In the 1970s, American painter Jack Whitten built a 12-foot (3.7-meter) tool he named the &ldquo;developer&rdquo; to apply paint to an entire canvas in one motion, resulting in his series of &ldquo;slab&rdquo; paintings from that decade. &nbsp;Whitten described this process as making an entire painting in &ldquo;one gesture,&rdquo; signaling a clear departure from the prevalence of gestures in his work from the 1960s. Some art historians claim this shift represents &ldquo;removing gesture&rdquo; from the process. Therefore, regardless of whether using the developer constitutes a gesture, both Whitten and these art historians likely agree that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "templateclusterid": "e72b23d0-0804-4207-8f7d-6934735996be",
+    "parenttemplatename": "OSP-KA-INF-H002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "983ed87b-1155-4bc3-89ef-f74e053cd7f3",
+        "content": "<p>any tool that a painter uses to create an artwork is capable of creating gestures.</p>"
+      },
+      {
+        "id": "b8c13007-52ab-417a-a2cb-c473b23160ab",
+        "content": "<p>Whitten&rsquo;s work from the 1960s exhibits many more gestures than his work from the 1970s does.</p>"
+      },
+      {
+        "id": "73174fd7-7e20-4ab8-a5ba-faa36941714e",
+        "content": "<p>Whitten became less interested in exploring the role of gesture in his work as his career progressed.</p>"
+      },
+      {
+        "id": "a175deea-b89e-4a81-a15b-d62d6a84e1f0",
+        "content": "<p>Whitten&rsquo;s work from the 1960s is much more realistic than his work from the 1970s is.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "ef3f0896-e52e-4400-9389-d3864fff68cb",
+    "keys": [
+      "b8c13007-52ab-417a-a2cb-c473b23160ab"
+    ],
+    "rationale": "<p>Choice B is the best answer. ​​Whitten thinks the tool made &ldquo;one gesture&rdquo; paintings, while historians think the tool &ldquo;removed gesture&rdquo; from the process completely. But putting that debate aside, both Whitten and the historians would agree that the paintings he made with the tool in the &rsquo;70s have way fewer gestures than his paintings from the &rsquo;60s, in which gestures are &ldquo;prevalent,&rdquo; meaning widely and extensively present. </p><p>Choice A is incorrect. This inference isn&rsquo;t supported. The text only discusses the &ldquo;developer&rdquo;&mdash;it never mentions other tools. Choice C is incorrect. This inference isn&rsquo;t supported. If anything, the text suggests the opposite: that Whitten became more interested in exploring the role of gesture in his work as his career progressed, as his earlier paintings had many gestures, and his &rsquo;70s paintings only had &ldquo;one gesture.&rdquo; Choice D is incorrect. This inference isn&rsquo;t supported. The text never discusses the &ldquo;realism&rdquo; of Whitten&rsquo;s art. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice most logically completes the text?</p>",
+    "externalid": "21326304-c438-42e3-b752-1c1d94c7369f",
+    "stimulus": "<p>&ldquo;Gestures&rdquo; in painting are typically thought of as bold, expressive brushstrokes. In the 1970s, American painter Jack Whitten built a 12-foot (3.7-meter) tool he named the &ldquo;developer&rdquo; to apply paint to an entire canvas in one motion, resulting in his series of &ldquo;slab&rdquo; paintings from that decade. &nbsp;Whitten described this process as making an entire painting in &ldquo;one gesture,&rdquo; signaling a clear departure from the prevalence of gestures in his work from the 1960s. Some art historians claim this shift represents &ldquo;removing gesture&rdquo; from the process. Therefore, regardless of whether using the developer constitutes a gesture, both Whitten and these art historians likely agree that <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span></p>",
+    "templateclusterid": "e72b23d0-0804-4207-8f7d-6934735996be",
+    "parenttemplatename": "OSP-KA-INF-H002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "983ed87b-1155-4bc3-89ef-f74e053cd7f3",
+        "content": "<p>any tool that a painter uses to create an artwork is capable of creating gestures.</p>"
+      },
+      {
+        "id": "b8c13007-52ab-417a-a2cb-c473b23160ab",
+        "content": "<p>Whitten&rsquo;s work from the 1960s exhibits many more gestures than his work from the 1970s does.</p>"
+      },
+      {
+        "id": "73174fd7-7e20-4ab8-a5ba-faa36941714e",
+        "content": "<p>Whitten became less interested in exploring the role of gesture in his work as his career progressed.</p>"
+      },
+      {
+        "id": "a175deea-b89e-4a81-a15b-d62d6a84e1f0",
+        "content": "<p>Whitten&rsquo;s work from the 1960s is much more realistic than his work from the 1970s is.</p>"
+      }
+    ],
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.555021+00:00",
+    "modified_time": "2026-09-13T17:10:05.555021+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "8d88740e",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Central Ideas and Details",
+    "skill_code": "CID",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "2ed0236f-4451-4135-9977-0e08103aa3a2",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=8d88740e&external_id=2ed0236f-4451-4135-9977-0e08103aa3a2&domain=Information+and+Ideas&domain_code=INI&skill_code=CID&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p><p>The following text is adapted from William Shakespeare’s 1597 play <em>The Tragedy of King Richard III</em>. Richard is reflecting on the recent arrest of his brother, the Duke of Clarence, on suspicion of treason against King Edward IV. Derby, Hastings, Buckingham, Rivers, Dorset, and Grey are also members of the English nobility. </p>\n<blockquote class=\"dap_poemexcerpt\">\n<p>RICHARD: I do the wrong, and first begin to brawl.</p>\n<p>The secret mischiefs that I set [flowing]</p>\n<p>I lay unto the grievous charge of others.</p>\n<p>Clarence, whom I indeed have cast in darkness,</p>\n<p>I do beweep to many simple [gullible people],</p>\n<p>Namely, to Derby, Hastings, Buckingham;</p>\n<p>And tell them ’tis the Queen and her allies</p>\n<p>That stir the King against the Duke my brother.</p>\n<p>Now they believe it, and withal whet me</p>\n<p>To be revenged on Rivers, Dorset, Grey.</p>\n</blockquote></p>",
+    "stem_html": "<p>Which choice best describes what happens in the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>Richard describes having wept as he informed Derby, Hastings, and Buckingham that the queen and her allies convinced the king to act against Clarence, and says that the earnestness of his grief caused them to accept his version of events.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Richard attributes Clarence’s troubles to both his own secret plotting and the distrust of Clarence that the queen and her allies Derby, Hastings, and Buckingham have planted in the king’s mind. </p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>Richard indicates that he has pretended to be aggrieved about Clarence’s situation and has proclaimed it to be the fault of the queen and her allies, but in reality, he has caused the hostility the king feels toward Clarence.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>Richard acknowledges that his mischievous nature has spurred him to commit misdeeds in the past, including instigating enmity between the king and Clarence, but he reports that he has hitherto not lost the trust of the queen and her allies.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it accurately describes what happens in the text. Richard admits he committed “the wrong” and blames others for his own “secret mischiefs.” He reveals that he has “cast [Clarence] in darkness” (that is, caused his imprisonment) but feigns grief—“I do beweep”—before “many simple [gullible people],” namely Derby, Hastings, and Buckingham. He tells them that the queen and her allies are the ones who turned the king against Clarence. Richard’s use of “beweep” and his labeling of his audience as gullible confirm that his grief is a performance. Thus, Richard pretends to be aggrieved and blames the queen while actually being responsible for Clarence’s predicament.</p><p>Choice A is incorrect because it characterizes Richard’s grief as earnest, claiming that his sincere grief moved others to accept his claims. However, Richard admits his wrongdoing and calls his audience “simple [gullible people],” making clear that they were deceived by a calculated performance rather than persuaded by genuine emotion. Rather than being sincere, Richard’s weeping is part of a deliberate scheme to blame the queen and her allies for what he did. Choice B is incorrect because Richard does not attribute any portion of Clarence’s troubles to the queen; he reveals that he “cast [Clarence] in darkness” and merely tells others the queen is responsible. Additionally, Derby, Hastings, and Buckingham are not identified as the queen’s allies; rather, Rivers, Dorset, and Grey are implied to be the queen’s allies. Choice D is incorrect because the text does not address whether Richard has maintained the trust of the queen and her allies. Instead, Richard tells Derby, Hastings, and Buckingham that the queen is to blame for Clarence’s troubles, and they in turn urge him to seek revenge on Rivers, Dorset, and Grey, who are implied to be the queen’s allies. The speech focuses on Richard’s manipulation of others, not on his standing with the queen.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#INI",
+    "questionId": "8d88740e",
+    "skill_cd": "CID",
+    "child_name": "OSP-133-CID-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Central Ideas and Details",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "2ed0236f-4451-4135-9977-0e08103aa3a2",
+    "primary_class_cd": "INI",
+    "uId": "6165738c-dea2-4943-8639-d6ecff33194b",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes what happens in the text?</p>",
+    "stimulus": "<p><p>The following text is adapted from William Shakespeare&rsquo;s 1597 play <em>The Tragedy of King Richard III</em>. Richard is reflecting on the recent arrest of his brother, the Duke of Clarence, on suspicion of treason against King Edward IV. Derby, Hastings, Buckingham, Rivers, Dorset, and Grey are also members of the English nobility.&nbsp;</p>\n<blockquote class=\"dap_poemexcerpt\">\n<p>RICHARD: I do the wrong, and first begin to brawl.</p>\n<p>The secret mischiefs that I set [flowing]</p>\n<p>I lay unto the grievous charge of others.</p>\n<p>Clarence, whom I indeed have cast in darkness,</p>\n<p>I do beweep to many simple [gullible people],</p>\n<p>Namely, to Derby, Hastings, Buckingham;</p>\n<p>And tell them &rsquo;tis the Queen and her allies</p>\n<p>That stir the King against the Duke my brother.</p>\n<p>Now they believe it, and withal whet me</p>\n<p>To be revenged on Rivers, Dorset, Grey.</p>\n</blockquote></p>",
+    "keys": [
+      "e32b6b8c-c04c-44b0-bf59-be4a4529f26a"
+    ],
+    "answerOptions": [
+      {
+        "id": "71f80260-1016-4921-b382-7e8f033900e4",
+        "content": "<p>Richard describes having wept as he informed Derby, Hastings, and Buckingham that the queen and her allies convinced the king to act against Clarence, and says that the earnestness of his grief caused them to accept his version of events.</p>"
+      },
+      {
+        "id": "f9aa4e06-928e-4b04-8ce9-b67f172e5b95",
+        "content": "<p>Richard attributes Clarence&rsquo;s troubles to both his own secret plotting and the distrust of Clarence that the queen and her allies Derby, Hastings, and Buckingham have planted in the king&rsquo;s mind.&nbsp;</p>"
+      },
+      {
+        "id": "e32b6b8c-c04c-44b0-bf59-be4a4529f26a",
+        "content": "<p>Richard indicates that he has pretended to be aggrieved about Clarence&rsquo;s situation and has proclaimed it to be the fault of the queen and her allies, but in reality, he has caused the hostility the king feels toward Clarence.</p>"
+      },
+      {
+        "id": "242e88f9-de2d-4cae-be28-0160acaa6938",
+        "content": "<p>Richard acknowledges that his mischievous nature has spurred him to commit misdeeds in the past, including instigating enmity between the king and Clarence, but he reports that he has hitherto not lost the trust of the queen and her allies.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it accurately describes what happens in the text. Richard admits he committed &ldquo;the wrong&rdquo; and blames others for his own &ldquo;secret mischiefs.&rdquo; He reveals that he has &ldquo;cast [Clarence] in darkness&rdquo; (that is, caused his imprisonment) but feigns grief&mdash;&ldquo;I do beweep&rdquo;&mdash;before &ldquo;many simple [gullible people],&rdquo; namely Derby, Hastings, and Buckingham. He tells them that the queen and her allies are the ones who turned the king against Clarence. Richard&rsquo;s use of &ldquo;beweep&rdquo; and his labeling of his audience as gullible confirm that his grief is a performance. Thus, Richard pretends to be aggrieved and blames the queen while actually being responsible for Clarence&rsquo;s predicament.</p><p>Choice A is incorrect because it characterizes Richard&rsquo;s grief as earnest, claiming that his sincere grief moved others to accept his claims. However, Richard admits his wrongdoing and calls his audience &ldquo;simple [gullible people],&rdquo; making clear that they were deceived by a calculated performance rather than persuaded by genuine emotion. Rather than being sincere, Richard&rsquo;s weeping is part of a deliberate scheme to blame the queen and her allies for what he did. Choice B is incorrect because Richard does not attribute any portion of Clarence&rsquo;s troubles to the queen; he reveals that he &ldquo;cast [Clarence] in darkness&rdquo; and merely tells others the queen is responsible. Additionally, Derby, Hastings, and Buckingham are not identified as the queen&rsquo;s allies; rather, Rivers, Dorset, and Grey are implied to be the queen&rsquo;s allies. Choice D is incorrect because the text does not address whether Richard has maintained the trust of the queen and her allies. Instead, Richard tells Derby, Hastings, and Buckingham that the queen is to blame for Clarence&rsquo;s troubles, and they in turn urge him to seek revenge on Rivers, Dorset, and Grey, who are implied to be the queen&rsquo;s allies. The speech focuses on Richard&rsquo;s manipulation of others, not on his standing with the queen.</p>",
+    "externalid": "2ed0236f-4451-4135-9977-0e08103aa3a2",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes what happens in the text?</p>",
+    "stimulus": "<p><p>The following text is adapted from William Shakespeare&rsquo;s 1597 play <em>The Tragedy of King Richard III</em>. Richard is reflecting on the recent arrest of his brother, the Duke of Clarence, on suspicion of treason against King Edward IV. Derby, Hastings, Buckingham, Rivers, Dorset, and Grey are also members of the English nobility.&nbsp;</p>\n<blockquote class=\"dap_poemexcerpt\">\n<p>RICHARD: I do the wrong, and first begin to brawl.</p>\n<p>The secret mischiefs that I set [flowing]</p>\n<p>I lay unto the grievous charge of others.</p>\n<p>Clarence, whom I indeed have cast in darkness,</p>\n<p>I do beweep to many simple [gullible people],</p>\n<p>Namely, to Derby, Hastings, Buckingham;</p>\n<p>And tell them &rsquo;tis the Queen and her allies</p>\n<p>That stir the King against the Duke my brother.</p>\n<p>Now they believe it, and withal whet me</p>\n<p>To be revenged on Rivers, Dorset, Grey.</p>\n</blockquote></p>",
+    "keys": [
+      "e32b6b8c-c04c-44b0-bf59-be4a4529f26a"
+    ],
+    "answerOptions": [
+      {
+        "id": "71f80260-1016-4921-b382-7e8f033900e4",
+        "content": "<p>Richard describes having wept as he informed Derby, Hastings, and Buckingham that the queen and her allies convinced the king to act against Clarence, and says that the earnestness of his grief caused them to accept his version of events.</p>"
+      },
+      {
+        "id": "f9aa4e06-928e-4b04-8ce9-b67f172e5b95",
+        "content": "<p>Richard attributes Clarence&rsquo;s troubles to both his own secret plotting and the distrust of Clarence that the queen and her allies Derby, Hastings, and Buckingham have planted in the king&rsquo;s mind.&nbsp;</p>"
+      },
+      {
+        "id": "e32b6b8c-c04c-44b0-bf59-be4a4529f26a",
+        "content": "<p>Richard indicates that he has pretended to be aggrieved about Clarence&rsquo;s situation and has proclaimed it to be the fault of the queen and her allies, but in reality, he has caused the hostility the king feels toward Clarence.</p>"
+      },
+      {
+        "id": "242e88f9-de2d-4cae-be28-0160acaa6938",
+        "content": "<p>Richard acknowledges that his mischievous nature has spurred him to commit misdeeds in the past, including instigating enmity between the king and Clarence, but he reports that he has hitherto not lost the trust of the queen and her allies.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it accurately describes what happens in the text. Richard admits he committed &ldquo;the wrong&rdquo; and blames others for his own &ldquo;secret mischiefs.&rdquo; He reveals that he has &ldquo;cast [Clarence] in darkness&rdquo; (that is, caused his imprisonment) but feigns grief&mdash;&ldquo;I do beweep&rdquo;&mdash;before &ldquo;many simple [gullible people],&rdquo; namely Derby, Hastings, and Buckingham. He tells them that the queen and her allies are the ones who turned the king against Clarence. Richard&rsquo;s use of &ldquo;beweep&rdquo; and his labeling of his audience as gullible confirm that his grief is a performance. Thus, Richard pretends to be aggrieved and blames the queen while actually being responsible for Clarence&rsquo;s predicament.</p><p>Choice A is incorrect because it characterizes Richard&rsquo;s grief as earnest, claiming that his sincere grief moved others to accept his claims. However, Richard admits his wrongdoing and calls his audience &ldquo;simple [gullible people],&rdquo; making clear that they were deceived by a calculated performance rather than persuaded by genuine emotion. Rather than being sincere, Richard&rsquo;s weeping is part of a deliberate scheme to blame the queen and her allies for what he did. Choice B is incorrect because Richard does not attribute any portion of Clarence&rsquo;s troubles to the queen; he reveals that he &ldquo;cast [Clarence] in darkness&rdquo; and merely tells others the queen is responsible. Additionally, Derby, Hastings, and Buckingham are not identified as the queen&rsquo;s allies; rather, Rivers, Dorset, and Grey are implied to be the queen&rsquo;s allies. Choice D is incorrect because the text does not address whether Richard has maintained the trust of the queen and her allies. Instead, Richard tells Derby, Hastings, and Buckingham that the queen is to blame for Clarence&rsquo;s troubles, and they in turn urge him to seek revenge on Rivers, Dorset, and Grey, who are implied to be the queen&rsquo;s allies. The speech focuses on Richard&rsquo;s manipulation of others, not on his standing with the queen.</p>",
+    "externalid": "2ed0236f-4451-4135-9977-0e08103aa3a2",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.999903+00:00",
+    "modified_time": "2026-09-13T17:10:04.999903+00:00"
+  }
+}

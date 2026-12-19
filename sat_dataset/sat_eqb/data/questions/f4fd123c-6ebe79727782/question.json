@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "f4fd123c",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "3ffb108e-969f-4e8b-a181-2d502ec28aef",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959367,
+    "update_date": 1691007959367,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=f4fd123c&external_id=3ffb108e-969f-4e8b-a181-2d502ec28aef&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The African Games Co-production Market, one of over 180 annual international conferences supporting video game development, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the growth of the African gaming industry by helping start-up studios in Africa find partners.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>promote</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>are promoting</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>promotes</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>have promoted</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The subject of the sentence is “The African Games Co-production Market.” That’s one market, so it’s a singular noun, which means it needs a singular verb. “Promotes” is the only singular verb among the choices. </p><p>Choice A is incorrect. This choice creates a subject-verb agreement error. The subject “The African Games Co-production Market” is singular, but the verb “promote” is plural. Choice B is incorrect. This choice creates a subject-verb agreement error. The subject “The African Games Co-production Market” is singular, but the verb “are promoting” is plural. Choice D is incorrect. This choice creates a subject-verb agreement error. The subject “The African Games Co-production Market” is singular, but the verb “have promoted” is plural. </p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "createDate": 1691007959367,
+    "external_id": "3ffb108e-969f-4e8b-a181-2d502ec28aef",
+    "ibn": null,
+    "pPcc": "SAT#SEC",
+    "primary_class_cd": "SEC",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "program": "SAT",
+    "questionId": "f4fd123c",
+    "score_band_range_cd": 6,
+    "skill_cd": "FSS",
+    "skill_desc": "Form, Structure, and Sense",
+    "updateDate": 1691007959367,
+    "uId": "5530c010-eae9-45e7-a876-1256bdb36eff",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "85c1b9e8-f03c-4220-875e-cc4b81948e47",
+    "keys": [
+      "24a3f485-d722-4ed5-b1c0-dbf093b8dc7a"
+    ],
+    "rationale": "<p>Choice C is the best answer. The subject of the sentence is &ldquo;The African Games Co-production Market.&rdquo; That&rsquo;s one market, so it&rsquo;s a singular noun, which means it needs a singular verb. &ldquo;Promotes&rdquo; is the only singular verb among the choices.&nbsp;</p><p>Choice A is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;promote&rdquo; is plural. Choice B is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;are promoting&rdquo; is plural. Choice D is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;have promoted&rdquo; is plural. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "3ffb108e-969f-4e8b-a181-2d502ec28aef",
+    "stimulus": "<p>The African Games Co-production Market, one of over 180 annual international conferences supporting video game development, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the growth of the African gaming industry by helping start-up studios in Africa find partners.</p>",
+    "templateclusterid": "af6e212c-367f-4cb3-83bf-9cf79d1fa39f",
+    "parenttemplatename": "OSP-KA-FSS-M002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "bfc6eb03-3d2b-4029-9d1b-bd1b4deb4a3d",
+        "content": "<p>promote</p>"
+      },
+      {
+        "id": "52b280b1-d86c-44e3-a920-1ee82c20f1f9",
+        "content": "<p>are promoting</p>"
+      },
+      {
+        "id": "24a3f485-d722-4ed5-b1c0-dbf093b8dc7a",
+        "content": "<p>promotes</p>"
+      },
+      {
+        "id": "600106f3-dba2-448a-a499-d7f97ba28093",
+        "content": "<p>have promoted</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "85c1b9e8-f03c-4220-875e-cc4b81948e47",
+    "keys": [
+      "24a3f485-d722-4ed5-b1c0-dbf093b8dc7a"
+    ],
+    "rationale": "<p>Choice C is the best answer. The subject of the sentence is &ldquo;The African Games Co-production Market.&rdquo; That&rsquo;s one market, so it&rsquo;s a singular noun, which means it needs a singular verb. &ldquo;Promotes&rdquo; is the only singular verb among the choices.&nbsp;</p><p>Choice A is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;promote&rdquo; is plural. Choice B is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;are promoting&rdquo; is plural. Choice D is incorrect. This choice creates a subject-verb agreement error. The subject &ldquo;The African Games Co-production Market&rdquo; is singular, but the verb &ldquo;have promoted&rdquo; is plural. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "externalid": "3ffb108e-969f-4e8b-a181-2d502ec28aef",
+    "stimulus": "<p>The African Games Co-production Market, one of over 180 annual international conferences supporting video game development, <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the growth of the African gaming industry by helping start-up studios in Africa find partners.</p>",
+    "templateclusterid": "af6e212c-367f-4cb3-83bf-9cf79d1fa39f",
+    "parenttemplatename": "OSP-KA-FSS-M002",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "bfc6eb03-3d2b-4029-9d1b-bd1b4deb4a3d",
+        "content": "<p>promote</p>"
+      },
+      {
+        "id": "52b280b1-d86c-44e3-a920-1ee82c20f1f9",
+        "content": "<p>are promoting</p>"
+      },
+      {
+        "id": "24a3f485-d722-4ed5-b1c0-dbf093b8dc7a",
+        "content": "<p>promotes</p>"
+      },
+      {
+        "id": "600106f3-dba2-448a-a499-d7f97ba28093",
+        "content": "<p>have promoted</p>"
+      }
+    ],
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.371981+00:00",
+    "modified_time": "2026-09-13T17:10:07.371981+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "e7afd0a1",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Boundaries",
+    "skill_code": "BOU",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "e904cc7f-71fb-43e2-92d1-6737d4fefaeb",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=e7afd0a1&external_id=e904cc7f-71fb-43e2-92d1-6737d4fefaeb&domain=Standard+English+Conventions&domain_code=SEC&skill_code=BOU&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The radial velocity method, a means of indirect planetary discovery, has detected previously unknown exoplanets at vast distances from <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the gas giant 55 Cancri d; at 60 light-years away, the Neptune-like planet<em> </em>Pi Mensae d; and, as of 2023, over 1,000 other exoplanets that are too far away and dim to be observed directly.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p> Earth at 41 light-years away<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p> Earth<span data-ssml-say-as=\"characters\">:</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p> Earth<span data-ssml-say-as=\"characters\">,</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p> Earth at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer. The convention being tested is the use of punctuation within a sentence. In this choice, a colon is correctly used after the main clause (“The radial...Earth”) to introduce the complex series that follows. Furthermore, the comma after “away” is conventionally used to separate the supplementary phrase “at 41 light-years away” from the noun phrase it describes (“the gas giant 55 Cancri d”), the first item in the series.</p><p>Choice A is incorrect because placing a colon after “away” illogically separates the supplementary phrase “at 41 light-years away” from the noun phrase it describes (“the gas giant 55 Cancri d”) and attaches it to the main clause (“The radial...away”), resulting in a confusing and illogical sentence. Choice C is incorrect because a comma cannot be used in this way to mark the boundary between a main clause (“The radial...Earth”) and a complex series. Choice D is incorrect because it fails to mark the boundary between the main clause (“The radial...Earth”) and the complex series that follows with appropriate punctuation.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#SEC",
+    "questionId": "e7afd0a1",
+    "skill_cd": "BOU",
+    "child_name": "T1097-P08CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Boundaries",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "e904cc7f-71fb-43e2-92d1-6737d4fefaeb",
+    "primary_class_cd": "SEC",
+    "uId": "9fa81139-b1ca-49ba-b593-385dead485ad",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The radial velocity method, a means of indirect planetary discovery, has detected previously unknown exoplanets at vast distances from <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the gas giant 55 Cancri d; at 60 light-years away, the Neptune-like planet<em> </em>Pi Mensae d; and, as of 2023, over 1,000 other exoplanets that are too far away and dim to be observed directly.</p>",
+    "keys": [
+      "6be9646e-54b8-4c21-8fd1-545babbd9beb"
+    ],
+    "answerOptions": [
+      {
+        "id": "ba9af2cc-ce77-4b8e-8bc9-03f57fb0d178",
+        "content": "<p>&nbsp;Earth at 41 light-years away<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "id": "6be9646e-54b8-4c21-8fd1-545babbd9beb",
+        "content": "<p>&nbsp;Earth<span data-ssml-say-as=\"characters\">:</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "4c5bb97a-b8f6-45c4-b8e7-62f2c51165da",
+        "content": "<p>&nbsp;Earth<span data-ssml-say-as=\"characters\">,</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "12dd9bae-bdcf-44b0-80ec-2c1fa23886ae",
+        "content": "<p>&nbsp;Earth at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of punctuation within a sentence. In this choice, a colon is correctly used after the main clause (&ldquo;The radial...Earth&rdquo;) to introduce the complex series that follows. Furthermore, the comma after &ldquo;away&rdquo; is conventionally used to separate the supplementary phrase &ldquo;at 41 light-years away&rdquo; from the noun phrase it describes (&ldquo;the gas giant 55 Cancri d&rdquo;), the first item in the series.</p><p>Choice A is incorrect because placing a colon after &ldquo;away&rdquo; illogically separates the supplementary phrase &ldquo;at 41 light-years away&rdquo; from the noun phrase it describes (&ldquo;the gas giant 55 Cancri d&rdquo;) and attaches it to the main clause (&ldquo;The radial...away&rdquo;), resulting in a confusing and illogical sentence. Choice C is incorrect because a comma cannot be used in this way to mark the boundary between a main clause (&ldquo;The radial...Earth&rdquo;) and a complex series. Choice D is incorrect because it fails to mark the boundary between the main clause (&ldquo;The radial...Earth&rdquo;) and the complex series that follows with appropriate punctuation.</p>",
+    "externalid": "e904cc7f-71fb-43e2-92d1-6737d4fefaeb",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>The radial velocity method, a means of indirect planetary discovery, has detected previously unknown exoplanets at vast distances from <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> the gas giant 55 Cancri d; at 60 light-years away, the Neptune-like planet<em> </em>Pi Mensae d; and, as of 2023, over 1,000 other exoplanets that are too far away and dim to be observed directly.</p>",
+    "keys": [
+      "6be9646e-54b8-4c21-8fd1-545babbd9beb"
+    ],
+    "answerOptions": [
+      {
+        "id": "ba9af2cc-ce77-4b8e-8bc9-03f57fb0d178",
+        "content": "<p>&nbsp;Earth at 41 light-years away<span data-ssml-say-as=\"characters\">:</span></p>"
+      },
+      {
+        "id": "6be9646e-54b8-4c21-8fd1-545babbd9beb",
+        "content": "<p>&nbsp;Earth<span data-ssml-say-as=\"characters\">:</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "4c5bb97a-b8f6-45c4-b8e7-62f2c51165da",
+        "content": "<p>&nbsp;Earth<span data-ssml-say-as=\"characters\">,</span> at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      },
+      {
+        "id": "12dd9bae-bdcf-44b0-80ec-2c1fa23886ae",
+        "content": "<p>&nbsp;Earth at 41 light-years away<span data-ssml-say-as=\"characters\">,</span></p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer. The convention being tested is the use of punctuation within a sentence. In this choice, a colon is correctly used after the main clause (&ldquo;The radial...Earth&rdquo;) to introduce the complex series that follows. Furthermore, the comma after &ldquo;away&rdquo; is conventionally used to separate the supplementary phrase &ldquo;at 41 light-years away&rdquo; from the noun phrase it describes (&ldquo;the gas giant 55 Cancri d&rdquo;), the first item in the series.</p><p>Choice A is incorrect because placing a colon after &ldquo;away&rdquo; illogically separates the supplementary phrase &ldquo;at 41 light-years away&rdquo; from the noun phrase it describes (&ldquo;the gas giant 55 Cancri d&rdquo;) and attaches it to the main clause (&ldquo;The radial...away&rdquo;), resulting in a confusing and illogical sentence. Choice C is incorrect because a comma cannot be used in this way to mark the boundary between a main clause (&ldquo;The radial...Earth&rdquo;) and a complex series. Choice D is incorrect because it fails to mark the boundary between the main clause (&ldquo;The radial...Earth&rdquo;) and the complex series that follows with appropriate punctuation.</p>",
+    "externalid": "e904cc7f-71fb-43e2-92d1-6737d4fefaeb",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.629362+00:00",
+    "modified_time": "2026-09-13T17:10:07.629362+00:00"
+  }
+}

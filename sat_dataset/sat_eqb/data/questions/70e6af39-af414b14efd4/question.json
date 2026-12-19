@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "70e6af39",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Text Structure and Purpose",
+    "skill_code": "TSP",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "46bca004-2bd1-4ec8-8f5f-0f8fc9c80ecc",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601266,
+    "update_date": 1785434601266,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=70e6af39&external_id=46bca004-2bd1-4ec8-8f5f-0f8fc9c80ecc&domain=Craft+and+Structure&domain_code=CAS&skill_code=TSP&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>To produce <em>batik</em>, an Indonesian textile that originated as early as the 6th century CE, an artist creates patterns on fabric by skillfully applying wax to the surface and then dyeing it. Traditionally, the artist draws on the cloth using a canting, a pen-shaped tool that applies wax in fine lines or dots. To expedite this laborious process, the cap, a copper stamp that applies preset wax patterns, was introduced. Although the cap made the process of producing batiks much quicker, the canting is often preferred because it results in unique pieces.</p>",
+    "stem_html": "<p>Which choice best describes the overall structure of the text?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>It introduces a traditional type of textile, suggests that it is a variation of an even older type of textile, and then explains a significant difference in how those types of textiles are produced.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>It establishes how a textile production technique originated, indicates how the technique has changed over time, and then suggests that renewed interest in the original technique is growing.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>It presents a method of textile production, identifies two approaches to that method, and then addresses the relative advantage of each approach.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>It conveys admiration of a certain style of textile, emphasizes the level of skill needed to produce the textile, and then urges broader recognition of the skill involved in producing the textile.</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer because it most accurately describes the overall structure of the text. The text begins by describing batik fabric and the method for producing it—designs are applied in wax on the fabric, after which the fabric is dyed. The text then indicates that a “canting” (a pen-shaped tool) is traditionally used to apply the wax finely in lines or dots, and that “the cap” (a copper stamp of an entire pattern) is another, faster way to apply the wax design. Finally, the text states that the cap has the advantage of making batik production quicker, whereas a canting tends to produce a more unique design, which often makes a batik created using a canting more desirable than a mass-produced one. Thus, the text presents a method of textile production, identifies two approaches to that method, and addresses the relative advantage of each approach.</p><p>Choice A is incorrect. Although the text describes making the textile batik with a canting and with the cap, both approaches are for making the same type of textile (batik). No other type of textile is mentioned in the text. Choice B is incorrect. Although the text indicates when batik originated (perhaps the 6th century CE), it doesn’t describe how it originated. And although the text indicates that a batik created using a canting “is often preferred” over mass-produced batiks, nothing in the text suggests that this preference is a recent trend. Choice D is incorrect. Although the text indicates that the batik artists “skillfully” apply the wax designs that create the batik patterns, the overall discussion in the text describes factual aspects of the process of batik production without seeming to advocate for greater recognition of the art form.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601266,
+    "pPcc": "SAT#CAS",
+    "questionId": "70e6af39",
+    "skill_cd": "TSP",
+    "child_name": "OSP-127-TSP-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Text Structure and Purpose",
+    "createDate": 1785434601266,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "46bca004-2bd1-4ec8-8f5f-0f8fc9c80ecc",
+    "primary_class_cd": "CAS",
+    "uId": "4be55f34-b2f3-41ba-bcc2-7efc8945b74d",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the overall structure of the text?</p>",
+    "stimulus": "<p>To produce <em>batik</em>, an Indonesian textile that originated as early as the 6th century CE, an artist creates patterns on fabric by skillfully applying wax to the surface and then dyeing it. Traditionally, the artist draws on the cloth using a canting, a pen-shaped tool that applies wax in fine lines or dots. To expedite this laborious process, the cap, a copper stamp that applies preset wax patterns, was introduced. Although the cap made the process of producing batiks much quicker, the canting is often preferred because it results in unique pieces.</p>",
+    "keys": [
+      "031407ce-a8a9-41a0-a2ab-54e6dfcb4966"
+    ],
+    "answerOptions": [
+      {
+        "id": "a0b120c3-8389-4290-99d7-efe28f9a30ee",
+        "content": "<p>It introduces a traditional type of textile, suggests that it is a variation of an even older type of textile, and then explains a significant difference in how those types of textiles are produced.</p>"
+      },
+      {
+        "id": "fc48db54-537e-4a60-afdb-7f6666e74684",
+        "content": "<p>It establishes how a textile production technique originated, indicates how the technique has changed over time, and then suggests that renewed interest in the original technique is growing.</p>"
+      },
+      {
+        "id": "031407ce-a8a9-41a0-a2ab-54e6dfcb4966",
+        "content": "<p>It presents a method of textile production, identifies two approaches to that method, and then addresses the relative advantage of each approach.</p>"
+      },
+      {
+        "id": "48fbc2df-ecc8-4c65-9eb0-9221ced0ae8a",
+        "content": "<p>It conveys admiration of a certain style of textile, emphasizes the level of skill needed to produce the textile, and then urges broader recognition of the skill involved in producing the textile.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most accurately describes the overall structure of the text. The text begins by describing batik fabric and the method for producing it&mdash;designs are applied in wax on the fabric, after which the fabric is dyed. The text then indicates that a &ldquo;canting&rdquo; (a pen-shaped tool) is traditionally used to apply the wax finely in lines or dots, and that &ldquo;the cap&rdquo; (a copper stamp of an entire pattern) is another, faster way to apply the wax design. Finally, the text states that the cap has the advantage of making batik production quicker, whereas a canting tends to produce a more unique design, which often makes a batik created using a canting more desirable than a mass-produced one. Thus, the text presents a method of textile production, identifies two approaches to that method, and addresses the relative advantage of each approach.</p><p>Choice A is incorrect. Although the text describes making the textile batik with a canting and with the cap, both approaches are for making the same type of textile (batik). No other type of textile is mentioned in the text. Choice B is incorrect. Although the text indicates when batik originated (perhaps the 6th century CE), it doesn&rsquo;t describe how it originated. And although the text indicates that a batik created using a canting &ldquo;is often preferred&rdquo; over mass-produced batiks, nothing in the text suggests that this preference is a recent trend. Choice D is incorrect. Although the text indicates that the batik artists &ldquo;skillfully&rdquo; apply the wax designs that create the batik patterns, the overall discussion in the text describes factual aspects of the process of batik production without seeming to advocate for greater recognition of the art form.</p>",
+    "externalid": "46bca004-2bd1-4ec8-8f5f-0f8fc9c80ecc",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice best describes the overall structure of the text?</p>",
+    "stimulus": "<p>To produce <em>batik</em>, an Indonesian textile that originated as early as the 6th century CE, an artist creates patterns on fabric by skillfully applying wax to the surface and then dyeing it. Traditionally, the artist draws on the cloth using a canting, a pen-shaped tool that applies wax in fine lines or dots. To expedite this laborious process, the cap, a copper stamp that applies preset wax patterns, was introduced. Although the cap made the process of producing batiks much quicker, the canting is often preferred because it results in unique pieces.</p>",
+    "keys": [
+      "031407ce-a8a9-41a0-a2ab-54e6dfcb4966"
+    ],
+    "answerOptions": [
+      {
+        "id": "a0b120c3-8389-4290-99d7-efe28f9a30ee",
+        "content": "<p>It introduces a traditional type of textile, suggests that it is a variation of an even older type of textile, and then explains a significant difference in how those types of textiles are produced.</p>"
+      },
+      {
+        "id": "fc48db54-537e-4a60-afdb-7f6666e74684",
+        "content": "<p>It establishes how a textile production technique originated, indicates how the technique has changed over time, and then suggests that renewed interest in the original technique is growing.</p>"
+      },
+      {
+        "id": "031407ce-a8a9-41a0-a2ab-54e6dfcb4966",
+        "content": "<p>It presents a method of textile production, identifies two approaches to that method, and then addresses the relative advantage of each approach.</p>"
+      },
+      {
+        "id": "48fbc2df-ecc8-4c65-9eb0-9221ced0ae8a",
+        "content": "<p>It conveys admiration of a certain style of textile, emphasizes the level of skill needed to produce the textile, and then urges broader recognition of the skill involved in producing the textile.</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer because it most accurately describes the overall structure of the text. The text begins by describing batik fabric and the method for producing it&mdash;designs are applied in wax on the fabric, after which the fabric is dyed. The text then indicates that a &ldquo;canting&rdquo; (a pen-shaped tool) is traditionally used to apply the wax finely in lines or dots, and that &ldquo;the cap&rdquo; (a copper stamp of an entire pattern) is another, faster way to apply the wax design. Finally, the text states that the cap has the advantage of making batik production quicker, whereas a canting tends to produce a more unique design, which often makes a batik created using a canting more desirable than a mass-produced one. Thus, the text presents a method of textile production, identifies two approaches to that method, and addresses the relative advantage of each approach.</p><p>Choice A is incorrect. Although the text describes making the textile batik with a canting and with the cap, both approaches are for making the same type of textile (batik). No other type of textile is mentioned in the text. Choice B is incorrect. Although the text indicates when batik originated (perhaps the 6th century CE), it doesn&rsquo;t describe how it originated. And although the text indicates that a batik created using a canting &ldquo;is often preferred&rdquo; over mass-produced batiks, nothing in the text suggests that this preference is a recent trend. Choice D is incorrect. Although the text indicates that the batik artists &ldquo;skillfully&rdquo; apply the wax designs that create the batik patterns, the overall discussion in the text describes factual aspects of the process of batik production without seeming to advocate for greater recognition of the art form.</p>",
+    "externalid": "46bca004-2bd1-4ec8-8f5f-0f8fc9c80ecc",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.015622+00:00",
+    "modified_time": "2026-09-13T17:10:06.015622+00:00"
+  }
+}

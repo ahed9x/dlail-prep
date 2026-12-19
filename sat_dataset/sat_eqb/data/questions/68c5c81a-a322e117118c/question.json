@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "question_id": "68c5c81a",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Algebra",
+    "domain_code": "H",
+    "skill": "Linear inequalities in one or two variables",
+    "skill_code": "H.E.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "4ab12ef2-53a0-47fe-ac2b-2bb21f21eb96",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1755117017718,
+    "update_date": 1755117017718,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=68c5c81a&external_id=4ab12ef2-53a0-47fe-ac2b-2bb21f21eb96&domain=Algebra&domain_code=H&skill_code=H.E.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: center;\"><math alttext=\"11 x plus 14 y less than or equals 115\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>≤</mo><mn>115</mn></math></p>\n<p style=\"text-align: left;\">Anthony will spend at most <math alttext=\"dollar sign 115\"><mo>$</mo><mn>115</mn></math> to purchase <math alttext=\"x\"><mi>x</mi>\n</math> small cheese pizzas and <math alttext=\"y\"><mi>y</mi>\n</math> large cheese pizzas for a team dinner. The given inequality represents this situation. Which of the following is the best interpretation of <math alttext=\"14 y\"><mrow>\n<mn>14</mn>\n<mi>y</mi>\n</mrow>\n</math> in this context?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each large cheese pizza</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each small cheese pizza</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on large cheese pizzas</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on small cheese pizzas</p>"
+      }
+    ],
+    "rationale_html": "<p style=\"text-align: left;\">Choice C is correct. It's given that Anthony will spend at most <math alttext=\"dollar sign 115\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mo>$</mo><mn>115</mn></math> to purchase <math alttext=\"x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>x</mi></math> small cheese pizzas and <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> large cheese pizzas. In the inequality <math alttext=\"11 x plus 14 y less than or equals 115\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>≤</mo><mn>115</mn></math><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;\">, <math alttext=\"y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mi>y</mi></math> represents the number of large cheese pizzas that Anthony will purchase. This means the coefficient <math alttext=\"14\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn></math> represents the amount, in dollars, Anthony will spend on each large cheese pizza. Therefore, the best interpretation of <math alttext=\"14 y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn><mi>y</mi></math> in this context is the total amount, in dollars, Anthony will spend on large cheese pizzas.</span></p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the best interpretation of <math alttext=\"14\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn></math>, not <math alttext=\"14 y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math alttext=\"11\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>11</mn></math>, not <math alttext=\"14 y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the best interpretation of <math alttext=\"11 x\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>11</mn><mi>x</mi></math>, not <math alttext=\"14 y\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><mn>14</mn><mi>y</mi></math>.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1755117017718,
+    "pPcc": "SAT#H",
+    "questionId": "68c5c81a",
+    "skill_cd": "H.E.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Linear inequalities in one or two variables",
+    "createDate": 1755117017718,
+    "program": "SAT",
+    "primary_class_cd_desc": "Algebra",
+    "ibn": "",
+    "external_id": "4ab12ef2-53a0-47fe-ac2b-2bb21f21eb96",
+    "primary_class_cd": "H",
+    "uId": "ba8c10d8-37f6-487e-bb9d-f1f1505e5e48",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"11 x plus 14 y less than or equals 115\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>&#8804;</mo><mn>115</mn></math></p>\n<p style=\"text-align: left;\">Anthony will spend at most <math alttext=\"dollar sign 115\"><mo>$</mo><mn>115</mn></math> to purchase <math alttext=\"x\"><mi>x</mi>\n</math> small cheese pizzas and <math alttext=\"y\"><mi>y</mi>\n</math> large cheese pizzas for a team dinner. The given inequality represents this situation. Which of the following is the best interpretation of <math alttext=\"14 y\"><mrow>\n\t<mn>14</mn>\n\t<mi>y</mi>\n</mrow>\n</math> in this context?</p>",
+    "keys": [
+      "66ae8993-e3f9-4ec5-843f-c17baf5541d5"
+    ],
+    "answerOptions": [
+      {
+        "id": "8a5f98dc-cda2-4168-bef0-b0abf6dfb737",
+        "content": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each large cheese pizza</p>"
+      },
+      {
+        "id": "773e4e8e-a041-425d-9c26-38752fe563e3",
+        "content": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each small cheese pizza</p>"
+      },
+      {
+        "id": "66ae8993-e3f9-4ec5-843f-c17baf5541d5",
+        "content": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on large cheese pizzas</p>"
+      },
+      {
+        "id": "9640a8f7-bd79-41c1-9226-1a6f798b1d1e",
+        "content": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on small cheese pizzas</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that Anthony will spend at most <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"dollar sign 115\"><mo>$</mo><mn>115</mn></math> to purchase <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> small cheese pizzas and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> large cheese pizzas. In the inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11 x plus 14 y less than or equals 115\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>≤</mo><mn>115</mn></math><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;\">, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> represents the number of large cheese pizzas that Anthony will purchase. This means the coefficient <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14\"><mn>14</mn></math> represents the amount, in dollars, Anthony will spend on each large cheese pizza. Therefore, the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math> in this context is the total amount, in dollars, Anthony will spend on large cheese pizzas.</span></p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14\"><mn>14</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11\"><mn>11</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11 x\"><mn>11</mn><mi>x</mi></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>",
+    "externalid": "4ab12ef2-53a0-47fe-ac2b-2bb21f21eb96",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"11 x plus 14 y less than or equals 115\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>&#8804;</mo><mn>115</mn></math></p>\n<p style=\"text-align: left;\">Anthony will spend at most <math alttext=\"dollar sign 115\"><mo>$</mo><mn>115</mn></math> to purchase <math alttext=\"x\"><mi>x</mi>\n</math> small cheese pizzas and <math alttext=\"y\"><mi>y</mi>\n</math> large cheese pizzas for a team dinner. The given inequality represents this situation. Which of the following is the best interpretation of <math alttext=\"14 y\"><mrow>\n\t<mn>14</mn>\n\t<mi>y</mi>\n</mrow>\n</math> in this context?</p>",
+    "keys": [
+      "66ae8993-e3f9-4ec5-843f-c17baf5541d5"
+    ],
+    "answerOptions": [
+      {
+        "id": "8a5f98dc-cda2-4168-bef0-b0abf6dfb737",
+        "content": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each large cheese pizza</p>"
+      },
+      {
+        "id": "773e4e8e-a041-425d-9c26-38752fe563e3",
+        "content": "<p style=\"text-align: left;\">The amount, in dollars, Anthony will spend on each small cheese pizza</p>"
+      },
+      {
+        "id": "66ae8993-e3f9-4ec5-843f-c17baf5541d5",
+        "content": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on large cheese pizzas</p>"
+      },
+      {
+        "id": "9640a8f7-bd79-41c1-9226-1a6f798b1d1e",
+        "content": "<p style=\"text-align: left;\">The total amount, in dollars, Anthony will spend on small cheese pizzas</p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. It's given that Anthony will spend at most <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"dollar sign 115\"><mo>$</mo><mn>115</mn></math> to purchase <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"x\"><mi>x</mi></math> small cheese pizzas and <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> large cheese pizzas. In the inequality <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11 x plus 14 y less than or equals 115\"><mn>11</mn><mi>x</mi><mo>+</mo><mn>14</mn><mi>y</mi><mo>≤</mo><mn>115</mn></math><span style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;\">, <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"y\"><mi>y</mi></math> represents the number of large cheese pizzas that Anthony will purchase. This means the coefficient <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14\"><mn>14</mn></math> represents the amount, in dollars, Anthony will spend on each large cheese pizza. Therefore, the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math> in this context is the total amount, in dollars, Anthony will spend on large cheese pizzas.</span></p>\n<p style=\"text-align: left;\">Choice A is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14\"><mn>14</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11\"><mn>11</mn></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. This is the best interpretation of <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"11 x\"><mn>11</mn><mi>x</mi></math>, not <math xmlns=\"http://www.w3.org/1998/Math/MathML\" alttext=\"14 y\"><mn>14</mn><mi>y</mi></math>.</p>",
+    "externalid": "4ab12ef2-53a0-47fe-ac2b-2bb21f21eb96",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:13.072885+00:00",
+    "modified_time": "2026-09-13T17:09:13.072885+00:00"
+  }
+}

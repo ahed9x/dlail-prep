@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "15daaded",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "f77eff07-0533-4d61-aa46-dfd26af7c7a0",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601268,
+    "update_date": 1785434601268,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=15daaded&external_id=f77eff07-0533-4d61-aa46-dfd26af7c7a0&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deep-bodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum. </p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>authenticated by</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>habituated to</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>contemporary with</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>concentrated among</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it most logically completes the text’s discussion of the relationship between habitat latitude and body shape in saltwater fish species. In this context, “concentrated among” means largely confined to. The text sets up a contrast between tropical species, which are generally characterized by a single shape—deep-bodied forms—and polar and temperate species, which are “highly dispersed across the morphological spectrum” (meaning they exhibit a wide range of body shapes). This context supports the idea that tropical species are concentrated among deep-bodied physical forms—that is, largely confined to this single morphological category rather than spread across many.</p><p>Choice A is incorrect because saying that tropical species are “authenticated by,” or proven genuine by, deep-bodied physical forms wouldn’t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice B is incorrect because saying that tropical species are “habituated to,” or accustomed through repeated exposure to, deep-bodied physical forms wouldn’t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice C is incorrect because saying that tropical species are “contemporary with,” or existing at the same time as, deep-bodied physical forms indicates that the species exist at the same time as their body shapes do, which, if it is a meaningful statement at all, is at best trivially true and unrelated to the text’s discussion of the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601268,
+    "pPcc": "SAT#CAS",
+    "questionId": "15daaded",
+    "skill_cd": "WIC",
+    "child_name": "OSP-237-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601268,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "f77eff07-0533-4d61-aa46-dfd26af7c7a0",
+    "primary_class_cd": "CAS",
+    "uId": "28e75fc2-271e-43bf-8267-f46ef2b96e10",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deep-bodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum.&nbsp;</p>",
+    "keys": [
+      "fb2871d8-2ffd-46d2-87a9-b0bec76ab3ef"
+    ],
+    "answerOptions": [
+      {
+        "id": "19b506b7-452e-403d-a4e8-d31a1cd8a9ca",
+        "content": "<p>authenticated by</p>"
+      },
+      {
+        "id": "ab0b7826-d038-4c12-ba56-8308c5b80f74",
+        "content": "<p>habituated to</p>"
+      },
+      {
+        "id": "3c778d1a-0eae-4184-82a9-3c287b4eb4c5",
+        "content": "<p>contemporary with</p>"
+      },
+      {
+        "id": "fb2871d8-2ffd-46d2-87a9-b0bec76ab3ef",
+        "content": "<p>concentrated among</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the relationship between habitat latitude and body shape in saltwater fish species. In this context, &ldquo;concentrated among&rdquo; means largely confined to. The text sets up a contrast between tropical species, which are generally characterized by a single shape&mdash;deep-bodied forms&mdash;and polar and temperate species, which are &ldquo;highly dispersed across the morphological spectrum&rdquo; (meaning they exhibit a wide range of body shapes). This context supports the idea that tropical species are concentrated among deep-bodied physical forms&mdash;that is, largely confined to this single morphological category rather than spread across many.</p><p>Choice A is incorrect because saying that tropical species are &ldquo;authenticated by,&rdquo; or proven genuine by, deep-bodied physical forms wouldn&rsquo;t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice B is incorrect because saying that tropical species are &ldquo;habituated to,&rdquo; or accustomed through repeated exposure to, deep-bodied physical forms wouldn&rsquo;t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice C is incorrect because saying that tropical species are &ldquo;contemporary with,&rdquo; or existing at the same time as, deep-bodied physical forms indicates that the species exist at the same time as their body shapes do, which, if it is a meaningful statement at all, is at best trivially true and unrelated to the text&rsquo;s discussion of the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species.</p>",
+    "externalid": "f77eff07-0533-4d61-aa46-dfd26af7c7a0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>Among saltwater fish species, there is a clear association between habitat latitude and morphological variety. While tropical species are <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> deep-bodied physical forms (body shapes that are laterally compressed but vertically extended), polar and temperate species are highly dispersed across the morphological spectrum.&nbsp;</p>",
+    "keys": [
+      "fb2871d8-2ffd-46d2-87a9-b0bec76ab3ef"
+    ],
+    "answerOptions": [
+      {
+        "id": "19b506b7-452e-403d-a4e8-d31a1cd8a9ca",
+        "content": "<p>authenticated by</p>"
+      },
+      {
+        "id": "ab0b7826-d038-4c12-ba56-8308c5b80f74",
+        "content": "<p>habituated to</p>"
+      },
+      {
+        "id": "3c778d1a-0eae-4184-82a9-3c287b4eb4c5",
+        "content": "<p>contemporary with</p>"
+      },
+      {
+        "id": "fb2871d8-2ffd-46d2-87a9-b0bec76ab3ef",
+        "content": "<p>concentrated among</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it most logically completes the text&rsquo;s discussion of the relationship between habitat latitude and body shape in saltwater fish species. In this context, &ldquo;concentrated among&rdquo; means largely confined to. The text sets up a contrast between tropical species, which are generally characterized by a single shape&mdash;deep-bodied forms&mdash;and polar and temperate species, which are &ldquo;highly dispersed across the morphological spectrum&rdquo; (meaning they exhibit a wide range of body shapes). This context supports the idea that tropical species are concentrated among deep-bodied physical forms&mdash;that is, largely confined to this single morphological category rather than spread across many.</p><p>Choice A is incorrect because saying that tropical species are &ldquo;authenticated by,&rdquo; or proven genuine by, deep-bodied physical forms wouldn&rsquo;t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice B is incorrect because saying that tropical species are &ldquo;habituated to,&rdquo; or accustomed through repeated exposure to, deep-bodied physical forms wouldn&rsquo;t make sense. Instead, the text describes the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species. Choice C is incorrect because saying that tropical species are &ldquo;contemporary with,&rdquo; or existing at the same time as, deep-bodied physical forms indicates that the species exist at the same time as their body shapes do, which, if it is a meaningful statement at all, is at best trivially true and unrelated to the text&rsquo;s discussion of the typical morphology (body shape) of tropical fish species and how that differs from the typical morphologies of polar and temperate fish species.</p>",
+    "externalid": "f77eff07-0533-4d61-aa46-dfd26af7c7a0",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.938970+00:00",
+    "modified_time": "2026-09-13T17:10:05.938970+00:00"
+  }
+}

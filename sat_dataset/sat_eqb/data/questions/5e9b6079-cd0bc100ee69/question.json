@@ -1,0 +1,135 @@
+{
+  "metadata": {
+    "question_id": "5e9b6079",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Algebra",
+    "domain_code": "H",
+    "skill": "Systems of two linear equations in two variables",
+    "skill_code": "H.D.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "060e402c-37f7-47bb-8481-4930b50fde96",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434603429,
+    "update_date": 1785434603429,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Math&question_id=5e9b6079&external_id=060e402c-37f7-47bb-8481-4930b50fde96&domain=Algebra&domain_code=H&skill_code=H.D.&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p style=\"text-align: center;\"><math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math></p>\n<p>One of the equations in a system of two linear equations is given. The system has no solution. Which equation could be the second equation in the system?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p><math alttext=\"minus 21 x plus y equals 54\"><mrow>\n<mrow>\n<mrow>\n<mo>-</mo>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mi>y</mi>\n</mrow>\n<mo>=</mo>\n<mn>54</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p><math alttext=\"minus 21 x plus y equals 18\"><mrow>\n<mrow>\n<mrow>\n<mo>-</mo>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mi>y</mi>\n</mrow>\n<mo>=</mo>\n<mn>18</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p><math alttext=\"minus 7 x plus y equals 21\"><mrow>\n<mrow>\n<mrow>\n<mo>-</mo>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mi>y</mi>\n</mrow>\n<mo>=</mo>\n<mn>21</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p><math alttext=\"minus 7 x plus y equals 18\"><mrow>\n<mrow>\n<mrow>\n<mo>-</mo>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mi>y</mi>\n</mrow>\n<mo>=</mo>\n<mn>18</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "rationale_html": "<p style=\"text-align: left;\">Choice C is correct. A system of two linear equations in two variables, <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>, has no solution if the graphs of the equations in the <em>xy</em>-plane are two distinct and parallel lines, which don't intersect. Two lines in the <em>xy</em>-plane are distinct and parallel if their slopes are the same and the <em>y</em>-coordinates of their <em>y</em>-intercepts are different. A linear equation can be written in slope-intercept form, <math alttext=\"y equals m x plus b\"><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope of the line in the <em>xy</em>-plane and <math alttext=\"b\"><mi>b</mi>\n</math> is the <em>y</em>-coordinate of the <em>y</em>-intercept. Choice C can be written in slope-intercept form by adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of the equation, which gives <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> are each <math alttext=\"7\"><mn>7</mn>\n</math>, and the values of <math alttext=\"b\"><mi>b</mi>\n</math> are <math alttext=\"18\"><mn>18</mn>\n</math> and <math alttext=\"21\"><mn>21</mn>\n</math>, respectively. Since the slopes of these lines are the same and the <em>y</em>-coordinates of the <em>y</em>-intercepts are different, it follows that choice C could be the second equation in the system.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. Adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. Since this equation is the same as the given equation, these two lines are not distinct. Therefore, the corresponding system of equations has infinitely many solutions.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434603429,
+    "pPcc": "SAT#H",
+    "questionId": "5e9b6079",
+    "skill_cd": "H.D.",
+    "child_name": "H.D.5XP062CH006",
+    "score_band_range_cd": 6,
+    "skill_desc": "Systems of two linear equations in two variables",
+    "createDate": 1785434603429,
+    "program": "SAT",
+    "primary_class_cd_desc": "Algebra",
+    "ibn": "",
+    "external_id": "060e402c-37f7-47bb-8481-4930b50fde96",
+    "primary_class_cd": "H",
+    "uId": "63000415-7899-44d3-8dd1-bb4246700e0c",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y equals 7 x plus 18\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>18</mn>\n\t</mrow>\n</mrow>\n</math></p>\n<p>One of the equations in a system of two linear equations is given. The system has no solution. Which equation could be the second equation in the system?</p>",
+    "keys": [
+      "698eb283-1bca-4404-98d6-ec20b61824b1"
+    ],
+    "answerOptions": [
+      {
+        "id": "f35f7462-713e-4595-a9f5-498f81775fa9",
+        "content": "<p><math alttext=\"minus 21 x plus y equals 54\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>21</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>54</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "c747e1ab-ed9c-4828-b807-4c8d9e51442d",
+        "content": "<p><math alttext=\"minus 21 x plus y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>21</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "698eb283-1bca-4404-98d6-ec20b61824b1",
+        "content": "<p><math alttext=\"minus 7 x plus y equals 21\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>21</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "b72b9ca1-f361-4c7c-b21d-fcd27f967e43",
+        "content": "<p><math alttext=\"minus 7 x plus y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. A system of two linear equations in two variables, <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>, has no solution if the graphs of the equations in the <em>xy</em>-plane are two distinct and parallel lines, which don't intersect. Two lines in the <em>xy</em>-plane are distinct and parallel if their slopes are the same and the <em>y</em>-coordinates of their <em>y</em>-intercepts are different. A linear equation can be written in slope-intercept form, <math alttext=\"y equals m x plus b\"><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope of the line in the <em>xy</em>-plane and <math alttext=\"b\"><mi>b</mi>\n</math> is the <em>y</em>-coordinate of the <em>y</em>-intercept. Choice C can be written in slope-intercept form by adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of the equation, which gives <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> are each <math alttext=\"7\"><mn>7</mn>\n</math>, and the values of <math alttext=\"b\"><mi>b</mi>\n</math> are <math alttext=\"18\"><mn>18</mn>\n</math> and <math alttext=\"21\"><mn>21</mn>\n</math>, respectively. Since the slopes of these lines are the same and the <em>y</em>-coordinates of the <em>y</em>-intercepts are different, it follows that choice C could be the second equation in the system.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. Adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. Since this equation is the same as the given equation, these two lines are not distinct. Therefore, the corresponding system of equations has infinitely many solutions.</p>",
+    "externalid": "060e402c-37f7-47bb-8481-4930b50fde96",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p style=\"text-align: center;\"><math alttext=\"y equals 7 x plus 18\"><mrow>\n\t<mi>y</mi>\n\t<mo>=</mo>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mn>18</mn>\n\t</mrow>\n</mrow>\n</math></p>\n<p>One of the equations in a system of two linear equations is given. The system has no solution. Which equation could be the second equation in the system?</p>",
+    "keys": [
+      "698eb283-1bca-4404-98d6-ec20b61824b1"
+    ],
+    "answerOptions": [
+      {
+        "id": "f35f7462-713e-4595-a9f5-498f81775fa9",
+        "content": "<p><math alttext=\"minus 21 x plus y equals 54\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>21</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>54</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "c747e1ab-ed9c-4828-b807-4c8d9e51442d",
+        "content": "<p><math alttext=\"minus 21 x plus y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>21</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "698eb283-1bca-4404-98d6-ec20b61824b1",
+        "content": "<p><math alttext=\"minus 7 x plus y equals 21\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>21</mn>\n</mrow>\n</math></p>"
+      },
+      {
+        "id": "b72b9ca1-f361-4c7c-b21d-fcd27f967e43",
+        "content": "<p><math alttext=\"minus 7 x plus y equals 18\"><mrow>\n\t<mrow>\n\t\t<mrow>\n\t\t\t<mo>-</mo>\n\t\t\t<mn>7</mn>\n\t\t\t<mi>x</mi>\n\t\t</mrow>\n\t\t<mo>+</mo>\n\t\t<mi>y</mi>\n\t</mrow>\n\t<mo>=</mo>\n\t<mn>18</mn>\n</mrow>\n</math></p>"
+      }
+    ],
+    "rationale": "<p style=\"text-align: left;\">Choice C is correct. A system of two linear equations in two variables, <math alttext=\"x\"><mi>x</mi>\n</math> and <math alttext=\"y\"><mi>y</mi>\n</math>, has no solution if the graphs of the equations in the <em>xy</em>-plane are two distinct and parallel lines, which don't intersect. Two lines in the <em>xy</em>-plane are distinct and parallel if their slopes are the same and the <em>y</em>-coordinates of their <em>y</em>-intercepts are different. A linear equation can be written in slope-intercept form, <math alttext=\"y equals m x plus b\"><mi>y</mi><mo>=</mo><mi>m</mi><mi>x</mi><mo>+</mo><mi>b</mi></math>, where <math alttext=\"m\"><mi>m</mi>\n</math> is the slope of the line in the <em>xy</em>-plane and <math alttext=\"b\"><mi>b</mi>\n</math> is the <em>y</em>-coordinate of the <em>y</em>-intercept. Choice C can be written in slope-intercept form by adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of the equation, which gives <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 7 x plus 21\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>21</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> are each <math alttext=\"7\"><mn>7</mn>\n</math>, and the values of <math alttext=\"b\"><mi>b</mi>\n</math> are <math alttext=\"18\"><mn>18</mn>\n</math> and <math alttext=\"21\"><mn>21</mn>\n</math>, respectively. Since the slopes of these lines are the same and the <em>y</em>-coordinates of the <em>y</em>-intercepts are different, it follows that choice C could be the second equation in the system.</p>\n<p style=\"text-align: left;\">Choice A is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 54\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>54</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice B is incorrect. Adding <math alttext=\"21 x\"><mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. In the equations <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math> and <math alttext=\"y equals 21 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>21</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>, the values of <math alttext=\"m\"><mi>m</mi>\n</math> aren't equal, so the slopes of these lines are different. Therefore, these two lines intersect and the corresponding system of equations has one solution.</p>\n<p style=\"text-align: left;\">Choice D is incorrect. Adding <math alttext=\"7 x\"><mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n</math> to both sides of this equation gives <math alttext=\"y equals 7 x plus 18\"><mrow>\n<mi>y</mi>\n<mo>=</mo>\n<mrow>\n<mrow>\n<mn>7</mn>\n<mi>x</mi>\n</mrow>\n<mo>+</mo>\n<mn>18</mn>\n</mrow>\n</mrow>\n</math>. Since this equation is the same as the given equation, these two lines are not distinct. Therefore, the corresponding system of equations has infinitely many solutions.</p>",
+    "externalid": "060e402c-37f7-47bb-8481-4930b50fde96",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:07.178899+00:00",
+    "modified_time": "2026-09-13T17:09:07.178899+00:00"
+  }
+}

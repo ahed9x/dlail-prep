@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "2903668a",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": "5b18343d-bb14-442d-a3c3-8d74851bbddb",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601269,
+    "update_date": 1785434601269,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=2903668a&external_id=5b18343d-bb14-442d-a3c3-8d74851bbddb&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>The interiors of many temples in the ancient Middle East needed to satisfy a precise set of acoustic demands: the sounds of chants and hymns should travel with clarity, while profound silences should be fully felt and appreciated. In a research paper, a student claims that the users of one such temple were aware of how the materials that were used within the structure could affect sound quality and that they deliberately applied this knowledge to influence how sound was experienced in the space.</p>",
+    "stem_html": "<p>Which quotation from a work by a historian would most directly support the student’s claim?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>“Many researchers believe that the central chamber of the temple had a high ceiling, a feature that has since become essential to the acoustic design of modern concert halls.”</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>“The innermost room of the temple was likely among the quietest spaces in the interior of the temple.”</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>“The acoustic environment of the temple was best suited for music that eschewed ornamentation in favor of simple melodies, harmonies, and rhythms.”</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>“During special occasions, curtains were placed inside the temple to minimize reverberation and confine the sound to designated locations.”</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice D is the best answer because it provides a quotation that would most directly support the student’s claim that the temple’s users were aware of how materials used in the temple affected sound and deliberately applied that knowledge to shape the sonic experience of people in the space. The quotation indicates that curtains would, at times, be installed specifically “to minimize reverberation and confine the sound,” thereby illustrating that the users of the temple had knowledge of the acoustic properties of materials within the temple (how curtains dampen sound) and employed this knowledge to affect the experience of sound within the space.</p><p>Choice A is incorrect. Although the quotation describes a feature of the temple’s structure (the high ceiling), it makes no mention of the materials used, the materials’ acoustic properties, or temple users’ awareness of how materials impact sound quality. Choice B is incorrect because it doesn’t address any materials that were used in the temple, let alone their acoustic properties or temple users’ awareness of how materials impact sound quality. Choice C is incorrect because it doesn’t address any materials that were used in the temple, let alone their acoustic properties or temple users’ awareness of how materials impact sound quality.</p>",
+    "correct_answers": [
+      "D"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601269,
+    "pPcc": "SAT#INI",
+    "questionId": "2903668a",
+    "skill_cd": "COE",
+    "child_name": "OSP-445-TXT-P01CH001",
+    "score_band_range_cd": 6,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601269,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "5b18343d-bb14-442d-a3c3-8d74851bbddb",
+    "primary_class_cd": "INI",
+    "uId": "050bb3fc-b9dd-4fdc-91b1-01a5022025a2",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which quotation from a work by a historian would most directly support the student&rsquo;s claim?</p>",
+    "stimulus": "<p>The interiors of many temples in the ancient Middle East needed to satisfy a precise set of acoustic demands: the sounds of chants and hymns should travel with clarity, while profound silences should be fully felt and appreciated. In a research paper, a student claims that the users of one such temple were aware of how the materials that were used within the structure could affect sound quality and that they deliberately applied this knowledge to influence how sound was experienced in the space.</p>",
+    "keys": [
+      "134e447c-6a60-4b1a-a709-83bf30fced9a"
+    ],
+    "answerOptions": [
+      {
+        "id": "657d5919-7e48-4999-8ea4-fdcad350be4e",
+        "content": "<p>&ldquo;Many researchers believe that the central chamber of the temple had a high ceiling, a feature that has since become essential to the acoustic design of modern concert halls.&rdquo;</p>"
+      },
+      {
+        "id": "00fa6e7e-22cf-434e-97a1-be92118e903b",
+        "content": "<p>&ldquo;The innermost room of the temple was likely among the quietest spaces in the interior of the temple.&rdquo;</p>"
+      },
+      {
+        "id": "f0ab4668-618c-488a-8a5c-accb6a1dd867",
+        "content": "<p>&ldquo;The acoustic environment of the temple was best suited for music that eschewed ornamentation in favor of simple melodies, harmonies, and rhythms.&rdquo;</p>"
+      },
+      {
+        "id": "134e447c-6a60-4b1a-a709-83bf30fced9a",
+        "content": "<p>&ldquo;During special occasions, curtains were placed inside the temple to minimize reverberation and confine the sound to designated locations.&rdquo;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it provides a quotation that would most directly support the student&rsquo;s claim that the temple&rsquo;s users were aware of how materials used in the temple affected sound and deliberately applied that knowledge to shape the sonic experience of people in the space. The quotation indicates that curtains would, at times, be installed specifically &ldquo;to minimize reverberation and confine the sound,&rdquo; thereby illustrating that the users of the temple had knowledge of the acoustic properties of materials within the temple (how curtains dampen sound) and employed this knowledge to affect the experience of sound within the space.</p><p>Choice A is incorrect. Although the quotation describes a feature of the temple&rsquo;s structure (the high ceiling), it makes no mention of the materials used, the materials&rsquo; acoustic properties, or temple users&rsquo; awareness of how materials impact sound quality. Choice B is incorrect because it doesn&rsquo;t address any materials that were used in the temple, let alone their acoustic properties or temple users&rsquo; awareness of how materials impact sound quality. Choice C is incorrect because it doesn&rsquo;t address any materials that were used in the temple, let alone their acoustic properties or temple users&rsquo; awareness of how materials impact sound quality.</p>",
+    "externalid": "5b18343d-bb14-442d-a3c3-8d74851bbddb",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which quotation from a work by a historian would most directly support the student&rsquo;s claim?</p>",
+    "stimulus": "<p>The interiors of many temples in the ancient Middle East needed to satisfy a precise set of acoustic demands: the sounds of chants and hymns should travel with clarity, while profound silences should be fully felt and appreciated. In a research paper, a student claims that the users of one such temple were aware of how the materials that were used within the structure could affect sound quality and that they deliberately applied this knowledge to influence how sound was experienced in the space.</p>",
+    "keys": [
+      "134e447c-6a60-4b1a-a709-83bf30fced9a"
+    ],
+    "answerOptions": [
+      {
+        "id": "657d5919-7e48-4999-8ea4-fdcad350be4e",
+        "content": "<p>&ldquo;Many researchers believe that the central chamber of the temple had a high ceiling, a feature that has since become essential to the acoustic design of modern concert halls.&rdquo;</p>"
+      },
+      {
+        "id": "00fa6e7e-22cf-434e-97a1-be92118e903b",
+        "content": "<p>&ldquo;The innermost room of the temple was likely among the quietest spaces in the interior of the temple.&rdquo;</p>"
+      },
+      {
+        "id": "f0ab4668-618c-488a-8a5c-accb6a1dd867",
+        "content": "<p>&ldquo;The acoustic environment of the temple was best suited for music that eschewed ornamentation in favor of simple melodies, harmonies, and rhythms.&rdquo;</p>"
+      },
+      {
+        "id": "134e447c-6a60-4b1a-a709-83bf30fced9a",
+        "content": "<p>&ldquo;During special occasions, curtains were placed inside the temple to minimize reverberation and confine the sound to designated locations.&rdquo;</p>"
+      }
+    ],
+    "rationale": "<p>Choice D is the best answer because it provides a quotation that would most directly support the student&rsquo;s claim that the temple&rsquo;s users were aware of how materials used in the temple affected sound and deliberately applied that knowledge to shape the sonic experience of people in the space. The quotation indicates that curtains would, at times, be installed specifically &ldquo;to minimize reverberation and confine the sound,&rdquo; thereby illustrating that the users of the temple had knowledge of the acoustic properties of materials within the temple (how curtains dampen sound) and employed this knowledge to affect the experience of sound within the space.</p><p>Choice A is incorrect. Although the quotation describes a feature of the temple&rsquo;s structure (the high ceiling), it makes no mention of the materials used, the materials&rsquo; acoustic properties, or temple users&rsquo; awareness of how materials impact sound quality. Choice B is incorrect because it doesn&rsquo;t address any materials that were used in the temple, let alone their acoustic properties or temple users&rsquo; awareness of how materials impact sound quality. Choice C is incorrect because it doesn&rsquo;t address any materials that were used in the temple, let alone their acoustic properties or temple users&rsquo; awareness of how materials impact sound quality.</p>",
+    "externalid": "5b18343d-bb14-442d-a3c3-8d74851bbddb",
+    "correct_answer": [
+      "D"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170038Z-ddbc0d02",
+    "modified_run_id": "20260913T170038Z-ddbc0d02",
+    "create_time": "2026-09-13T17:00:40.344197+00:00",
+    "modified_time": "2026-09-13T17:00:40.344197+00:00"
+  }
+}

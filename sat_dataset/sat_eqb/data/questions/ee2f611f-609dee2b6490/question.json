@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "question_id": "ee2f611f",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Math",
+    "test_id": 2,
+    "domain": "Algebra",
+    "domain_code": "H",
+    "skill": "Linear inequalities in one or two variables",
+    "skill_code": "H.E.",
+    "difficulty": "Hard",
+    "score_band_range": 6,
+    "external_id": null,
+    "ibn": "05431-DC",
+    "program": "SAT",
+    "create_date": 1691007959629,
+    "update_date": 1691007959629,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/results?assessment=SAT&test=Math&question_id=ee2f611f&ibn=05431-DC&domain=Algebra&domain_code=H&skill_code=H.E.&difficulty=Hard"
+  },
+  "source": "legacy",
+  "content": {
+    "prompt_html": "",
+    "stem_html": "<p class=\"stem_paragraph\">A local transit company sells a monthly pass for $95 that allows an unlimited number of trips of any length. Tickets for individual trips cost $1.50, $2.50, or $3.50, depending on the length of the trip. What is the minimum number of trips per month for which a monthly pass could cost less than purchasing individual tickets for trips? </p>\n",
+    "answer_options": [],
+    "rationale_html": "<p>The correct answer is 28. The minimum number of individual trips for which the cost of the monthly pass is less than the cost of individual tickets can be found by assuming the maximum cost of the individual tickets, $3.50. If <span class=\"italic\">n</span> tickets costing $3.50 each are purchased in one month, the inequality 95 &lt; 3.50<span class=\"italic\">n</span> represents this situation. Dividing both sides of the inequality by 3.50 yields 27.14 &lt; <span class=\"italic\">n</span>, which is equivalent to <span class=\"italic\">n</span> &gt; 27.14. Since only a whole number of tickets can be purchased, it follows that 28 is the minimum number of trips. </p>\n",
+    "correct_answers": [
+      "28"
+    ],
+    "question_type": "SPR"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959629,
+    "pPcc": "SAT#H",
+    "questionId": "ee2f611f",
+    "skill_cd": "H.E.",
+    "score_band_range_cd": 6,
+    "skill_desc": "Linear inequalities in one or two variables",
+    "createDate": 1691007959629,
+    "program": "SAT",
+    "primary_class_cd_desc": "Algebra",
+    "ibn": "05431-DC",
+    "external_id": null,
+    "primary_class_cd": "H",
+    "uId": "3a44696a-85f9-431a-922c-6dcb85759512",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "item_id": "05431-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">A local transit company sells a monthly pass for $95 that allows an unlimited number of trips of any length. Tickets for individual trips cost $1.50, $2.50, or $3.50, depending on the length of the trip. What is the minimum number of trips per&nbsp;month for which a monthly pass could cost less than purchasing individual tickets for&nbsp;trips? </p>\n",
+    "answer": {
+      "style": "SPR",
+      "rationale": "<p>The correct answer is 28. The minimum number of individual trips for which the cost of the monthly pass is less than the cost of&nbsp;individual tickets can be found by assuming the maximum cost of the individual tickets, $3.50. If <span class=\"italic\">n</span>&nbsp;tickets costing $3.50 each are purchased in one month, the inequality 95 &lt; 3.50<span class=\"italic\">n</span> represents this situation. Dividing both sides of the inequality by 3.50 yields 27.14 &lt; <span class=\"italic\">n</span>, which is equivalent to <span class=\"italic\">n</span> &gt; 27.14. Since only a whole number of tickets can be purchased, it follows that 28 is the minimum number of trips.&nbsp;</p>\n"
+    }
+  },
+  "raw_payload": {
+    "item_id": "05431-DC",
+    "section": "Math",
+    "prompt": "<p class=\"stem_paragraph \">A local transit company sells a monthly pass for $95 that allows an unlimited number of trips of any length. Tickets for individual trips cost $1.50, $2.50, or $3.50, depending on the length of the trip. What is the minimum number of trips per&nbsp;month for which a monthly pass could cost less than purchasing individual tickets for&nbsp;trips? </p>\n",
+    "answer": {
+      "style": "SPR",
+      "rationale": "<p>The correct answer is 28. The minimum number of individual trips for which the cost of the monthly pass is less than the cost of&nbsp;individual tickets can be found by assuming the maximum cost of the individual tickets, $3.50. If <span class=\"italic\">n</span>&nbsp;tickets costing $3.50 each are purchased in one month, the inequality 95 &lt; 3.50<span class=\"italic\">n</span> represents this situation. Dividing both sides of the inequality by 3.50 yields 27.14 &lt; <span class=\"italic\">n</span>, which is equivalent to <span class=\"italic\">n</span> &gt; 27.14. Since only a whole number of tickets can be purchased, it follows that 28 is the minimum number of trips.&nbsp;</p>\n"
+    }
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170854Z-bbd8c8ae",
+    "modified_run_id": "20260913T170854Z-bbd8c8ae",
+    "create_time": "2026-09-13T17:09:05.331345+00:00",
+    "modified_time": "2026-09-13T17:09:05.331345+00:00"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "7575e417",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "0e07e7fd-58a8-43aa-8948-44628be1e76e",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601268,
+    "update_date": 1785434601268,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=7575e417&external_id=0e07e7fd-58a8-43aa-8948-44628be1e76e&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Economists have demonstrated that herding—in which individuals converge on the same action by imitating the economic decisions of one or more peers—occurs among investors. Investigating whether herding also occurs among nations in matters of economic policy, Maru Etta-Nkwelle examined changes in the foreign currency reserves of emerging economies in various world regions in the years following the widespread financial crisis of 1997. Etta-Nkwelle posited that herding would manifest in regional peer countries converging on the same foreign currency accumulation rate regardless of each country’s observable circumstances. She found that Asian countries showed evidence of herding but African countries did not.</p>",
+    "stem_html": "<p>Based on the text, which finding, if true, would best account for the discrepancy Etta-Nkwelle observed?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The majority of the currency held in reserves by the African countries was foreign currency, whereas the majority of the currency held in reserves by the Asian countries was domestic currency.</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>Most of the African countries belonged to international economic unions that set individual foreign-currency accumulation policies for each member, whereas the Asian countries were largely free to set their own policies.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The 1997 financial crisis resulted in immediate declines in many of the African countries’ foreign currency reserves, whereas the crisis had few short-term effects on the foreign currency reserves of most of the Asian countries.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>The African countries tended to accumulate a variety of foreign currencies for their reserves, whereas the Asian countries tended to favor a single foreign currency for their reserves. </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it presents a finding that, if true, would best account for the discrepancy Etta-Nkwelle observed: Asian countries showed evidence of herding (converging on the same foreign currency accumulation rate as their regional peers), while African countries did not. The text defines herding as individuals converging on the same action by imitating their peers, which implies that the individuals choose to do so rather than being compelled to follow a particular course of action. This choice indicates that most of the African countries belonged to economic unions that dictated such monetary policies, whereas Asian countries were free to choose, and the similarity among the Asian countries suggests that herding can account for that similarity. The finding thus identifies a relevant difference between the two regions that accounts for the discrepancy.</p><p>Choice A is incorrect. Although this choice is related to reserves of foreign currency, the fact that African and Asian countries had different mixes of foreign and domestic currency reserves does not address the rate of foreign currency accumulation or whether herding is a contributing factor determining the rate of accumulation. Choice C is incorrect. This choice does not address currency accumulation. And although it describes differences in the currency reserves of African and Asian countries shortly after the 1997 financial crisis, it does not address the rate of foreign currency accumulation nor how similar the nations were in this regard to their neighboring countries. Choice D is incorrect. Although this choice discusses the variety of foreign currencies accumulated by African countries as compared with Asian countries, it does not discuss the rate of foreign currency accumulation nor whether herding is a factor determining the rate of accumulation.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601268,
+    "pPcc": "SAT#INI",
+    "questionId": "7575e417",
+    "skill_cd": "COE",
+    "child_name": "OSP-424-TXT-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1785434601268,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": "",
+    "external_id": "0e07e7fd-58a8-43aa-8948-44628be1e76e",
+    "primary_class_cd": "INI",
+    "uId": "1616cdb8-becd-473d-9e4c-849c707d61c8",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, which finding, if true, would best account for the discrepancy Etta-Nkwelle observed?</p>",
+    "stimulus": "<p>Economists have demonstrated that herding&mdash;in which individuals converge on the same action by imitating the economic decisions of one or more peers&mdash;occurs among investors. Investigating whether herding also occurs among nations in matters of economic policy, Maru Etta-Nkwelle examined changes in the foreign currency reserves of emerging economies in various world regions in the years following the widespread financial crisis of 1997. Etta-Nkwelle posited that herding would manifest in regional peer countries converging on the same foreign currency accumulation rate regardless of each country&rsquo;s observable circumstances. She found that Asian countries showed evidence of herding but African countries did not.</p>",
+    "keys": [
+      "b98a48cd-70fb-4d00-b8fd-42de4f16dbd4"
+    ],
+    "answerOptions": [
+      {
+        "id": "4e758fbf-d0ec-4fbc-9153-29351182c4ea",
+        "content": "<p>The majority of the currency held in reserves by the African countries was foreign currency, whereas the majority of the currency held in reserves by the Asian countries was domestic currency.</p>"
+      },
+      {
+        "id": "b98a48cd-70fb-4d00-b8fd-42de4f16dbd4",
+        "content": "<p>Most of the African countries belonged to international economic unions that set individual foreign-currency accumulation policies for each member, whereas the Asian countries were largely free to set their own policies.</p>"
+      },
+      {
+        "id": "9788b2c8-617c-4074-8e05-f11eacadb9a5",
+        "content": "<p>The 1997 financial crisis resulted in immediate declines in many of the African countries&rsquo; foreign currency reserves, whereas the crisis had few short-term effects on the foreign currency reserves of most of the Asian countries.</p>"
+      },
+      {
+        "id": "645f648d-1347-40ba-85f6-5846300e3323",
+        "content": "<p>The African countries tended to accumulate a variety of foreign currencies for their reserves, whereas the Asian countries tended to favor a single foreign currency for their reserves.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it presents a finding that, if true, would best account for the discrepancy Etta-Nkwelle observed: Asian countries showed evidence of herding (converging on the same foreign currency accumulation rate as their regional peers), while African countries did not. The text defines herding as individuals converging on the same action by imitating their peers, which implies that the individuals choose to do so rather than being compelled to follow a particular course of action. This choice indicates that most of the African countries belonged to economic unions that dictated such monetary policies, whereas Asian countries were free to choose, and the similarity among the Asian countries suggests that herding can account for that similarity. The finding thus identifies a relevant difference between the two regions that accounts for the discrepancy.</p><p>Choice A is incorrect. Although this choice is related to reserves of foreign currency, the fact that African and Asian countries had different mixes of foreign and domestic currency reserves does not address the rate of foreign currency accumulation or whether herding is a contributing factor determining the rate of accumulation. Choice C is incorrect. This choice does not address currency accumulation. And although it describes differences in the currency reserves of African and Asian countries shortly after the 1997 financial crisis, it does not address the rate of foreign currency accumulation nor how similar the nations were in this regard to their neighboring countries. Choice D is incorrect. Although this choice discusses the variety of foreign currencies accumulated by African countries as compared with Asian countries, it does not discuss the rate of foreign currency accumulation nor whether herding is a factor determining the rate of accumulation.</p>",
+    "externalid": "0e07e7fd-58a8-43aa-8948-44628be1e76e",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Based on the text, which finding, if true, would best account for the discrepancy Etta-Nkwelle observed?</p>",
+    "stimulus": "<p>Economists have demonstrated that herding&mdash;in which individuals converge on the same action by imitating the economic decisions of one or more peers&mdash;occurs among investors. Investigating whether herding also occurs among nations in matters of economic policy, Maru Etta-Nkwelle examined changes in the foreign currency reserves of emerging economies in various world regions in the years following the widespread financial crisis of 1997. Etta-Nkwelle posited that herding would manifest in regional peer countries converging on the same foreign currency accumulation rate regardless of each country&rsquo;s observable circumstances. She found that Asian countries showed evidence of herding but African countries did not.</p>",
+    "keys": [
+      "b98a48cd-70fb-4d00-b8fd-42de4f16dbd4"
+    ],
+    "answerOptions": [
+      {
+        "id": "4e758fbf-d0ec-4fbc-9153-29351182c4ea",
+        "content": "<p>The majority of the currency held in reserves by the African countries was foreign currency, whereas the majority of the currency held in reserves by the Asian countries was domestic currency.</p>"
+      },
+      {
+        "id": "b98a48cd-70fb-4d00-b8fd-42de4f16dbd4",
+        "content": "<p>Most of the African countries belonged to international economic unions that set individual foreign-currency accumulation policies for each member, whereas the Asian countries were largely free to set their own policies.</p>"
+      },
+      {
+        "id": "9788b2c8-617c-4074-8e05-f11eacadb9a5",
+        "content": "<p>The 1997 financial crisis resulted in immediate declines in many of the African countries&rsquo; foreign currency reserves, whereas the crisis had few short-term effects on the foreign currency reserves of most of the Asian countries.</p>"
+      },
+      {
+        "id": "645f648d-1347-40ba-85f6-5846300e3323",
+        "content": "<p>The African countries tended to accumulate a variety of foreign currencies for their reserves, whereas the Asian countries tended to favor a single foreign currency for their reserves.&nbsp;</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it presents a finding that, if true, would best account for the discrepancy Etta-Nkwelle observed: Asian countries showed evidence of herding (converging on the same foreign currency accumulation rate as their regional peers), while African countries did not. The text defines herding as individuals converging on the same action by imitating their peers, which implies that the individuals choose to do so rather than being compelled to follow a particular course of action. This choice indicates that most of the African countries belonged to economic unions that dictated such monetary policies, whereas Asian countries were free to choose, and the similarity among the Asian countries suggests that herding can account for that similarity. The finding thus identifies a relevant difference between the two regions that accounts for the discrepancy.</p><p>Choice A is incorrect. Although this choice is related to reserves of foreign currency, the fact that African and Asian countries had different mixes of foreign and domestic currency reserves does not address the rate of foreign currency accumulation or whether herding is a contributing factor determining the rate of accumulation. Choice C is incorrect. This choice does not address currency accumulation. And although it describes differences in the currency reserves of African and Asian countries shortly after the 1997 financial crisis, it does not address the rate of foreign currency accumulation nor how similar the nations were in this regard to their neighboring countries. Choice D is incorrect. Although this choice discusses the variety of foreign currencies accumulated by African countries as compared with Asian countries, it does not discuss the rate of foreign currency accumulation nor whether herding is a factor determining the rate of accumulation.</p>",
+    "externalid": "0e07e7fd-58a8-43aa-8948-44628be1e76e",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:04.288775+00:00",
+    "modified_time": "2026-09-13T17:10:04.288775+00:00"
+  }
+}

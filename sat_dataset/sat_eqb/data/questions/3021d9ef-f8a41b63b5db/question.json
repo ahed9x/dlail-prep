@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "3021d9ef",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Craft and Structure",
+    "domain_code": "CAS",
+    "skill": "Words in Context",
+    "skill_code": "WIC",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "8377cd9d-f74d-42d7-875e-fc3acd2f6e6d",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601267,
+    "update_date": 1785434601267,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=3021d9ef&external_id=8377cd9d-f74d-42d7-875e-fc3acd2f6e6d&domain=Craft+and+Structure&domain_code=CAS&skill_code=WIC&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In a 2020 paper, Arya Udry et al. cautioned that although similarities in the isotopic signatures of elements detected in Mars’s atmosphere and in Martian meteorites recovered on Earth make it tempting to treat the geochemical properties of the meteorites as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> those of Mars’s interiors, Mars’s geology cannot be ascertained based solely on meteorite-sample analyses.</p>",
+    "stem_html": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>contrivances of</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>proxies for</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>catalysts of</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>deterrents to</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice B is the best answer because it most logically completes the text’s discussion of the relationship between Martian meteorites and Mars’s interior geology. In this context, “proxies for” means substitutes used to represent something else. The text describes Udry and colleagues as cautioning against a tempting line of reasoning: because the isotopic signatures (chemical fingerprints) of elements in Mars’s atmosphere resemble those in Martian meteorites recovered on Earth, researchers might be inclined to treat the meteorites’ geochemical properties as reasonably standing in for those of Mars’s interiors. The text indicates that Udry and colleagues argue against this reasoning, noting that Mars’s geology cannot be determined solely from meteorite analysis. This context conveys that it is tempting to treat the meteorites’ properties as proxies for those of Mars’s interiors.</p><p>Choice A is incorrect because “contrivances of” would mean things artificially devised or produced by something, and it wouldn’t make sense to say that it’s tempting to treat the geochemical properties of meteorites as having been artificially produced by the planet the meteorites came from; it’s not clear how a planet could fabricate such properties. Further, the text is focused on the idea that it’s tempting to treat the meteorites’ properties as standing in for those of Mars’s interiors, which likely wouldn’t be the case if the meteorite’s properties were considered artificial in any way. Choice C is incorrect because “catalysts of” something are things that trigger or accelerate its change or action. The text focuses on the idea of analyzing samples of Martian meteorites found on Earth to determine Mars’s geology; this suggests that the temptation is to view the geochemical properties of the meteorites as direct evidence of those of Mars’s interior, not to treat them as though they had caused changes in Mars’s interior geology. Choice D is incorrect because “deterrents to” something would mean things that discourage or prevent it, and it wouldn’t make sense to say that it’s tempting to treat the geochemical properties of Martian meteorites as preventing the geochemical properties of Mars’s interiors; the meteorites came from Mars and are no longer there, so their properties can’t have any effect on those of the planet.</p>",
+    "correct_answers": [
+      "B"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601267,
+    "pPcc": "SAT#CAS",
+    "questionId": "3021d9ef",
+    "skill_cd": "WIC",
+    "child_name": "OSP-226-WIC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Words in Context",
+    "createDate": 1785434601267,
+    "program": "SAT",
+    "primary_class_cd_desc": "Craft and Structure",
+    "ibn": "",
+    "external_id": "8377cd9d-f74d-42d7-875e-fc3acd2f6e6d",
+    "primary_class_cd": "CAS",
+    "uId": "ca9b864a-02f0-4edd-8d7d-6eb0f7dcf5f0",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In a 2020 paper, Arya Udry et al. cautioned that although similarities in the isotopic signatures of elements detected in Mars&rsquo;s atmosphere and in Martian meteorites recovered on Earth make it tempting to treat the geochemical properties of the meteorites as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> those of Mars&rsquo;s interiors, Mars&rsquo;s geology cannot be ascertained based solely on meteorite-sample analyses.</p>",
+    "keys": [
+      "b3e7a786-1ee0-4f2b-960a-20856183dd92"
+    ],
+    "answerOptions": [
+      {
+        "id": "699bd050-aaf5-4173-be57-8e74437f8811",
+        "content": "<p>contrivances of</p>"
+      },
+      {
+        "id": "b3e7a786-1ee0-4f2b-960a-20856183dd92",
+        "content": "<p>proxies for</p>"
+      },
+      {
+        "id": "ec8c4b03-331a-4209-8771-7d03082f7c1a",
+        "content": "<p>catalysts of</p>"
+      },
+      {
+        "id": "d7237f73-f618-4752-9027-f285854a057b",
+        "content": "<p>deterrents to</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the relationship between Martian meteorites and Mars&rsquo;s interior geology. In this context, &ldquo;proxies for&rdquo; means substitutes used to represent something else. The text describes Udry and colleagues as cautioning against a tempting line of reasoning: because the isotopic signatures (chemical fingerprints) of elements in Mars&rsquo;s atmosphere resemble those in Martian meteorites recovered on Earth, researchers might be inclined to treat the meteorites&rsquo; geochemical properties as reasonably standing in for those of Mars&rsquo;s interiors. The text indicates that Udry and colleagues argue against this reasoning, noting that Mars&rsquo;s geology cannot be determined solely from meteorite analysis. This context conveys that it is tempting to treat the meteorites&rsquo; properties as proxies for those of Mars&rsquo;s interiors.</p><p>Choice A is incorrect because &ldquo;contrivances of&rdquo; would mean things artificially devised or produced by something, and it wouldn&rsquo;t make sense to say that it&rsquo;s tempting to treat the geochemical properties of meteorites as having been artificially produced by the planet the meteorites came from; it&rsquo;s not clear how a planet could fabricate such properties. Further, the text is focused on the idea that it&rsquo;s tempting to treat the meteorites&rsquo; properties as standing in for those of Mars&rsquo;s interiors, which likely wouldn&rsquo;t be the case if the meteorite&rsquo;s properties were considered artificial in any way. Choice C is incorrect because &ldquo;catalysts of&rdquo; something are things that trigger or accelerate its change or action. The text focuses on the idea of analyzing samples of Martian meteorites found on Earth to determine Mars&rsquo;s geology; this suggests that the temptation is to view the geochemical properties of the meteorites as direct evidence of those of Mars&rsquo;s interior, not to treat them as though they had caused changes in Mars&rsquo;s interior geology. Choice D is incorrect because &ldquo;deterrents to&rdquo; something would mean things that discourage or prevent it, and it wouldn&rsquo;t make sense to say that it&rsquo;s tempting to treat the geochemical properties of Martian meteorites as preventing the geochemical properties of Mars&rsquo;s interiors; the meteorites came from Mars and are no longer there, so their properties can&rsquo;t have any effect on those of the planet.</p>",
+    "externalid": "8377cd9d-f74d-42d7-875e-fc3acd2f6e6d",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text with the most logical and precise word or phrase?</p>",
+    "stimulus": "<p>In a 2020 paper, Arya Udry et al. cautioned that although similarities in the isotopic signatures of elements detected in Mars&rsquo;s atmosphere and in Martian meteorites recovered on Earth make it tempting to treat the geochemical properties of the meteorites as <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> those of Mars&rsquo;s interiors, Mars&rsquo;s geology cannot be ascertained based solely on meteorite-sample analyses.</p>",
+    "keys": [
+      "b3e7a786-1ee0-4f2b-960a-20856183dd92"
+    ],
+    "answerOptions": [
+      {
+        "id": "699bd050-aaf5-4173-be57-8e74437f8811",
+        "content": "<p>contrivances of</p>"
+      },
+      {
+        "id": "b3e7a786-1ee0-4f2b-960a-20856183dd92",
+        "content": "<p>proxies for</p>"
+      },
+      {
+        "id": "ec8c4b03-331a-4209-8771-7d03082f7c1a",
+        "content": "<p>catalysts of</p>"
+      },
+      {
+        "id": "d7237f73-f618-4752-9027-f285854a057b",
+        "content": "<p>deterrents to</p>"
+      }
+    ],
+    "rationale": "<p>Choice B is the best answer because it most logically completes the text&rsquo;s discussion of the relationship between Martian meteorites and Mars&rsquo;s interior geology. In this context, &ldquo;proxies for&rdquo; means substitutes used to represent something else. The text describes Udry and colleagues as cautioning against a tempting line of reasoning: because the isotopic signatures (chemical fingerprints) of elements in Mars&rsquo;s atmosphere resemble those in Martian meteorites recovered on Earth, researchers might be inclined to treat the meteorites&rsquo; geochemical properties as reasonably standing in for those of Mars&rsquo;s interiors. The text indicates that Udry and colleagues argue against this reasoning, noting that Mars&rsquo;s geology cannot be determined solely from meteorite analysis. This context conveys that it is tempting to treat the meteorites&rsquo; properties as proxies for those of Mars&rsquo;s interiors.</p><p>Choice A is incorrect because &ldquo;contrivances of&rdquo; would mean things artificially devised or produced by something, and it wouldn&rsquo;t make sense to say that it&rsquo;s tempting to treat the geochemical properties of meteorites as having been artificially produced by the planet the meteorites came from; it&rsquo;s not clear how a planet could fabricate such properties. Further, the text is focused on the idea that it&rsquo;s tempting to treat the meteorites&rsquo; properties as standing in for those of Mars&rsquo;s interiors, which likely wouldn&rsquo;t be the case if the meteorite&rsquo;s properties were considered artificial in any way. Choice C is incorrect because &ldquo;catalysts of&rdquo; something are things that trigger or accelerate its change or action. The text focuses on the idea of analyzing samples of Martian meteorites found on Earth to determine Mars&rsquo;s geology; this suggests that the temptation is to view the geochemical properties of the meteorites as direct evidence of those of Mars&rsquo;s interior, not to treat them as though they had caused changes in Mars&rsquo;s interior geology. Choice D is incorrect because &ldquo;deterrents to&rdquo; something would mean things that discourage or prevent it, and it wouldn&rsquo;t make sense to say that it&rsquo;s tempting to treat the geochemical properties of Martian meteorites as preventing the geochemical properties of Mars&rsquo;s interiors; the meteorites came from Mars and are no longer there, so their properties can&rsquo;t have any effect on those of the planet.</p>",
+    "externalid": "8377cd9d-f74d-42d7-875e-fc3acd2f6e6d",
+    "correct_answer": [
+      "B"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:06.349739+00:00",
+    "modified_time": "2026-09-13T17:10:06.349739+00:00"
+  }
+}

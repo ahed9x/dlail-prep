@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "question_id": "a44bbd6b",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Information and Ideas",
+    "domain_code": "INI",
+    "skill": "Command of Evidence",
+    "skill_code": "COE",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "9ecc06d7-b381-4b61-8477-2a34b8437476",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1691007959376,
+    "update_date": 1691007959376,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=a44bbd6b&external_id=9ecc06d7-b381-4b61-8477-2a34b8437476&domain=Information+and+Ideas&domain_code=INI&skill_code=COE&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain size and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment. In a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz Schlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though they did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these streams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.</p>",
+    "stem_html": "<p>Which finding about the streams in the study, if true, would most directly support Litty and Schlunegger’s conclusion?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling sites. </p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>The streams contain several types of sediment that are not typically found in streams where the sorting effect has been demonstrated.</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>The streams mostly originate from the same source, but their lengths vary considerably due to the different courses they take.</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>The streams are fed by multiple tributaries that carry significant volumes of sediment and that enter the streams downstream of the sampling sites. </p>"
+      }
+    ],
+    "rationale_html": "<p>Choice A is the best answer. This finding would support the conclusion. If stream banks are collapsing into the water at multiple points, then sediment is getting into the water at those various points. This supports the conclusion that the inflow of sediment is very spread out. </p><p>Choice B is incorrect. This finding wouldn’t support the conclusion. The conclusion is about the influx of sediment being “spatially diffuse,” meaning spread out over a large area. The type of sediment wouldn’t have an impact on the conclusions. Choice C is incorrect. This finding wouldn’t support the conclusion. It doesn’t say anything about the influx of sediment being “spatially diffuse” (spread out). Choice D is incorrect. This finding wouldn’t support the conclusion. Any sediment that enters downstream of the sampling sites wouldn’t end up in the samples, so it wouldn’t affect the findings or the conclusion. </p>",
+    "correct_answers": [
+      "A"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1691007959376,
+    "pPcc": "SAT#INI",
+    "questionId": "a44bbd6b",
+    "skill_cd": "COE",
+    "score_band_range_cd": 7,
+    "skill_desc": "Command of Evidence",
+    "createDate": 1691007959376,
+    "program": "SAT",
+    "primary_class_cd_desc": "Information and Ideas",
+    "ibn": null,
+    "external_id": "9ecc06d7-b381-4b61-8477-2a34b8437476",
+    "primary_class_cd": "INI",
+    "uId": "6dd08e4d-fb12-47db-80c5-d97b10238b8e",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "vaultid": "7fbbce73-d485-4a92-a17e-96846e8c4562",
+    "keys": [
+      "9169c1eb-3a96-455c-80d4-932b2de3cd07"
+    ],
+    "rationale": "<p>Choice A is the best answer. This finding would support the conclusion. If stream banks are collapsing into the water at multiple points, then sediment is getting into the water at those various points. This supports the conclusion that the inflow of sediment is very spread out. </p><p>Choice B is incorrect. This finding wouldn&rsquo;t support the conclusion. The conclusion is about the influx of sediment being &ldquo;spatially diffuse,&rdquo; meaning spread out over a large area. The type of sediment wouldn&rsquo;t have an impact on the conclusions. Choice C is incorrect. This finding wouldn&rsquo;t support the conclusion. It doesn&rsquo;t say anything about the influx of sediment being &ldquo;spatially diffuse&rdquo; (spread out). Choice D is incorrect. This finding wouldn&rsquo;t support the conclusion. Any sediment that enters downstream of the sampling sites wouldn&rsquo;t end up in the samples, so it wouldn&rsquo;t affect the findings or the conclusion. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding about the streams in the study, if true, would most directly support Litty and Schlunegger&rsquo;s conclusion?</p>",
+    "externalid": "9ecc06d7-b381-4b61-8477-2a34b8437476",
+    "stimulus": "<p>Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain size and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment. In a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz Schlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though they did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these streams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.</p>",
+    "templateclusterid": "fcf73f6f-8903-4dc8-b75f-882b5ae3eee7",
+    "parenttemplatename": "OSP-KA-TXT-H004",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "9169c1eb-3a96-455c-80d4-932b2de3cd07",
+        "content": "<p>The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling sites.&nbsp;</p>"
+      },
+      {
+        "id": "a86912ed-f673-4520-a13f-3316fdf1a56b",
+        "content": "<p>The streams contain several types of sediment that are not typically found in streams where the sorting effect has been demonstrated.</p>"
+      },
+      {
+        "id": "995cfcab-9530-47f4-b599-30e6f950fbc9",
+        "content": "<p>The streams mostly originate from the same source, but their lengths vary considerably due to the different courses they take.</p>"
+      },
+      {
+        "id": "b0798299-9410-40a2-af11-7fc0e9e95e20",
+        "content": "<p>The streams are fed by multiple tributaries that carry significant volumes of sediment and that enter the streams downstream of the sampling sites.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "raw_payload": {
+    "vaultid": "7fbbce73-d485-4a92-a17e-96846e8c4562",
+    "keys": [
+      "9169c1eb-3a96-455c-80d4-932b2de3cd07"
+    ],
+    "rationale": "<p>Choice A is the best answer. This finding would support the conclusion. If stream banks are collapsing into the water at multiple points, then sediment is getting into the water at those various points. This supports the conclusion that the inflow of sediment is very spread out. </p><p>Choice B is incorrect. This finding wouldn&rsquo;t support the conclusion. The conclusion is about the influx of sediment being &ldquo;spatially diffuse,&rdquo; meaning spread out over a large area. The type of sediment wouldn&rsquo;t have an impact on the conclusions. Choice C is incorrect. This finding wouldn&rsquo;t support the conclusion. It doesn&rsquo;t say anything about the influx of sediment being &ldquo;spatially diffuse&rdquo; (spread out). Choice D is incorrect. This finding wouldn&rsquo;t support the conclusion. Any sediment that enters downstream of the sampling sites wouldn&rsquo;t end up in the samples, so it wouldn&rsquo;t affect the findings or the conclusion. </p>",
+    "origin": "proteus",
+    "stem": "<p>Which finding about the streams in the study, if true, would most directly support Litty and Schlunegger&rsquo;s conclusion?</p>",
+    "externalid": "9ecc06d7-b381-4b61-8477-2a34b8437476",
+    "stimulus": "<p>Several studies of sediment (e.g., dirt, pieces of rock, etc.) in streams have shown an inverse correlation between sediment grain size and downstream distance from the primary sediment source, suggesting that stream length has a sorting effect on sediment. In a study of sediment sampled at more than a dozen sites in Alpine streams, however, geologists Camille Litty and Fritz Schlunegger found that cross-site variations in grain size were not associated with differences in downstream distance, though they did not conclude that downstream distance is irrelevant to grain size. Rather, they concluded that sediment influx in these streams may have been sufficiently spatially diffuse to prevent the typical sorting effect from being observed.</p>",
+    "templateclusterid": "fcf73f6f-8903-4dc8-b75f-882b5ae3eee7",
+    "parenttemplatename": "OSP-KA-TXT-H004",
+    "parenttemplateid": "",
+    "type": "mcq",
+    "position": "0",
+    "templateclustername": "",
+    "answerOptions": [
+      {
+        "id": "9169c1eb-3a96-455c-80d4-932b2de3cd07",
+        "content": "<p>The streams regularly experience portions of their banks collapsing into the water at multiple points upstream of the sampling sites.&nbsp;</p>"
+      },
+      {
+        "id": "a86912ed-f673-4520-a13f-3316fdf1a56b",
+        "content": "<p>The streams contain several types of sediment that are not typically found in streams where the sorting effect has been demonstrated.</p>"
+      },
+      {
+        "id": "995cfcab-9530-47f4-b599-30e6f950fbc9",
+        "content": "<p>The streams mostly originate from the same source, but their lengths vary considerably due to the different courses they take.</p>"
+      },
+      {
+        "id": "b0798299-9410-40a2-af11-7fc0e9e95e20",
+        "content": "<p>The streams are fed by multiple tributaries that carry significant volumes of sediment and that enter the streams downstream of the sampling sites.&nbsp;</p>"
+      }
+    ],
+    "correct_answer": [
+      "A"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:05.085749+00:00",
+    "modified_time": "2026-09-13T17:10:05.085749+00:00"
+  }
+}

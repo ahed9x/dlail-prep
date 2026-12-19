@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "question_id": "505054e3",
+    "assessment": "SAT",
+    "assessment_id": 99,
+    "test": "Reading and Writing",
+    "test_id": 1,
+    "domain": "Standard English Conventions",
+    "domain_code": "SEC",
+    "skill": "Form, Structure, and Sense",
+    "skill_code": "FSS",
+    "difficulty": "Hard",
+    "score_band_range": 7,
+    "external_id": "fca49aad-897e-4622-a5bc-d3293c26aa5b",
+    "ibn": null,
+    "program": "SAT",
+    "create_date": 1785434601265,
+    "update_date": 1785434601265,
+    "state_standards": [],
+    "original_url": "https://satsuiteeducatorquestionbank.collegeboard.org/digital/results?assessment=SAT&test=Reading+and+Writing&question_id=505054e3&external_id=fca49aad-897e-4622-a5bc-d3293c26aa5b&domain=Standard+English+Conventions&domain_code=SEC&skill_code=FSS&difficulty=Hard"
+  },
+  "source": "digital",
+  "content": {
+    "prompt_html": "<p>In the eastern Chinese city of Suzhou, known as a hub for silk manufacturing, a unique tradition of embroidery <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> back over two thousand years—one that includes iconic double-sided stitching with different images on each side—remains popular with modern audiences, preserving the city’s cultural heritage.</p>",
+    "stem_html": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "answer_options": [
+      {
+        "letter": "A",
+        "content_html": "<p>dates</p>"
+      },
+      {
+        "letter": "B",
+        "content_html": "<p>date</p>"
+      },
+      {
+        "letter": "C",
+        "content_html": "<p>dating</p>"
+      },
+      {
+        "letter": "D",
+        "content_html": "<p>has dated</p>"
+      }
+    ],
+    "rationale_html": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence’s subject is “a unique tradition of embroidery,” and its finite main verb is “remains.” This choice correctly uses the nonfinite present participle “dating” to form an integrated participial phrase (“dating...years”) that modifies the subject, providing additional information about how far back the tradition goes.</p><p>Choice A is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb “dates” creates a second finite verb in the main clause, which already has the finite verb “remains” as its main verb. Choice B is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb “date” creates a second finite verb in the main clause, which already has the finite verb “remains” as its main verb. Furthermore, the plural verb “date” doesn’t agree in number with the singular subject, “a unique tradition of embroidery.” Choice D is incorrect because it results in an ungrammatical sentence. Using the finite present perfect tense verb “has dated” creates a second finite verb in the main clause, which already has the finite verb “remains” as its main verb.</p>",
+    "correct_answers": [
+      "C"
+    ],
+    "question_type": "mcq"
+  },
+  "assets": [],
+  "parse_warnings": [],
+  "raw_table_row": {
+    "updateDate": 1785434601265,
+    "pPcc": "SAT#SEC",
+    "questionId": "505054e3",
+    "skill_cd": "FSS",
+    "child_name": "OSP-024-SEC-P01CH001",
+    "score_band_range_cd": 7,
+    "skill_desc": "Form, Structure, and Sense",
+    "createDate": 1785434601265,
+    "program": "SAT",
+    "primary_class_cd_desc": "Standard English Conventions",
+    "ibn": "",
+    "external_id": "fca49aad-897e-4622-a5bc-d3293c26aa5b",
+    "primary_class_cd": "SEC",
+    "uId": "d7530678-3379-47d3-9ef6-e2cb00762293",
+    "difficulty": "H"
+  },
+  "raw_detail_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the eastern Chinese city of Suzhou, known as a hub for silk manufacturing, a unique tradition of embroidery <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> back over two thousand years&mdash;one that includes iconic double-sided stitching with different images on each side&mdash;remains popular with modern audiences, preserving the city&rsquo;s cultural heritage.</p>",
+    "keys": [
+      "a442426c-41c3-4c57-8036-1e0d7408155a"
+    ],
+    "answerOptions": [
+      {
+        "id": "5f6cf631-9d19-482c-b2f5-02b73ff6c49d",
+        "content": "<p>dates</p>"
+      },
+      {
+        "id": "165c2071-16a6-4d53-8862-0ed331b124e1",
+        "content": "<p>date</p>"
+      },
+      {
+        "id": "a442426c-41c3-4c57-8036-1e0d7408155a",
+        "content": "<p>dating</p>"
+      },
+      {
+        "id": "693d779c-8ae9-4094-91da-ecc8b8ab44fb",
+        "content": "<p>has dated</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence&rsquo;s subject is &ldquo;a unique tradition of embroidery,&rdquo; and its finite main verb is &ldquo;remains.&rdquo; This choice correctly uses the nonfinite present participle &ldquo;dating&rdquo; to form an integrated participial phrase (&ldquo;dating...years&rdquo;) that modifies the subject, providing additional information about how far back the tradition goes.</p><p>Choice A is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb &ldquo;dates&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb. Choice B is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb &ldquo;date&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb. Furthermore, the plural verb &ldquo;date&rdquo; doesn&rsquo;t agree in number with the singular subject, &ldquo;a unique tradition of embroidery.&rdquo; Choice D is incorrect because it results in an ungrammatical sentence. Using the finite present perfect tense verb &ldquo;has dated&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb.</p>",
+    "externalid": "fca49aad-897e-4622-a5bc-d3293c26aa5b",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "raw_payload": {
+    "type": "mcq",
+    "stem": "<p>Which choice completes the text so that it conforms to the conventions of Standard English?</p>",
+    "stimulus": "<p>In the eastern Chinese city of Suzhou, known as a hub for silk manufacturing, a unique tradition of embroidery <span aria-hidden=\"true\">______</span><span class=\"sr-only\">blank</span> back over two thousand years&mdash;one that includes iconic double-sided stitching with different images on each side&mdash;remains popular with modern audiences, preserving the city&rsquo;s cultural heritage.</p>",
+    "keys": [
+      "a442426c-41c3-4c57-8036-1e0d7408155a"
+    ],
+    "answerOptions": [
+      {
+        "id": "5f6cf631-9d19-482c-b2f5-02b73ff6c49d",
+        "content": "<p>dates</p>"
+      },
+      {
+        "id": "165c2071-16a6-4d53-8862-0ed331b124e1",
+        "content": "<p>date</p>"
+      },
+      {
+        "id": "a442426c-41c3-4c57-8036-1e0d7408155a",
+        "content": "<p>dating</p>"
+      },
+      {
+        "id": "693d779c-8ae9-4094-91da-ecc8b8ab44fb",
+        "content": "<p>has dated</p>"
+      }
+    ],
+    "rationale": "<p>Choice C is the best answer. The convention being tested is the use of verb forms within a sentence. The sentence&rsquo;s subject is &ldquo;a unique tradition of embroidery,&rdquo; and its finite main verb is &ldquo;remains.&rdquo; This choice correctly uses the nonfinite present participle &ldquo;dating&rdquo; to form an integrated participial phrase (&ldquo;dating...years&rdquo;) that modifies the subject, providing additional information about how far back the tradition goes.</p><p>Choice A is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb &ldquo;dates&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb. Choice B is incorrect because it results in an ungrammatical sentence. Using the finite present tense verb &ldquo;date&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb. Furthermore, the plural verb &ldquo;date&rdquo; doesn&rsquo;t agree in number with the singular subject, &ldquo;a unique tradition of embroidery.&rdquo; Choice D is incorrect because it results in an ungrammatical sentence. Using the finite present perfect tense verb &ldquo;has dated&rdquo; creates a second finite verb in the main clause, which already has the finite verb &ldquo;remains&rdquo; as its main verb.</p>",
+    "externalid": "fca49aad-897e-4622-a5bc-d3293c26aa5b",
+    "correct_answer": [
+      "C"
+    ]
+  },
+  "lifecycle": {
+    "created_run_id": "20260913T170955Z-6d48d122",
+    "modified_run_id": "20260913T170955Z-6d48d122",
+    "create_time": "2026-09-13T17:10:07.897791+00:00",
+    "modified_time": "2026-09-13T17:10:07.897791+00:00"
+  }
+}
